@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T18:42:21+09:00",
+  "generatedAt": "2026-12-01T06:43:54+09:00",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
@@ -310,42 +310,6 @@
     }
   ],
   "events": [
-    {
-      "id": "dltk6gb53ilo8scgb0t7iheas8",
-      "title": "[授業] 〆 数理統計 課題2",
-      "start": "2026-11-29T23:55:00+09:00",
-      "end": "2026-11-29T23:59:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "deadline"
-    },
-    {
-      "id": "lc7lnk6mmhp9vefemlv46dt720_20261129T234500Z",
-      "title": "[授業] 数理統計（月1）",
-      "start": "2026-11-30T08:45:00+09:00",
-      "end": "2026-11-30T10:15:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class"
-    },
-    {
-      "id": "aao074mc1trogb60vtq9i913ao",
-      "title": "[授業] 〆 鉄骨Ⅱ HW3（仮・紙で提出）",
-      "start": "2026-11-30T10:30:00+09:00",
-      "end": "2026-11-30T10:45:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "deadline"
-    },
-    {
-      "id": "7l1o5os1v2afq13fursordntng_20261130T013000Z",
-      "title": "[授業] 鉄骨構造Ⅱ（月2）",
-      "start": "2026-11-30T10:30:00+09:00",
-      "end": "2026-11-30T12:00:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class"
-    },
     {
       "id": "1i68rtn3ajhmss7o1ke22de57o_20261130T041500Z",
       "title": "[授業] 鉄筋コンクリート構造Ⅱ（RC）（月3）",
