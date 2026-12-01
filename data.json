@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:43:54+09:00",
+  "generatedAt": "2026-12-01T12:15:44+09:00",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
@@ -261,8 +261,19 @@
       "dueLabel": "12/1(火) 23:30",
       "dueNote": null,
       "inClass": false,
-      "sourceStatus": "open",
-      "sourceStatusLabel": "未提出（11/27 KULMS確認で新規・OPEN。受付終了23:35）"
+      "sourceStatus": "submitted",
+      "sourceStatusLabel": "提出済み（紳さん申告 12/1 12:14、高橋経由）"
+    },
+    {
+      "id": "3ff03a58bdc7",
+      "course": "統計入門",
+      "title": "統計入門クイズ（回数未確認、KULMSテスト・クイズ）",
+      "due": "2026-12-04T08:30:00+09:00",
+      "dueLabel": "12/4(金) 8:30（たぶん・未確認）",
+      "dueNote": "たぶん・未確認",
+      "inClass": false,
+      "sourceStatus": "submitted",
+      "sourceStatusLabel": "提出済み（紳さん申告 12/1 12:14、高橋経由。回数・締切は次のKULMS確認で確かめる）"
     },
     {
       "id": "2bf4f7d93e33",
