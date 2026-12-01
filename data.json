@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:15:44+09:00",
+  "generatedAt": "2026-12-02T06:49:26+09:00",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
@@ -321,42 +321,6 @@
     }
   ],
   "events": [
-    {
-      "id": "1i68rtn3ajhmss7o1ke22de57o_20261130T041500Z",
-      "title": "[授業] 鉄筋コンクリート構造Ⅱ（RC）（月3）",
-      "start": "2026-11-30T13:15:00+09:00",
-      "end": "2026-11-30T14:45:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class"
-    },
-    {
-      "id": "rb2ojdheetmvi4spe3i8b0fmag",
-      "title": "光環境部会（桂キャン）",
-      "start": "2026-11-30T15:00:00+09:00",
-      "end": "2026-11-30T18:00:00+09:00",
-      "allDay": false,
-      "location": "桂キャンパス",
-      "kind": "other"
-    },
-    {
-      "id": "ufml313g2boj72531bhoocepfg_20261130T234500Z",
-      "title": "[授業] 建築生産Ⅱ（火1）",
-      "start": "2026-12-01T08:45:00+09:00",
-      "end": "2026-12-01T10:15:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class"
-    },
-    {
-      "id": "b4brfnvqu0f7lnt61slag8caeg_20261201T013000Z",
-      "title": "[授業] 建築温熱環境設計（火2）",
-      "start": "2026-12-01T10:30:00+09:00",
-      "end": "2026-12-01T12:00:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class"
-    },
     {
       "id": "4js835i19163ps84dplrt8krc4_20261201T060000Z",
       "title": "ゼミ",
