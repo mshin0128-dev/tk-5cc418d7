@@ -482,44 +482,10 @@
       text-overflow: ellipsis;
       white-space: nowrap;
     }
-    .cal-head, .cal-grid {
-      display: grid;
-      grid-template-columns: repeat(7, minmax(0, 1fr));
-      gap: 2px;
-      min-width: 0;
-    }
-    .cal-head span {
-      text-align: center;
-      font-size: 11px;
-      font-weight: 600;
-      color: var(--sub);
-      padding: 4px 0;
-    }
-    .cal-day {
-      aspect-ratio: 1;
-      border-radius: 10px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 3px;
-      padding: 0;
-      font-size: 12px;
-      font-weight: 600;
-      font-variant-numeric: tabular-nums;
-      min-width: 0;
-      overflow: hidden;
-      background: transparent;
-      color: var(--text);
-    }
-    /* 未来日のマス（状態クラス empty）に、空表示用 .empty の余白が当たらないようにする */
-    .cal-day.empty { padding: 0; font-size: 12px; text-align: center; color: var(--sub); }
-    .cal-day.out { color: var(--sub); opacity: .45; }
-    .cal-day.today { box-shadow: inset 0 0 0 1.5px var(--accent); }
-    .cal-day .dot { width: 6px; height: 6px; border-radius: 50%; background: transparent; }
-    .cal-day.some .dot { background: var(--warn); }
-    .cal-day.all .dot { background: var(--accent); }
-    .cal-day.none .dot { background: var(--border); }
+    /* 月バー（ホームの習慣カレンダーの月切替。日付ナビと同じ見た目の小さいもの） */
+    .month-bar { padding: 4px; margin-bottom: 10px; border-radius: 16px; }
+    .month-bar .icon-btn { width: 36px; height: 36px; }
+    .month-bar .month-label { font-size: 15px; }
 
     /* ---- 週ストリップ ---- */
     .week-strip {
@@ -575,7 +541,9 @@
     }
     .habit-locked { opacity: 0.45; }
     .habit-locked .row-title,
-    .habit-locked .row-meta { color: var(--sub); }
+    .habit-locked .row-meta,
+    .habit-locked .hc-title,
+    .habit-locked .hc-meta { color: var(--sub); }
     .habit-locked .check:disabled {
       cursor: default;
       pointer-events: none;
@@ -799,18 +767,83 @@
       from { transform: translateX(var(--week-slide-x, 24px)); opacity: .92; }
       to { transform: translateX(0); opacity: 1; }
     }
-    #page-today.week-anim { animation: weekSlide 200ms ease-out; }
+    .tab-page.week-anim { animation: weekSlide 200ms ease-out; }
 
     .date-group-label { display: flex; align-items: baseline; gap: 8px; margin: 14px 2px 6px; font-size: 13px; font-weight: 700; color: var(--text); font-variant-numeric: tabular-nums; }
     .date-group-label .sub { font-size: 11px; font-weight: 600; color: var(--faint); }
     .section-h + .date-group-label, .filter-row + .date-group-label, .status-card + .date-group-label { margin-top: 2px; }
-    .habit-cal { padding: 2px 14px 12px 60px; font-variant-numeric: tabular-nums; }
-    .habit-cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; max-width: 300px; }
-    .habit-cal-head { margin-bottom: 2px; }
+    /* ---- ホームの見出し行（右に小さな枠つきの丸いボタン） ---- */
+    .section-h.with-btn { align-items: center; }
+    .pill-btn.sm {
+      flex: none;
+      min-height: 36px;
+      padding: 0 14px;
+      font-size: 13px;
+      color: var(--accent-text);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+    .pill-btn.sm svg { width: 15px; height: 15px; flex: none; }
+
+    /* ---- 習慣カード（2 列。カードごとにその習慣だけの月カレンダー） ---- */
+    .habit-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      align-items: start;
+      min-width: 0;
+    }
+    .habit-card { position: relative; padding: 10px; }
+    .hc-head { min-width: 0; }
+    .hc-head .check { margin: -4px 0 -4px -8px; }
+    .hc-title {
+      margin-top: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.4;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 3;
+      overflow: hidden;
+    }
+    .hc-meta {
+      font-size: 11px;
+      color: var(--sub);
+      margin-top: 2px;
+      overflow-wrap: anywhere;
+      font-variant-numeric: tabular-nums;
+    }
+    .habit-card .memo-btn { position: absolute; top: 8px; right: 8px; margin: 0; }
+    .habit-card .habit-memo {
+      font-size: 12px;
+      margin-top: 4px;
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+      overflow: hidden;
+    }
+    .habit-cal { padding-top: 8px; font-variant-numeric: tabular-nums; min-width: 0; }
+    .habit-cal-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 1px; min-width: 0; }
+    .habit-cal-head { margin-bottom: 1px; }
     .habit-cal-head span { text-align: center; font-size: 9px; font-weight: 600; color: var(--faint); }
-    .hcal-day { aspect-ratio: 1; display: grid; place-items: center; font-size: 11px; border-radius: 50%; color: var(--sub); }
+    .hcal-day {
+      aspect-ratio: 1;
+      min-width: 0;
+      display: grid;
+      place-items: center;
+      padding: 0;
+      font-size: 10px;
+      line-height: 1;
+      border-radius: 50%;
+      color: var(--sub);
+      font-variant-numeric: tabular-nums;
+    }
+    .hcal-blank { aspect-ratio: 1; }
     .hcal-day.off { opacity: 0.35; }
-    .hcal-day.out { opacity: 0.22; }
     .hcal-day.done { background: var(--ok); color: var(--on-accent); font-weight: 700; opacity: 1; }
     .hcal-day.today { font-weight: 800; color: var(--accent-text); }
     .hcal-day.done.today { color: var(--on-accent); }
@@ -842,28 +875,18 @@
       </div>
     </header>
     <main id="main">
-      <section class="tab-page active" id="page-today" data-tab="today"></section>
-      <section class="tab-page" id="page-habits" data-tab="habits"></section>
-      <section class="tab-page" id="page-log" data-tab="log"></section>
-      <section class="tab-page" id="page-tasks" data-tab="tasks"></section>
+      <section class="tab-page active" id="page-home" data-tab="home"></section>
+      <section class="tab-page" id="page-plan" data-tab="plan"></section>
       <p class="app-foot" id="appFoot"></p>
     </main>
     <nav class="tabbar" id="tabbar" aria-label="メイン">
-      <button type="button" class="tab-btn active" data-tab="today">
+      <button type="button" class="tab-btn active" data-tab="home">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-        <span>今日</span>
+        <span>ホーム</span>
       </button>
-      <button type="button" class="tab-btn" data-tab="habits">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3 6h.01M3 12h.01M3 18h.01"/></svg>
-        <span>習慣</span>
-      </button>
-      <button type="button" class="tab-btn" data-tab="log">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
-        <span>記録</span>
-      </button>
-      <button type="button" class="tab-btn" data-tab="tasks">
+      <button type="button" class="tab-btn" data-tab="plan">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 14l2 2 4-4"/></svg>
-        <span>課題</span>
+        <span>予定・課題</span>
       </button>
     </nav>
   </div>
@@ -877,7 +900,7 @@
 
   var TZ = "Asia/Tokyo";
   var STORE_KEY = "task_progress_v1";
-  var VERSION = "v2026.12.02c";
+  var VERSION = "v2026.12.02d";
   var WEEKDAYS = [1, 2, 3, 4, 5];
   var WEEKENDS = [0, 6];
   var DOW_LABELS = ["日", "月", "火", "水", "木", "金", "土"];
@@ -888,13 +911,15 @@
   var LEFT_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>';
   var RIGHT_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
   var MEMO_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h6l4 4v11a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M14 3v4h4"/><path d="M9 13h6M9 17h4"/></svg>';
+  var PENCIL_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>';
 
   var DATA = { assignments: [], events: [], sources: {}, generatedAt: null };
   var dataError = "";
   var state = loadState();
-  var tab = "today";
+  var tab = "home";
+  var homeMode = "view"; // "view" | "edit"（保存しない。タブを移ると view に戻る）
   var viewDate = todayYmd();
-  var calCursor = monthStart(todayYmd());
+  var calCursor = monthStart(todayYmd()); // ホームの習慣カレンダーに出す月（その月の 1 日）
   var taskFilter = "open";
   var sheetMode = null;
   var editingHabitId = null;
@@ -1019,13 +1044,6 @@
     var d = ymdToDate(monthStart(s));
     d.setMonth(d.getMonth() + n);
     return ymd(d).slice(0, 8) + "01";
-  }
-
-  function daysInMonth(s) {
-    var d = ymdToDate(monthStart(s));
-    d.setMonth(d.getMonth() + 1);
-    d.setDate(0);
-    return d.getDate();
   }
 
   function formatLongDate(s) {
@@ -1324,17 +1342,6 @@
     });
   }
 
-  function upcomingOpen(days, origin) {
-    origin = origin || todayYmd();
-    var limit = addDays(origin, days);
-    return sortedAssignments().filter(function (a) {
-      if (isAssignmentDone(a)) return false;
-      var d = dueYmd(a);
-      if (!d) return true;
-      return d <= limit;
-    });
-  }
-
   function eventWindow() {
     var w = (DATA.sources && DATA.sources.calendarWindow) || {};
     var start = w.start ? parseISO(w.start) : null;
@@ -1367,6 +1374,7 @@
   function setViewDate(dateStr) {
     if (!dateStr) return;
     viewDate = dateStr;
+    calCursor = monthStart(dateStr);
   }
 
   function formatStamp(iso) {
@@ -1394,6 +1402,7 @@
 
   function switchTab(name) {
     tab = name;
+    homeMode = "view";
     document.querySelectorAll(".tab-page").forEach(function (p) {
       p.classList.toggle("active", p.getAttribute("data-tab") === name);
     });
@@ -1413,64 +1422,212 @@
 
   function render() {
     cleanupStrayHabitDragNodes();
-    if (tab === "today") renderToday();
-    else if (tab === "habits") {
-      if (!habitDrag.active) renderHabits();
-    } else if (tab === "log") renderLog();
-    else renderTasks();
+    if (tab === "home") {
+      if (!habitDrag.active) renderHome();
+    } else renderPlan();
     renderFoot();
   }
 
-  function habitRow(h, dateStr, opts) {
-    var on = isChecked(h, dateStr);
-    var st = streakOf(h);
-    var locked = !!(opts && opts.locked);
-    var memo = typeof h.memo === "string" ? h.memo : "";
-    var html = '<div class="row' + (locked ? " habit-locked" : "") + '">';
-    if (locked) {
-      html += '<button type="button" class="check' + (on ? " on" : "") + '" disabled aria-disabled="true" aria-pressed="' + (on ? "true" : "false") + '" aria-label="' + escapeHtml(h.title) + '（未来の日は記録できません）">' + CHECK_SVG + "</button>";
-    } else {
-      html += '<button type="button" class="check' + (on ? " on" : "") + '" data-act="toggle-habit" data-id="' + escapeHtml(h.id) + '" data-date="' + escapeHtml(dateStr) + '" aria-pressed="' + (on ? "true" : "false") + '" aria-label="' + escapeHtml(h.title) + (on ? " 完了" : " 未完了") + '">' + CHECK_SVG + "</button>";
-    }
-    html += '<div class="grow"><div class="row-title">' + escapeHtml(h.title) + "</div>";
-    html += '<div class="row-meta">' + escapeHtml(scheduleLabel(h));
-    if (st) html += " ・ 連続" + st + "日";
+  function dateNavHtml(day, isToday) {
+    var html = '<div class="cal-nav date-nav">';
+    html += '<button type="button" class="icon-btn" data-act="prev-day" aria-label="前の日">' + LEFT_SVG + "</button>";
+    html += "<h2>" + escapeHtml(formatMonthDay(day)) + "</h2>";
+    html += '<button type="button" class="icon-btn" data-act="next-day" aria-label="次の日">' + RIGHT_SVG + "</button>";
     html += "</div>";
-    if (memo) {
-      html += '<div class="habit-memo">' + linkifyMemo(memo) + "</div>";
+    if (!isToday) {
+      html += '<div class="back-today-wrap"><button type="button" class="back-today" data-act="go-today">今日に戻る</button></div>';
     }
-    html += "</div>";
-    if (opts && opts.edit) {
-      html += '<button type="button" class="edit-btn" data-act="edit-habit" data-id="' + escapeHtml(h.id) + '">編集</button>';
+    return html;
+  }
+
+  function weekStripHtml(day, today) {
+    var html = '<div class="week-strip">';
+    var start = addDays(day, -weekday(day));
+    for (var i = 0; i < 7; i++) {
+      var d = addDays(start, i);
+      var st = d > today ? "empty" : dayStatus(d);
+      var cls = "week-cell " + st;
+      if (d === today) cls += " today";
+      if (d === day) cls += " selected";
+      html += '<button type="button" class="' + cls + '" data-act="select-day" data-date="' + d + '" aria-pressed="' + (d === day ? "true" : "false") + '" aria-label="' + escapeHtml(formatMonthDay(d)) + '">';
+      html += '<div class="wd">' + DOW_LABELS[i] + '</div><div class="dn">' + Number(d.slice(8)) + '</div><div class="mark"></div></button>';
     }
-    html += '<button type="button" class="memo-btn' + (memo ? " is-filled" : "") + '" data-act="open-memo" data-id="' + escapeHtml(h.id) + '" aria-label="メモ">' + MEMO_SVG + "</button>";
     html += "</div>";
     return html;
   }
 
-  function habitMonthCalendar(h, anchorDay) {
-    var first = monthStart(anchorDay);
+  // 習慣カードの月カレンダー（その習慣だけ。月は calCursor、選んでいる日は viewDate）
+  function habitCardCalendar(h, first, sel, today) {
     var offset = weekday(first);
-    var next = addMonths(first, 1);
-    var daysInMonth = Number(addDays(next, -1).slice(8));
-    var cells = Math.ceil((offset + daysInMonth) / 7) * 7;
-    var start = addDays(first, -offset);
-    var today = todayYmd();
-    var html = '<div class="habit-cal" aria-hidden="true"><div class="habit-cal-grid habit-cal-head">';
+    var dim = Number(addDays(addMonths(first, 1), -1).slice(8));
+    var days = habitDays(h);
+    var created = h.createdAt ? h.createdAt.slice(0, 10) : "";
+    var month = Number(first.slice(5, 7));
+    var html = '<div class="habit-cal"><div class="habit-cal-grid habit-cal-head" aria-hidden="true">';
     DOW_LABELS.forEach(function (w) { html += "<span>" + w + "</span>"; });
     html += '</div><div class="habit-cal-grid">';
-    for (var i = 0; i < cells; i++) {
-      var d = addDays(start, i);
+    for (var b = 0; b < offset; b++) html += '<span class="hcal-blank" aria-hidden="true"></span>';
+    for (var n = 1; n <= dim; n++) {
+      var d = first.slice(0, 8) + (n < 10 ? "0" : "") + n;
+      var dow = (offset + n - 1) % 7;
+      var scheduled = !(created && d < created) && days.indexOf(dow) !== -1;
+      var done = isChecked(h, d);
       var cls = "hcal-day";
-      if (d.slice(0, 7) !== first.slice(0, 7)) cls += " out";
-      else if (!isScheduled(h, d)) cls += " off";
-      if (isChecked(h, d)) cls += " done";
+      if (!scheduled) cls += " off";
+      if (done) cls += " done";
       if (d === today) cls += " today";
-      if (d === anchorDay) cls += " sel";
-      html += '<span class="' + cls + '">' + Number(d.slice(8)) + "</span>";
+      if (d === sel) cls += " sel";
+      html += '<button type="button" class="' + cls + '" data-act="select-day" data-date="' + d + '" aria-pressed="' + (d === sel ? "true" : "false") + '" aria-label="' + month + "月" + n + "日（" + DOW_LABELS[dow] + "）" + (done ? " 完了" : "") + '">' + n + "</button>";
     }
     html += "</div></div>";
     return html;
+  }
+
+  function habitCard(h, day, today, first) {
+    var on = isChecked(h, day);
+    var isFuture = day > today;
+    var locked = isFuture || !isScheduled(h, day);
+    var st = streakOf(h);
+    var memo = typeof h.memo === "string" ? h.memo : "";
+    var html = '<div class="card habit-card" data-id="' + escapeHtml(h.id) + '">';
+    html += '<div class="hc-head' + (locked ? " habit-locked" : "") + '">';
+    if (locked) {
+      html += '<button type="button" class="check' + (on ? " on" : "") + '" disabled aria-disabled="true" aria-pressed="' + (on ? "true" : "false") + '" aria-label="' + escapeHtml(h.title) + (isFuture ? "（未来の日は記録できません）" : "（この日は対象外です）") + '">' + CHECK_SVG + "</button>";
+    } else {
+      html += '<button type="button" class="check' + (on ? " on" : "") + '" data-act="toggle-habit" data-id="' + escapeHtml(h.id) + '" data-date="' + escapeHtml(day) + '" aria-pressed="' + (on ? "true" : "false") + '" aria-label="' + escapeHtml(h.title) + (on ? " 完了" : " 未完了") + '">' + CHECK_SVG + "</button>";
+    }
+    html += '<div class="hc-title">' + escapeHtml(h.title) + "</div>";
+    html += '<div class="hc-meta">' + escapeHtml(scheduleLabel(h)) + (st ? " ・ 連続" + st + "日" : "") + "</div>";
+    html += "</div>";
+    html += '<button type="button" class="memo-btn' + (memo ? " is-filled" : "") + '" data-act="open-memo" data-id="' + escapeHtml(h.id) + '" aria-label="メモ">' + MEMO_SVG + "</button>";
+    if (memo) html += '<div class="habit-memo">' + linkifyMemo(memo) + "</div>";
+    html += habitCardCalendar(h, first, day, today);
+    html += "</div>";
+    return html;
+  }
+
+  function renderHome() {
+    var el = document.getElementById("page-home");
+    if (homeMode === "edit") { renderHomeEdit(el); return; }
+    var today = todayYmd();
+    if (!viewDate) viewDate = today;
+    var day = viewDate;
+    var isToday = day === today;
+    var isFuture = day > today;
+    var hs = habitsOn(day);
+    var done = hs.filter(function (h) { return isChecked(h, day); }).length;
+    var html = "";
+    if (dataError) html += '<div class="banner">' + escapeHtml(dataError) + "</div>";
+
+    var note;
+    if (!hs.length) note = (isToday ? "今日は" : "この日は") + "予定されている習慣がありません。";
+    else if (isFuture) note = "この日はまだ記録できません。";
+    else if (done === hs.length) note = isToday ? "今日の習慣はすべて完了です" : "この日の習慣はすべて完了しました";
+    else note = isToday ? "あと" + (hs.length - done) + "個で完了" : "この日は" + (hs.length - done) + "個が未完了です";
+    html += '<div class="card status-card" id="statusCard" aria-live="polite">';
+    html += '<div class="stat-date">' + escapeHtml(formatLongDate(day)) + "</div>";
+    html += '<div class="stat-top">';
+    html += statCell(done + " <small>/ " + hs.length + "</small>", isToday ? "今日の習慣" : "この日の習慣");
+    html += statCell(overallStreak() + "<small>日</small>", "連続達成");
+    html += "</div>";
+    html += statusBar(done, hs.length, "習慣の完了数");
+    html += '<div class="stat-note">' + escapeHtml(note) + "</div>";
+    html += "</div>";
+
+    html += dateNavHtml(day, isToday);
+
+    html += '<div class="section-h with-btn"><h2>' + escapeHtml(headingFor("習慣")) + "</h2>";
+    html += '<button type="button" class="pill-btn sm" id="editHabitsBtn" data-act="edit-habits">' + PENCIL_SVG + "<span>習慣を編集</span></button></div>";
+
+    if (!state.habits.length) {
+      html += '<div class="card"><div class="empty">まだ習慣がありません。</div></div>';
+      html += '<div class="btn-row"><button type="button" class="primary" data-act="add-habit">習慣を追加</button></div>';
+    } else {
+      var first = monthStart(calCursor);
+      html += '<div class="cal-nav month-bar">';
+      html += '<button type="button" class="icon-btn" data-act="month-prev" aria-label="前の月">' + LEFT_SVG + "</button>";
+      html += '<h2 class="month-label">' + Number(first.slice(0, 4)) + "年" + Number(first.slice(5, 7)) + "月</h2>";
+      html += '<button type="button" class="icon-btn" data-act="month-next" aria-label="次の月">' + RIGHT_SVG + "</button>";
+      html += "</div>";
+      html += '<div class="habit-grid" id="habitGrid">';
+      state.habits.forEach(function (h) { html += habitCard(h, day, today, first); });
+      html += "</div>";
+    }
+    el.innerHTML = html;
+  }
+
+  function renderHomeEdit(el) {
+    var html = '<div class="section-h with-btn"><h2>習慣を編集</h2>';
+    html += '<button type="button" class="pill-btn sm" data-act="done-edit">完了</button></div>';
+    html += '<div class="card">';
+    if (!state.habits.length) html += '<div class="empty">習慣を追加すると、今日のチェックと連続日数が記録されます。</div>';
+    state.habits.forEach(function (h) {
+      html += '<div class="row habit-item" data-id="' + escapeHtml(h.id) + '">';
+      html += '<button type="button" class="drag-handle" aria-label="並べ替え">' + GRIP_SVG + "</button>";
+      html += '<div class="grow"><div class="row-title">' + escapeHtml(h.title) + "</div>";
+      html += '<div class="row-meta">' + escapeHtml(scheduleLabel(h)) + " ・ 連続" + streakOf(h) + "日</div></div>";
+      html += '<button type="button" class="edit-btn" data-act="edit-habit" data-id="' + escapeHtml(h.id) + '">編集</button>';
+      html += "</div>";
+    });
+    html += "</div>";
+    html += '<div class="btn-row"><button type="button" class="primary" data-act="add-habit">習慣を追加</button></div>';
+    el.innerHTML = html;
+  }
+
+  function renderPlan() {
+    var el = document.getElementById("page-plan");
+    var today = todayYmd();
+    if (!viewDate) viewDate = today;
+    var day = viewDate;
+    var isToday = day === today;
+    var evs = eventsOn(day);
+    var hasData = hasEventData(day);
+    var all = sortedAssignments();
+    var list = all.filter(function (a) {
+      if (taskFilter === "open") return !isAssignmentDone(a);
+      return true;
+    });
+    var openList = all.filter(function (a) { return !isAssignmentDone(a); });
+    var overCount = openList.filter(function (a) { return dueUrgency(a, today).kind === "over"; }).length;
+    var html = "";
+    if (dataError) html += '<div class="banner">' + escapeHtml(dataError) + "</div>";
+
+    // 状況カード: 未提出（「これから」と同じ !isAssignmentDone）・期限切れ・見ている日の予定の件数
+    html += '<div class="card status-card">';
+    html += '<div class="stat-date">' + escapeHtml(formatLongDate(day)) + "</div>";
+    html += '<div class="stat-top">';
+    html += statCell(openList.length + "<small>件</small>", "未提出");
+    html += statCell(overCount + "<small>件</small>", "期限切れ", overCount ? "is-danger" : "");
+    html += "</div>";
+    if (hasData) html += '<div class="stat-meta">' + (isToday ? "今日の予定 " : "この日の予定 ") + evs.length + "件</div>";
+    html += "</div>";
+
+    html += dateNavHtml(day, isToday);
+    html += weekStripHtml(day, today);
+
+    html += '<div class="section-h"><h2>' + escapeHtml(headingFor("予定")) + '</h2><span class="sub">' + (hasData ? evs.length + "件" : "") + '</span></div><div class="card">';
+    if (!hasData) html += '<div class="empty">予定データがありません</div>';
+    else if (!evs.length) html += '<div class="empty">' + (isToday ? "今日の予定はありません。" : "この日の予定はありません。") + "</div>";
+    if (hasData) {
+      evs.forEach(function (ev) { html += eventRow(ev, day); });
+    }
+    html += "</div>";
+
+    html += '<div class="section-h"><h2>課題</h2></div>';
+    html += '<div class="filter-row" role="group" aria-label="表示する課題">';
+    html += '<button type="button" class="seg' + (taskFilter === "open" ? " on" : "") + '" data-act="task-filter" data-filter="open" aria-pressed="' + (taskFilter === "open") + '">これから</button>';
+    html += '<button type="button" class="seg' + (taskFilter === "all" ? " on" : "") + '" data-act="task-filter" data-filter="all" aria-pressed="' + (taskFilter === "all") + '">全部</button>';
+    html += "</div>";
+    if (!all.length) html += '<div class="card"><div class="empty">課題データがまだありません。</div></div>';
+    else if (!list.length) html += '<div class="card"><div class="empty">未提出の課題はありません。</div></div>';
+    else html += assignmentGroupsHtml(list, false, today);
+
+    var src = DATA.sources || {};
+    html += '<p class="foot-note">課題は授業管理の記録、予定はカレンダーの控えから読み込んでいます。';
+    if (DATA.generatedAt) html += " データの作成: " + escapeHtml(formatDateTime(DATA.generatedAt)) + "（日本時間）。";
+    if (src.assignmentsNote) html += " 課題表の注記: " + escapeHtml(src.assignmentsNote) + "。";
+    html += " 完了チェックと課題の編集・削除はこの端末にだけ保存されます。</p>";
+    el.innerHTML = html;
   }
 
   function eventRow(ev, dateStr) {
@@ -1496,91 +1653,6 @@
     }
     html += "</div>";
     return html;
-  }
-
-  function renderToday() {
-    var el = document.getElementById("page-today");
-    var today = todayYmd();
-    if (!viewDate) viewDate = today;
-    var day = viewDate;
-    var isToday = day === today;
-    var isFuture = day > today;
-    var locked = isFuture;
-    var hs = habitsOn(day);
-    var done = hs.filter(function (h) { return isChecked(h, day); }).length;
-    var evs = eventsOn(day);
-    var hasData = hasEventData(day);
-    var asg = upcomingOpen(14, day);
-    var html = "";
-    if (dataError) html += '<div class="banner">' + escapeHtml(dataError) + "</div>";
-
-    // 上部の状況カード（数字は今までの .stats と同じ関数から出す）
-    var note;
-    if (!hs.length) note = (isToday ? "今日は" : "この日は") + "予定されている習慣がありません。";
-    else if (isFuture) note = "この日はまだ記録できません。";
-    else if (done === hs.length) note = isToday ? "今日の習慣はすべて完了です" : "この日の習慣はすべて完了しました";
-    else note = isToday ? "あと" + (hs.length - done) + "個で完了" : "この日は" + (hs.length - done) + "個が未完了です";
-    var meta = [];
-    if (hasData) meta.push("予定 " + evs.length + "件");
-    meta.push("14日以内の課題 " + asg.length + "件");
-    html += '<div class="card status-card" id="statusCard" aria-live="polite">';
-    html += '<div class="stat-date">' + escapeHtml(formatLongDate(day)) + "</div>";
-    html += '<div class="stat-top">';
-    html += statCell(done + " <small>/ " + hs.length + "</small>", isToday ? "今日の習慣" : "この日の習慣");
-    html += statCell(overallStreak() + "<small>日</small>", "連続達成");
-    html += "</div>";
-    html += statusBar(done, hs.length, "習慣の完了数");
-    html += '<div class="stat-note">' + escapeHtml(note) + "</div>";
-    html += '<div class="stat-meta">' + escapeHtml(meta.join(" ・ ")) + "</div>";
-    html += "</div>";
-
-    html += '<div class="cal-nav date-nav">';
-    html += '<button type="button" class="icon-btn" data-act="prev-day" aria-label="前の日">' + LEFT_SVG + "</button>";
-    html += "<h2>" + escapeHtml(formatMonthDay(day)) + "</h2>";
-    html += '<button type="button" class="icon-btn" data-act="next-day" aria-label="次の日">' + RIGHT_SVG + "</button>";
-    html += "</div>";
-    if (!isToday) {
-      html += '<div class="back-today-wrap"><button type="button" class="back-today" data-act="go-today">今日に戻る</button></div>';
-    }
-
-    html += '<div class="week-strip">';
-    var start = addDays(day, -weekday(day));
-    for (var i = 0; i < 7; i++) {
-      var d = addDays(start, i);
-      var st = d > today ? "empty" : dayStatus(d);
-      var cls = "week-cell " + st;
-      if (d === today) cls += " today";
-      if (d === day) cls += " selected";
-      html += '<button type="button" class="' + cls + '" data-act="select-day" data-date="' + d + '" aria-pressed="' + (d === day ? "true" : "false") + '" aria-label="' + escapeHtml(formatMonthDay(d)) + '">';
-      html += '<div class="wd">' + DOW_LABELS[i] + '</div><div class="dn">' + Number(d.slice(8)) + '</div><div class="mark"></div></button>';
-    }
-    html += "</div>";
-
-    html += '<div class="section-h"><h2>' + escapeHtml(headingFor("習慣")) + "</h2>";
-    if (locked && hs.length) html += '<span class="sub">チェックできません</span>';
-    html += '</div><div class="card">';
-    if (!state.habits.length) {
-      html += '<div class="empty">まだ習慣がありません。</div></div>';
-      html += '<div class="btn-row"><button type="button" class="primary" data-act="add-habit">習慣を追加</button></div>';
-    } else if (!hs.length) {
-      html += '<div class="empty">' + (isToday ? "今日は" : "この日は") + "予定されている習慣がありません。</div></div>";
-    } else {
-      hs.forEach(function (h) { html += habitRow(h, day, { locked: locked }); html += habitMonthCalendar(h, day); });
-      html += "</div>";
-    }
-
-    html += '<div class="section-h"><h2>' + escapeHtml(headingFor("予定")) + '</h2><span class="sub">' + (hasData ? evs.length + "件" : "") + '</span></div><div class="card">';
-    if (!hasData) html += '<div class="empty">予定データがありません</div>';
-    else if (!evs.length) html += '<div class="empty">' + (isToday ? "今日の予定はありません。" : "この日の予定はありません。") + "</div>";
-    if (hasData) {
-      evs.forEach(function (ev) { html += eventRow(ev, day); });
-    }
-    html += "</div>";
-
-    html += '<div class="section-h"><h2>締切が近い課題</h2><span class="sub">14日以内</span></div>';
-    if (!asg.length) html += '<div class="card"><div class="empty">直近の未提出課題はありません。</div></div>';
-    else html += assignmentGroupsHtml(asg, true, day);
-    el.innerHTML = html;
   }
 
   function assignmentGroupsHtml(list, compact, origin) {
@@ -1646,109 +1718,6 @@
     }
     html += "</div>";
     return html;
-  }
-
-  function renderHabits() {
-    var el = document.getElementById("page-habits");
-    var html = '<div class="card status-card"><div class="stat-top">';
-    html += statCell(state.habits.length + "<small>件</small>", "習慣");
-    html += statCell(overallStreak() + "<small>日</small>", "連続達成");
-    html += "</div></div>";
-    html += '<div class="section-h"><h2>習慣の一覧</h2><span class="sub">' + state.habits.length + "件</span></div>";
-    html += '<div class="card">';
-    if (!state.habits.length) html += '<div class="empty">習慣を追加すると、今日のチェックと連続日数が記録されます。</div>';
-    state.habits.forEach(function (h) {
-      html += '<div class="row habit-item" data-id="' + escapeHtml(h.id) + '">';
-      html += '<button type="button" class="drag-handle" aria-label="並べ替え">' + GRIP_SVG + "</button>";
-      html += '<div class="grow"><div class="row-title">' + escapeHtml(h.title) + "</div>";
-      html += '<div class="row-meta">' + escapeHtml(scheduleLabel(h)) + " ・ 連続" + streakOf(h) + "日</div></div>";
-      html += '<button type="button" class="edit-btn" data-act="edit-habit" data-id="' + escapeHtml(h.id) + '">編集</button>';
-      html += "</div>";
-    });
-    html += "</div>";
-    html += '<div class="btn-row"><button type="button" class="primary" data-act="add-habit">習慣を追加</button></div>';
-    el.innerHTML = html;
-  }
-
-  function renderLog() {
-    var el = document.getElementById("page-log");
-    var start = monthStart(calCursor);
-    var y = Number(start.slice(0, 4));
-    var m = Number(start.slice(5, 7));
-    var dim = daysInMonth(start);
-    var firstDow = weekday(start);
-    var today = todayYmd();
-    var html = '<div class="cal-nav">';
-    html += '<button type="button" class="icon-btn" data-act="cal-prev" aria-label="前の月">' + LEFT_SVG + "</button>";
-    html += "<h2>" + y + "年" + m + "月</h2>";
-    html += '<button type="button" class="icon-btn" data-act="cal-next" aria-label="次の月">' + RIGHT_SVG + "</button>";
-    html += "</div>";
-    var scheduled = 0, completed = 0;
-    for (var day = 1; day <= dim; day++) {
-      var ds = start.slice(0, 8) + String(day).padStart(2, "0");
-      if (ds > today) continue;
-      var hs = habitsOn(ds);
-      if (!hs.length) continue;
-      scheduled += 1;
-      if (dayStatus(ds) === "all") completed += 1;
-    }
-    html += '<div class="card status-card"><div class="stat-top">';
-    html += statCell(overallStreak() + "<small>日</small>", "連続達成");
-    html += statCell(completed + " <small>/ " + scheduled + "</small>", "今月の達成日");
-    html += "</div>";
-    html += statusBar(completed, scheduled, "今月の達成日");
-    if (scheduled > 0) html += '<div class="stat-note">達成率 ' + Math.round(completed / scheduled * 100) + "%</div>";
-    html += "</div>";
-    html += '<div class="card padded">';
-    html += '<div class="cal-head">' + DOW_LABELS.map(function (w) { return "<span>" + w + "</span>"; }).join("") + "</div>";
-    html += '<div class="cal-grid" id="calGrid">';
-    var cells = firstDow + dim;
-    var total = Math.ceil(cells / 7) * 7;
-    for (var i = 0; i < total; i++) {
-      var dayNum = i - firstDow + 1;
-      if (dayNum < 1 || dayNum > dim) {
-        html += '<div class="cal-day out"></div>';
-        continue;
-      }
-      var d = start.slice(0, 8) + String(dayNum).padStart(2, "0");
-      var st = d > today ? "empty" : dayStatus(d);
-      html += '<button type="button" class="cal-day ' + st + (d === today ? " today" : "") + '" data-act="open-day" data-date="' + d + '">';
-      html += dayNum + '<span class="dot"></span></button>';
-    }
-    html += "</div></div>";
-    html += '<p class="foot-note">色のついた点は、その日の習慣をすべて終えた日（緑）と、一部だけ終えた日（黄）です。未来の日は記録できません。</p>';
-    el.innerHTML = html;
-  }
-
-  function renderTasks() {
-    var el = document.getElementById("page-tasks");
-    var all = sortedAssignments();
-    var list = all.filter(function (a) {
-      if (taskFilter === "open") return !isAssignmentDone(a);
-      return true;
-    });
-    var html = "";
-    if (dataError) html += '<div class="banner">' + escapeHtml(dataError) + "</div>";
-    html += '<div class="filter-row" role="group" aria-label="表示する課題">';
-    html += '<button type="button" class="seg' + (taskFilter === "open" ? " on" : "") + '" data-act="task-filter" data-filter="open" aria-pressed="' + (taskFilter === "open") + '">これから</button>';
-    html += '<button type="button" class="seg' + (taskFilter === "all" ? " on" : "") + '" data-act="task-filter" data-filter="all" aria-pressed="' + (taskFilter === "all") + '">全部</button>';
-    html += "</div>";
-    // 状況カード: 未提出（「これから」の一覧と同じ !isAssignmentDone）と、そのうちの期限切れ
-    var openList = all.filter(function (a) { return !isAssignmentDone(a); });
-    var overCount = openList.filter(function (a) { return dueUrgency(a, todayYmd()).kind === "over"; }).length;
-    html += '<div class="card status-card"><div class="stat-top">';
-    html += statCell(openList.length + "<small>件</small>", "未提出");
-    html += statCell(overCount + "<small>件</small>", "期限切れ", overCount ? "is-danger" : "");
-    html += "</div></div>";
-    if (!all.length) html += '<div class="card"><div class="empty">課題データがまだありません。</div></div>';
-    else if (!list.length) html += '<div class="card"><div class="empty">未提出の課題はありません。</div></div>';
-    else html += assignmentGroupsHtml(list, false, todayYmd());
-    var src = DATA.sources || {};
-    html += '<p class="foot-note">課題は授業管理の記録、予定はカレンダーの控えから読み込んでいます。';
-    if (DATA.generatedAt) html += " データの作成: " + escapeHtml(formatDateTime(DATA.generatedAt)) + "（日本時間）。";
-    if (src.assignmentsNote) html += " 課題表の注記: " + escapeHtml(src.assignmentsNote) + "。";
-    html += " 完了チェックと課題の編集・削除はこの端末にだけ保存されます。</p>";
-    el.innerHTML = html;
   }
 
   function closeSheet() {
@@ -1935,26 +1904,6 @@
     openSheet(html, "confirm");
   }
 
-  function openDay(dateStr) {
-    if (dateStr > todayYmd()) {
-      toast("未来の日は記録できません");
-      return;
-    }
-    var hs = habitsOn(dateStr);
-    var evs = eventsOn(dateStr);
-    var html = '<h3 id="sheetTitle">' + escapeHtml(formatLongDate(dateStr)) + "</h3>";
-    html += '<div class="section-h" style="margin-top:0"><h2>習慣</h2></div><div class="card">';
-    if (!hs.length) html += '<div class="empty">この日の習慣はありません。</div>';
-    hs.forEach(function (h) { html += habitRow(h, dateStr, {}); });
-    html += "</div>";
-    html += '<div class="section-h"><h2>予定</h2></div><div class="card">';
-    if (!evs.length) html += '<div class="empty">この日の予定はありません。</div>';
-    evs.forEach(function (ev) { html += eventRow(ev, dateStr); });
-    html += "</div>";
-    html += '<div class="btn-row"><button type="button" class="secondary" data-act="close-sheet">閉じる</button></div>';
-    openSheet(html, "day");
-  }
-
   function uid() {
     return "h_" + Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
   }
@@ -2091,7 +2040,6 @@
       if (!h) return;
       setChecked(h, date, !isChecked(h, date));
       render();
-      if (sheetMode === "day") openDay(date);
       return;
     }
     if (act === "toggle-assign") {
@@ -2142,13 +2090,14 @@
       t.classList.toggle("on");
       return;
     }
-    if (act === "open-day") { openDay(t.getAttribute("data-date")); return; }
     if (act === "select-day") { setViewDate(t.getAttribute("data-date")); render(); return; }
     if (act === "prev-day") { setViewDate(addDays(viewDate, -1)); render(); return; }
     if (act === "next-day") { setViewDate(addDays(viewDate, 1)); render(); return; }
     if (act === "go-today") { setViewDate(todayYmd()); render(); return; }
-    if (act === "cal-prev") { calCursor = addMonths(calCursor, -1); render(); return; }
-    if (act === "cal-next") { calCursor = addMonths(calCursor, 1); render(); return; }
+    if (act === "month-prev") { calCursor = addMonths(calCursor, -1); render(); return; }
+    if (act === "month-next") { calCursor = addMonths(calCursor, 1); render(); return; }
+    if (act === "edit-habits") { homeMode = "edit"; render(); window.scrollTo(0, 0); return; }
+    if (act === "done-edit") { homeMode = "view"; render(); window.scrollTo(0, 0); return; }
     if (act === "task-filter") { taskFilter = t.getAttribute("data-filter"); render(); return; }
   }
 
@@ -2177,7 +2126,8 @@
 
   function canStartSwipe(x, target) {
     if (habitDrag.active || habitDrag.pending) return false;
-    if (tab !== "today") return false;
+    // ホーム（編集モード以外）と 予定・課題 で動く
+    if (!((tab === "home" && homeMode !== "edit") || tab === "plan")) return false;
     if (sheetMode !== null) return false;
     var overlay = document.getElementById("overlay");
     if (overlay && overlay.classList.contains("show")) return false;
@@ -2212,7 +2162,7 @@
   }
 
   function animateWeekSwitch(delta) {
-    var el = document.getElementById("page-today");
+    var el = document.getElementById("page-" + tab);
     if (!el) return;
     el.style.setProperty("--week-slide-x", delta > 0 ? "28px" : "-28px");
     el.classList.remove("week-anim");
@@ -2287,7 +2237,7 @@
 
 
   function habitItemEls() {
-    return Array.prototype.slice.call(document.querySelectorAll("#page-habits .habit-item"));
+    return Array.prototype.slice.call(document.querySelectorAll("#page-home .habit-item"));
   }
 
   function clearHabitDragTimer() {
@@ -2330,18 +2280,18 @@
   }
 
   function canStartHabitDrag(target) {
-    if (tab !== "habits") return false;
+    if (tab !== "home" || homeMode !== "edit") return false;
     if (sheetMode !== null) return false;
     var overlay = document.getElementById("overlay");
     if (overlay && overlay.classList.contains("show")) return false;
     if (state.habits.length < 2) return false;
     if (!target || !target.closest) return false;
     if (target.closest(".edit-btn") || target.closest('[data-act="add-habit"]')) return false;
-    return !!target.closest("#page-habits .habit-item");
+    return !!target.closest("#page-home .habit-item");
   }
 
   function isHabitHandle(target) {
-    return !!(target && target.closest && target.closest("#page-habits .drag-handle"));
+    return !!(target && target.closest && target.closest("#page-home .drag-handle"));
   }
 
   function habitPlaceholderIndex() {
