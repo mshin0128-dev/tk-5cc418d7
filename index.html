@@ -525,7 +525,7 @@
     .week-cell.empty { padding: 8px 2px 7px; font-size: 16px; color: var(--sub); }
     .week-cell.empty .mark { background: transparent; }
     .week-cell.selected { background: var(--soft); border-color: var(--accent); }
-    .date-nav { margin-bottom: 8px; }
+    .date-nav { margin-bottom: 12px; } /* v2026.12.02h: .cal-nav の既定 12px にそろえる（8px の上書きをやめる） */
     .date-nav h2 { font-size: 16px; text-align: center; }
     .back-today-wrap {
       display: flex;
@@ -587,7 +587,7 @@
     .seg svg { width: 16px; height: 16px; flex: none; }
     .seg.on { background: var(--accent); color: var(--on-accent); }
     .due-soon { color: var(--warn); font-weight: 700; }
-    .due-soon-block { margin-top: 12px; border: 1.5px solid var(--danger); }
+    .due-soon-block { margin-top: 12px; margin-bottom: 12px; border: 1.5px solid var(--danger); } /* v2026.12.02h: 直後の日付ナビとのあいだも既定 12px */
     .due-soon-block .due-soon-h { display: flex; align-items: baseline; gap: 8px; padding: 12px 14px 0; font-size: 14px; font-weight: 700; color: var(--text); }
     .due-soon-block .due-soon-h .sub { font-size: 12px; font-weight: 600; color: var(--sub); }
     .due-soon-block .row:first-of-type { border-top: 0; }
@@ -1184,7 +1184,7 @@
   var TZ = "Asia/Tokyo";
   var STORE_KEY = "task_progress_v1";
   var COURSE_STORE_KEY = "course_app_v1"; // 授業管理アプリの保存キー。読んで引き継ぎ、保存時にミラーする（消さない）
-  var VERSION = "v2026.12.02g";
+  var VERSION = "v2026.12.02h";
   var STATUS_FIX_VALUES = { submitted: 1, missed: 1, open: 1 }; // 授業管理アプリの statusFix の値
   var WEEKDAYS = [1, 2, 3, 4, 5];
   var WEEKENDS = [0, 6];
