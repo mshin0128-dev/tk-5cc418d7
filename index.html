@@ -33,6 +33,7 @@
       --warn-soft: #FFF3D6;
       --danger: #BF3558;
       --danger-soft: #FDECEE;
+      --grade-blue: #2F6FED; /* 成績の提出・出席（テーマのティールとは別の青） */
       --tabbar-bg: #FFFFFF;
       --tabbar-border: var(--border);
       --shadow: 0 8px 24px rgba(26,42,38,0.07);
@@ -61,6 +62,7 @@
       --warn-soft: #3A2E14;
       --danger: #E78098;
       --danger-soft: #3A1C1A;
+      --grade-blue: #7AA2FF;
       --tabbar-bg: rgba(26,36,34,0.94);
       --tabbar-border: var(--border);
       --shadow: none;
@@ -585,6 +587,15 @@
     .seg svg { width: 16px; height: 16px; flex: none; }
     .seg.on { background: var(--accent); color: var(--on-accent); }
     .due-soon { color: var(--warn); font-weight: 700; }
+    .due-soon-block { margin-top: 12px; border: 1.5px solid var(--danger); }
+    .due-soon-block .due-soon-h { display: flex; align-items: baseline; gap: 8px; padding: 12px 14px 0; font-size: 14px; font-weight: 700; color: var(--text); }
+    .due-soon-block .due-soon-h .sub { font-size: 12px; font-weight: 600; color: var(--sub); }
+    .due-soon-block .row:first-of-type { border-top: 0; }
+    .due-remain { color: var(--danger); font-weight: 700; }
+    .missed-more { width: 100%; min-height: 44px; border: 0; border-top: 1px solid var(--border); background: transparent; color: var(--accent-text); font-size: 14px; font-weight: 600; }
+    .cal-legend { display: flex; flex-wrap: wrap; gap: 2px 10px; padding: 8px 4px 2px; font-size: 11px; color: var(--sub); }
+    .cal-legend .cal-mk { display: inline-flex; }
+    .att-rec-sub { display: flex; justify-content: flex-end; margin: -2px 2px 6px; }
     .due-over { color: var(--danger); font-weight: 700; }
     .banner {
       background: var(--warn-soft);
@@ -1006,6 +1017,7 @@
     .cal-mk.k-makeup { color: var(--accent-text); }
     .cal-mk.k-event { color: var(--ok); }
     .cal-mk.k-holiday { color: var(--danger); }
+    .cal-mk.k-noclass, .cal-mk.k-off { color: var(--sub); }
     .cal-detail { margin-top: 8px; border-top: 1px solid var(--border); }
     .cal-detail-h { font-size: 12px; font-weight: 600; color: var(--sub); padding: 10px 4px 4px; font-variant-numeric: tabular-nums; }
     .cal-detail .row { padding: 8px 4px; }
@@ -1037,6 +1049,8 @@
     .att-bar .u { background: var(--warn); }
     .att-nums { display: flex; flex-wrap: wrap; gap: 2px 12px; font-size: 13px; color: var(--sub); font-variant-numeric: tabular-nums; }
     .att-nums b { color: var(--text); }
+    .att-remain { font-size: 14px; font-weight: 700; color: var(--text); margin-top: 6px; font-variant-numeric: tabular-nums; }
+    .plain-row .att-remain { font-size: 13px; margin-top: 2px; }
     .app-record-note { font-size: 12px; font-weight: 600; color: var(--accent-text); margin-top: 4px; }
     .warn-text { color: var(--warn); }
     .plain-row { font-size: 14px; color: var(--text); padding: 10px 14px; border-top: 1px solid var(--border); overflow-wrap: anywhere; }
@@ -1046,30 +1060,20 @@
     .grade-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 0 2px 10px; }
     .legend-row { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--sub); }
     .legend-sw { width: 10px; height: 10px; border-radius: 3px; flex: none; }
-    .legend-sw.est { background: var(--accent); }
+    .legend-sw.got { background: var(--grade-blue); }
     .legend-sw.lost { background: var(--danger); }
-    .legend-sw.undet-fill { background: var(--line-strong); }
-    .legend-sw.undet-empty { border: 1.5px solid var(--line-strong); }
+    .legend-sw.empty { border: 1.5px solid var(--line-strong); }
     .grade-cat { margin-top: 10px; }
-    .grade-cat-label { font-size: 12px; font-weight: 600; color: var(--sub); font-variant-numeric: tabular-nums; }
-    .grade-bar { display: flex; height: 18px; border: 1.5px solid var(--line-strong); border-radius: 8px; overflow: hidden; margin-top: 4px; min-width: 0; }
-    .grade-bar > div {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      min-width: 0;
-      overflow: hidden;
-      white-space: nowrap;
-      font-size: 10.5px;
-      font-weight: 700;
-      line-height: 1;
-      color: var(--on-accent);
-      font-variant-numeric: tabular-nums;
-    }
-    .grade-bar .seg-est { background: var(--accent); }
-    .grade-bar .seg-lost { background: var(--danger); }
-    .grade-bar .seg-undet-fill { background: var(--line-strong); color: var(--text); }
-    .grade-bar .seg-undet-empty { background: transparent; color: var(--sub); }
+    .grade-cat-label { font-size: 12px; font-weight: 600; color: var(--sub); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+    .grade-cat-text { font-size: 13px; color: var(--text); margin-top: 2px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+    .session-bar { display: grid; grid-template-columns: repeat(var(--seg-n, 14), minmax(0, 1fr)); gap: 3px; margin-top: 5px; min-width: 0; }
+    .session-bar > span { display: block; height: 16px; min-width: 0; border-radius: 4px; border: 1.5px solid transparent; }
+    .session-bar > .s-got { background: var(--grade-blue); border-color: var(--grade-blue); }
+    .session-bar > .s-lost { background: var(--danger); border-color: var(--danger); }
+    .session-bar > .s-empty { background: transparent; border-color: var(--line-strong); }
+    .grade-cat-label.sub-bar { margin-top: 8px; }
+    .session-meta { font-size: 12px; color: var(--sub); margin-top: 4px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+    .tennis-pts { font-size: 14px; font-weight: 700; color: var(--text); margin-top: 6px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
     .grade-sum { font-size: 12px; color: var(--sub); margin-top: 6px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
     .grade-list { margin-top: 8px; font-size: 13px; }
     .grade-group-h { margin: 14px 0 0; font-size: 12px; font-weight: 600; color: var(--sub); letter-spacing: .04em; }
@@ -1097,6 +1101,7 @@
     /* ---- 課題（授業管理アプリから移した表示） ---- */
     .section-h.sub-h { margin-top: 14px; }
     .section-h.sub-h h2 { color: var(--text); }
+    .section-h h2 .h2-count { margin-left: 8px; font-size: 12px; font-weight: 600; color: var(--sub); }
     .src-label { color: var(--sub); }
     .btn-col { display: flex; flex-direction: column; gap: 8px; margin: 12px 0 4px; }
     .btn-col > * { width: 100%; }
@@ -1178,7 +1183,7 @@
   var TZ = "Asia/Tokyo";
   var STORE_KEY = "task_progress_v1";
   var COURSE_STORE_KEY = "course_app_v1"; // 授業管理アプリの保存キー。読んで引き継ぎ、保存時にミラーする（消さない）
-  var VERSION = "v2026.12.02e";
+  var VERSION = "v2026.12.02f";
   var STATUS_FIX_VALUES = { submitted: 1, missed: 1, open: 1 }; // 授業管理アプリの statusFix の値
   var WEEKDAYS = [1, 2, 3, 4, 5];
   var WEEKENDS = [0, 6];
@@ -1202,6 +1207,7 @@
   var schoolSeg = "att"; // 出欠・成績のセグメント（保存しない。既定は出欠）
   var recentDone = {}; // 「これから」で今完了にした課題 → 完了前にいた区分（missed / unknown / open）。タブ・絞り込みを変えるまでその場に残す
   var submittedListOpen = false; // 「全部」の提出済み一覧の開閉（保存しない）
+  var missedListOpen = false; // 出し忘れが多いときの開閉（保存しない）
   var attProgressCache = {};
   var homeMode = "view"; // "view" | "edit"（保存しない。タブを移ると view に戻る）
   var viewDate = todayYmd();
@@ -2039,6 +2045,8 @@
     if (hasData) html += '<div class="stat-meta">' + (isToday ? "今日の予定 " : "この日の予定 ") + evs.length + "件</div>";
     html += "</div>";
 
+    html += dueSoonHtml();
+
     html += dateNavHtml(day, isToday);
     html += weekStripHtml(day, today);
 
@@ -2059,7 +2067,7 @@
     if (!all.length) html += '<div class="card"><div class="empty">課題データがまだありません。</div></div>';
     else if (!list.length) html += '<div class="card"><div class="empty">未提出の課題はありません。</div></div>';
     else if (taskFilter === "open") html += openAssignmentsHtml(list, today);
-    else html += assignmentGroupsHtml(list, false, today);
+    else html += allAssignmentsHtml(list, today);
     html += weeklyCardHtml();
     if (taskFilter === "all" && all.length) html += submittedSectionHtml(all);
 
@@ -2096,26 +2104,87 @@
     return html;
   }
 
-  // 「これから」: 出し忘れ → 要確認 → 未完了（日付グループ）の順
+  // 期限が24時間以内（未完了で、残りが 0 より大きく 24 時間未満。ちょうど24時間・期限切れは入れない）。
+  // 残りは分単位で見る（表示が「あと○時間○分」なので、24時間0分に届かない秒の端数では入れない）
+  function dueSoonList() {
+    var now = todayDate().getTime();
+    return sortedAssignments().filter(function (a) {
+      if (!a.due || isAssignmentDone(a)) return false;
+      var d = parseISO(a.due);
+      if (!d || isNaN(d.getTime())) return false;
+      var diff = d.getTime() - now;
+      if (!(diff > 0)) return false;
+      return Math.ceil(diff / 60000) < 24 * 60;
+    });
+  }
+
+  function dueSoonHtml() {
+    var list = dueSoonList();
+    if (!list.length) return "";
+    var today = todayYmd();
+    var html = '<div class="card due-soon-block" id="dueSoon" data-section="due-soon">';
+    html += '<div class="due-soon-h">期限が24時間以内<span class="sub">' + list.length + "件</span></div>";
+    list.forEach(function (a) {
+      var d = parseISO(a.due);
+      var rem = remainInfo(a.due);
+      var when = (ymd(d) === today ? "今日 " : formatMD(ymd(d)) + " ") + formatTime(d) + " まで";
+      html += '<div class="row"><div class="grow"><div class="row-title">' + escapeHtml(a.title) + "</div>" +
+        '<div class="row-meta">' + escapeHtml((a.course || "") + " ・ " + when) + (rem ? ' ・ <span class="due-remain">' + escapeHtml(rem.text) + "</span>" : "") + "</div></div></div>";
+    });
+    return html + "</div>";
+  }
+
+  function dueTimeOf(a) {
+    var d = a && a.due ? parseISO(a.due) : null;
+    return d && !isNaN(d.getTime()) ? d.getTime() : null;
+  }
+
+  // 出し忘れの区画（新しい順。件数を見出しに。多いときだけ折りたたむ）
+  var MISSED_FOLD_AT = 6;
+  function missedSectionHtml(items, today) {
+    var list = items.slice().sort(function (a, b) {
+      var ta = dueTimeOf(a);
+      var tb = dueTimeOf(b);
+      if (ta === tb) return 0;
+      if (ta == null) return 1;
+      if (tb == null) return -1;
+      return tb - ta;
+    });
+    var html = '<div data-section="missed" id="missedList">';
+    html += '<div class="section-h sub-h"><h2>出し忘れ<span class="h2-count">' + list.length + "件</span></h2></div>";
+    var fold = list.length >= MISSED_FOLD_AT && !missedListOpen;
+    var shown = fold ? list.slice(0, 3) : list;
+    html += '<div class="card">' + shown.map(function (a) { return assignmentRow(a, false, today); }).join("");
+    if (list.length >= MISSED_FOLD_AT) {
+      html += '<button type="button" class="missed-more" data-act="toggle-missed" aria-expanded="' + (missedListOpen ? "true" : "false") + '">' +
+        (missedListOpen ? "閉じる" : "残り" + (list.length - 3) + "件も見る") + "</button>";
+    }
+    return html + "</div></div>";
+  }
+
+  // 「これから」: 未完了（日付グループ・近い順）→ 要確認 → 出し忘れ（新しい順）
   function openAssignmentsHtml(list, today) {
     var missed = list.filter(function (a) { return openSectionOf(a) === "missed"; });
     var unknown = list.filter(function (a) { return openSectionOf(a) === "unknown"; });
     var rest = list.filter(function (a) { return openSectionOf(a) === "open"; });
-    var html = "";
-    if (missed.length) {
-      html += '<div class="section-h sub-h"><h2>出し忘れ</h2><span class="sub">' + missed.length + "件</span></div>";
-      html += '<div class="card">' + missed.map(function (a) { return assignmentRow(a, false, today); }).join("") + "</div>";
-    }
+    var html = '<div class="section-h sub-h"><h2>未完了</h2>' + (rest.length ? '<span class="sub">' + rest.length + "件</span>" : "") + "</div>";
+    if (rest.length) html += assignmentGroupsHtml(rest, false, today);
+    else html += '<div class="card"><div class="empty">未完了の課題はありません</div></div>';
     if (unknown.length) {
       html += '<div class="section-h sub-h"><h2>要確認（提出したか・受理されたか不明）</h2><span class="sub">' + unknown.length + "件</span></div>";
       html += '<div class="card">' + unknown.map(function (a) { return assignmentRow(a, false, today); }).join("") + "</div>";
     }
-    if (rest.length) {
-      if (missed.length || unknown.length) html += '<div class="section-h sub-h"><h2>未完了</h2><span class="sub">' + rest.length + "件</span></div>";
-      html += assignmentGroupsHtml(rest, false, today);
-    } else if (missed.length || unknown.length) {
-      html += '<div class="section-h sub-h"><h2>未完了</h2></div><div class="card"><div class="empty">未完了の課題はありません</div></div>';
-    }
+    if (missed.length) html += missedSectionHtml(missed, today);
+    return html;
+  }
+
+  // 「全部」: 日付グループは新しい順（日付未定は末尾）。出し忘れは日付グループから外して専用の区画へ
+  function allAssignmentsHtml(list, today) {
+    var missed = list.filter(function (a) { return assignmentStatus(a) === "missed"; });
+    var rest = list.filter(function (a) { return assignmentStatus(a) !== "missed"; });
+    var html = "";
+    if (rest.length) html += assignmentGroupsHtml(rest, false, today, true);
+    if (missed.length) html += missedSectionHtml(missed, today);
     return html;
   }
 
@@ -2203,13 +2272,20 @@
     copyText(lines.join("\n"), "コピーしました");
   }
 
-  function assignmentGroupsHtml(list, compact, origin) {
+  // newestFirst: 日付グループを新しい順（降順）にする。日付未定は日付グループの末尾
+  function assignmentGroupsHtml(list, compact, origin, newestFirst) {
     var groups = [];
     var byKey = {};
     list.forEach(function (a) {
       var k = dueYmd(a) || "none";
       if (!byKey[k]) { byKey[k] = { key: k, items: [] }; groups.push(byKey[k]); }
       byKey[k].items.push(a);
+    });
+    groups.sort(function (x, y) {
+      if (x.key === y.key) return 0;
+      if (x.key === "none") return 1;
+      if (y.key === "none") return -1;
+      return newestFirst ? (x.key < y.key ? 1 : -1) : (x.key < y.key ? -1 : 1);
     });
     var html = "";
     groups.forEach(function (g) {
@@ -2388,57 +2464,15 @@
       el.innerHTML = html + courseDataMissingHtml("時間割");
       return;
     }
-    html += dateNavHtml(day, day === today);
-    html += dayCardsHtml(day, today);
-    html += timetableHtml(day, today);
+    // 上から: 今週の時間割（今日を含む週だけ）→ カレンダー → 集中講義 → 授業の出欠を記録（カレンダーで選んだ日）
+    html += timetableHtml(today, today);
     html += schedCalendarHtml(day, today);
     html += intensiveHtml();
-    html += upcomingExceptionsHtml(today);
+    html += attRecordHtml(day, today);
     el.innerHTML = html;
   }
 
-  function classItemHtml(item) {
-    var c = item.course;
-    var pt = item.period ? periodTime(item.period) : null;
-    var when = item.period ? c.slot_label : (item.time || "時限未確認");
-    var timeLabel = pt ? pt.start + "〜" + pt.end : "";
-    var chips = "";
-    if (item.status === "cancelled") chips += chipHtml("gray", String(item.label || "").trim() ? item.label : "休講");
-    (item.badges || []).forEach(function (b) { chips += chipHtml("warn", b); });
-    if (item.status === "makeup") chips += '<span class="chip">補講/振替</span>';
-    var mark = c.att_counts ? '<span class="att-mark" aria-label="出席が成績に入る">出</span>' : "";
-    return '<button type="button" class="class-item' + (item.status === "cancelled" ? " cancelled" : "") + '" data-act="open-course" data-course="' + escapeHtml(c.id) + '">' +
-      '<span class="cname">' + escapeHtml(c.short) + mark + "</span>" +
-      '<span class="cwhen">' + escapeHtml(when) + (timeLabel ? " " + escapeHtml(timeLabel) : "") + "</span>" +
-      (chips ? '<span class="chips">' + chips + "</span>" : "") + "</button>";
-  }
-
-  function dayCardsHtml(day, today) {
-    function rel(d) {
-      if (d === today) return "今日";
-      if (d === addDays(today, 1)) return "明日";
-      if (d === addDays(today, -1)) return "昨日";
-      if (d === addDays(today, 2)) return "明後日";
-      return "";
-    }
-    function block(d) {
-      var list = classesOn(d);
-      var noteH = holidayUnknownNote(d);
-      var body = "";
-      if (!list.length) body = '<div class="class-item"><span class="cwhen">授業なし</span></div>';
-      else list.forEach(function (it) { body += classItemHtml(it); });
-      openDuesOn(d).forEach(function (a) {
-        var c = courseById(a.course_id);
-        body += '<div class="class-item"><span class="cwhen">締切: ' + escapeHtml(truncateLabel((c ? c.short + " " : "") + a.title, 18)) + "</span></div>";
-      });
-      var r = rel(d);
-      return '<div class="card day-card"><div class="day-card-h">' + (r ? escapeHtml(r) + "　" : "") + escapeHtml(formatShortDate(d)) +
-        (noteH && chipHtml("warn", noteH) ? " " + chipHtml("warn", noteH) : "") + "</div>" + body + "</div>";
-    }
-    return '<div class="day-cards">' + block(day) + block(addDays(day, 1)) + "</div>";
-  }
-
-  // 見ている日を含む週（月〜金）の時間割。休講・テストなどはその週の日付で印を出す
+  // 今日を含む週（月〜金）の時間割。週の切替はしない。休講・テストなどはその週の日付で印を出す
   function timetableHtml(day, today) {
     var mon = addDays(day, -weekdayMon0(day));
     var dates = [0, 1, 2, 3, 4].map(function (i) { return addDays(mon, i); });
@@ -2484,6 +2518,10 @@
   function calMarkers(dateStr) {
     var seen = {};
     var out = [];
+    if (acadNoClassLabel(dateStr) && !exceptionsOn(dateStr).some(function (e) { return !e.course_id; })) {
+      seen.noclass = true;
+      out.push({ k: "noclass", t: "休", name: "授業なし（学年暦）" });
+    }
     exceptionsOn(dateStr).forEach(function (e) {
       var kd = CAL_KINDS[e.type];
       if (!kd || seen[kd.k]) return;
@@ -2520,6 +2558,12 @@
       d = addDays(d, 1);
     }
     html += "</div>";
+    html += '<div class="cal-legend" aria-hidden="true">' +
+      '<span class="cal-mk k-off"><i></i>休 休講・授業なし</span>' +
+      '<span class="cal-mk k-test"><i></i>テ テスト</span>' +
+      '<span class="cal-mk k-makeup"><i></i>振 振替・補講</span>' +
+      '<span class="cal-mk k-event"><i></i>行 行事</span>' +
+      '<span class="cal-mk k-holiday"><i></i>祝 祝日</span></div>';
     html += schedDayDetailHtml(day, today);
     html += "</div>";
     return html;
@@ -2528,8 +2572,10 @@
   function schedDayDetailHtml(day, today) {
     var exc = exceptionsOn(day);
     var dues = openDuesOn(day);
+    var acad = acadNoClassLabel(day);
     var html = '<div class="cal-detail"><div class="cal-detail-h">' + escapeHtml(formatShortDate(day)) + (day === today ? "　今日" : "") + "</div>";
-    if (!exc.length && !dues.length) return html + '<div class="empty">授業の変更・締切はありません</div></div>';
+    if (acad) html += '<div class="row"><div class="grow"><div class="row-title">' + escapeHtml(acad) + '</div><div class="row-meta">学年暦</div></div></div>';
+    if (!exc.length && !dues.length) return html + (acad ? "" : '<div class="empty">授業の変更・締切はありません</div>') + "</div>";
     exc.forEach(function (e) {
       var c = courseById(e.course_id);
       var kd = CAL_KINDS[e.type];
@@ -2558,18 +2604,119 @@
     return html + "</div>";
   }
 
-  function upcomingExceptionsHtml(today) {
-    var list = exceptionList().filter(function (e) { return e.date >= today; })
-      .sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; }).slice(0, 8);
-    var html = '<div class="section-h"><h2>今後の休講・振替・テスト</h2></div>';
-    if (!list.length) return html + '<div class="card"><div class="empty">今のところありません</div></div>';
-    html += '<div class="card">';
-    list.forEach(function (e) {
-      var c = courseById(e.course_id);
-      html += '<div class="row"><div class="grow"><div class="row-title">' + escapeHtml((c ? c.short + " " : "") + e.label) + "</div>" +
-        '<div class="row-meta">' + escapeHtml(formatShortDate(e.date)) + (e.note ? " ・ " + escapeHtml(e.note) : "") + "</div></div></div>";
+  // ---------------- 学年暦と授業回数（2026年度後期） ----------------
+  // 出典: 京都大学 学年暦、国際高等教育院 2026 年度 授業日カレンダー（calendar-ref/session_counts.txt）。
+  // 授業期間 2026-10-01〜2027-01-22。冬季休業 12/29〜1/3、11月祭 11/20〜11/24、祝日 10/12・11/3・11/23・1/11、1/15 休止。
+  // 10/15（木）は月曜授業、11/26（木）は火曜授業。1/20（水）は振替可能日で通常の水曜授業ではない。試験期間は数えない。
+  // 曜日（月=0）ごとの通常の授業日（各 14 日）
+  var ACAD_CLASS_DAYS = {
+    0: ["2026-10-05", "2026-10-15", "2026-10-19", "2026-10-26", "2026-11-02", "2026-11-09", "2026-11-16", "2026-11-30", "2026-12-07", "2026-12-14", "2026-12-21", "2026-12-28", "2027-01-04", "2027-01-18"],
+    1: ["2026-10-06", "2026-10-13", "2026-10-20", "2026-10-27", "2026-11-10", "2026-11-17", "2026-11-26", "2026-12-01", "2026-12-08", "2026-12-15", "2026-12-22", "2027-01-05", "2027-01-12", "2027-01-19"],
+    2: ["2026-10-07", "2026-10-14", "2026-10-21", "2026-10-28", "2026-11-04", "2026-11-11", "2026-11-18", "2026-11-25", "2026-12-02", "2026-12-09", "2026-12-16", "2026-12-23", "2027-01-06", "2027-01-13"],
+    3: ["2026-10-01", "2026-10-08", "2026-10-22", "2026-10-29", "2026-11-05", "2026-11-12", "2026-11-19", "2026-12-03", "2026-12-10", "2026-12-17", "2026-12-24", "2027-01-07", "2027-01-14", "2027-01-21"],
+    4: ["2026-10-02", "2026-10-09", "2026-10-16", "2026-10-23", "2026-10-30", "2026-11-06", "2026-11-13", "2026-11-27", "2026-12-04", "2026-12-11", "2026-12-18", "2026-12-25", "2027-01-08", "2027-01-22"]
+  };
+  var ACAD_CLASS_START = "2026-10-01";
+  var ACAD_CLASS_END = "2027-01-22";
+  // 授業期間中の平日で、学年暦で授業が無い日（カレンダーの印と詳細に使う）
+  var ACAD_NO_CLASS = [
+    { from: "2026-10-12", to: "2026-10-12", label: "スポーツの日（授業なし）" },
+    { from: "2026-11-03", to: "2026-11-03", label: "文化の日（授業なし）" },
+    { from: "2026-11-20", to: "2026-11-24", label: "11月祭のため授業休止" },
+    { from: "2026-12-29", to: "2027-01-03", label: "冬季休業" },
+    { from: "2027-01-11", to: "2027-01-11", label: "成人の日（授業なし）" },
+    { from: "2027-01-15", to: "2027-01-15", label: "全学共通科目は授業休止" }
+  ];
+  // 科目ごとの総授業回数（学年暦の曜日別14回から、exceptions の休講を引き補講・振替を足した数。特別研究は数えられない）
+  var COURSE_SESSION_TOTALS = {
+    math_stat: 13, steel: 14, rc: 14, kenchiku_seisan: 14, onnetsu: 14, bibun: 14,
+    kozo_kaiseki: 14, taishin: 14, undo_kagaku: 14, tennis: 14, shoken: 14, stat_intro: 14
+  };
+  // 出席バーだけ、行事（建築生産Ⅱの現場見学会）を1回として足す科目
+  var ATT_EXTRA_EVENT_COURSES = { kenchiku_seisan: true };
+
+  function acadNoClassLabel(dateStr) {
+    var wd = weekdayMon0(dateStr);
+    if (wd > 4 || dateStr < ACAD_CLASS_START || dateStr > ACAD_CLASS_END) return null;
+    for (var i = 0; i < ACAD_NO_CLASS.length; i++) {
+      var r = ACAD_NO_CLASS[i];
+      if (dateStr >= r.from && dateStr <= r.to) return r.label;
+    }
+    return null;
+  }
+
+  function courseOf(x) { return typeof x === "string" ? courseById(x) : x; }
+
+  // その科目の授業日（学年暦の曜日別の授業日 − その科目の休講 ＋ 補講・振替）。数えられない科目は null
+  function classSessionDates(course) {
+    var c = courseOf(course);
+    if (!c || c.intensive || c.day == null || !ACAD_CLASS_DAYS[c.day]) return null;
+    var base = ACAD_CLASS_DAYS[c.day];
+    var cancel = {};
+    var extra = [];
+    exceptionList().forEach(function (e) {
+      if (e.course_id !== c.id) return;
+      if (e.type === "cancel" || e.type === "holiday_off") cancel[e.date] = true;
+      else if (e.type === "makeup" && e.date >= ACAD_CLASS_START && e.date <= ACAD_CLASS_END) extra.push(e.date);
     });
-    return html + "</div>";
+    // 学年暦で元々授業が無い日の休講は、base に無いので二重には引かれない
+    var dates = base.filter(function (d) { return !cancel[d]; }).concat(extra);
+    dates.sort();
+    return dates;
+  }
+
+  // 総授業回数（data.json に session_total があればそれを優先。無ければ固定表、無ければ学年暦から数えた数）
+  function classSessionTotal(course) {
+    var c = courseOf(course);
+    if (!c) return null;
+    if (typeof c.session_total === "number" && c.session_total > 0) return c.session_total;
+    if (Object.prototype.hasOwnProperty.call(COURSE_SESSION_TOTALS, c.id)) return COURSE_SESSION_TOTALS[c.id];
+    var ds = classSessionDates(c);
+    return ds ? ds.length : null;
+  }
+
+  // 残り授業回数（今日より後）。{ kind: "exact", n, label } または { kind: "unknown", label }
+  function remainingClassCount(course, today) {
+    var c = courseOf(course);
+    today = today || todayYmd();
+    var ds = c ? classSessionDates(c) : null;
+    if (!ds) return { kind: "unknown", label: "不明" };
+    var n = ds.filter(function (d) { return d > today; }).length;
+    return { kind: "exact", n: n, label: "残り" + n + "回" };
+  }
+
+  // 出席の回数の枠（建築生産Ⅱは見学会を足す）。{ total, remaining }
+  function attendanceSessions(c, today) {
+    var total = classSessionTotal(c);
+    var rem = remainingClassCount(c, today);
+    if (!total || rem.kind !== "exact") return null;
+    var remaining = rem.n;
+    if (ATT_EXTRA_EVENT_COURSES[c.id]) {
+      exceptionList().forEach(function (e) {
+        if (e.course_id === c.id && e.type === "event") {
+          total += 1;
+          if (e.date > today) remaining += 1;
+        }
+      });
+    }
+    return { total: total, remaining: Math.min(remaining, total) };
+  }
+
+  // 出席・欠席の数（md の記録 ＋ アプリで付けた記録。md の欠席日と同じ日のアプリ記録は二重に数えない）
+  function attendanceTally(c) {
+    var att = c.attendance || {};
+    var absentDates = {};
+    (att.absent_dates || []).forEach(function (d) { absentDates[d] = true; });
+    var p = att.present || 0;
+    var a = att.absent || 0;
+    Object.keys(state.attendance).forEach(function (k) {
+      var parts = k.split("|");
+      if (parts[1] !== c.id || absentDates[parts[0]]) return;
+      var v = state.attendance[k] && state.attendance[k].v;
+      if (v === "present") p++;
+      else if (v === "absent") a++;
+    });
+    return { present: p, absent: a, unknown: att.unknown || 0 };
   }
 
   // ---------------- 成績の分類・出席の進み ----------------
@@ -2593,35 +2740,13 @@
     return "other";
   }
 
+  // 出席の進み（総回数は学年暦から。term.end は試験期間の終わりなので使わない）
   function attendanceProgress(c) {
-    if (!c || c.intensive || c.day == null || !c.attendance || !c.attendance.tracked || !DATA.term) return null;
-    if (Object.prototype.hasOwnProperty.call(attProgressCache, c.id)) return attProgressCache[c.id];
-    var count = 0;
-    for (var d = DATA.term.start; d <= DATA.term.end; d = addDays(d, 1)) {
-      if (weekdayMon0(d) === c.day) count++;
-    }
-    var off = {};
-    var extra = 0;
-    exceptionList().forEach(function (e) {
-      if (e.type === "makeup" && e.course_id === c.id) { extra++; return; }
-      if (e.type === "swap_day") {
-        if (c.day === weekdayMon0(e.date)) off[e.date] = true;
-        else if (e.weekday_as != null && c.day === e.weekday_as) {
-          var cancelled = exceptionList().some(function (x) { return x.date === e.date && x.course_id === c.id && x.type === "cancel"; });
-          if (!cancelled) extra++;
-        }
-        return;
-      }
-      if (e.type === "cancel" && e.course_id === c.id) { off[e.date] = true; return; }
-      if (!e.course_id && (e.type === "holiday_off" || e.type === "holiday_unknown" || e.type === "cancel")) off[e.date] = true;
-    });
-    (c.attendance.cancelled_dates || []).forEach(function (ds) { off[ds] = true; });
-    Object.keys(off).forEach(function (ds) { if (weekdayMon0(ds) === c.day) count--; });
-    count += extra;
-    var att = c.attendance;
-    var res = count > 0 ? { total: count, elapsed: att.present + att.absent + att.unknown, present: att.present } : null;
-    attProgressCache[c.id] = res;
-    return res;
+    if (!c || c.intensive || c.day == null || !c.attendance || !c.attendance.tracked) return null;
+    var ses = attendanceSessions(c, todayYmd());
+    if (!ses) return null;
+    var t = attendanceTally(c);
+    return { total: ses.total, elapsed: Math.min(ses.total, t.present + t.absent + t.unknown), present: Math.min(ses.total, t.present) };
   }
 
   function attendanceScore(c, g) {
@@ -2635,7 +2760,7 @@
 
   function attendanceProgressHtml(g, sc) {
     return '<div class="gi-progress">現在 ' + sc.earned.toFixed(1) + "点 / 現時点の上限 " + sc.upper.toFixed(1) + "点（満点" + g.points + "点）</div>" +
-      '<div class="gi-progress-sub">出席 ' + sc.prog.present + "/" + sc.prog.elapsed + "回 ・ 全" + sc.prog.total + "回（推定）</div>";
+      '<div class="gi-progress-sub">出席 ' + sc.prog.present + "/" + sc.prog.elapsed + "回 ・ 全" + sc.prog.total + "回（学年暦から）</div>";
   }
 
   function groupedGradeItemsHtml(c, itemFn) {
@@ -2730,7 +2855,7 @@
       el.innerHTML = html + courseDataMissingHtml(schoolSeg === "grade" ? "成績" : "出欠");
       return;
     }
-    html += schoolSeg === "grade" ? gradeHtml() : attendanceHtml(viewDate, today);
+    html += schoolSeg === "grade" ? gradeHtml() : attendanceHtml(today);
     el.innerHTML = html;
   }
 
@@ -2746,17 +2871,12 @@
     render();
   }
 
-  function attendanceHtml(day, today) {
+  // 時間割タブの下: カレンダーで選んだ日の、授業ごとの出席・欠席（保存先は state.attendance。両方のキーへ）
+  function attRecordHtml(day, today) {
     var isToday = day === today;
-    var html = '<div class="cal-nav date-nav">';
-    html += '<button type="button" class="icon-btn" data-act="prev-day" aria-label="前の日">' + LEFT_SVG + "</button>";
-    html += "<h2>" + escapeHtml(formatMonthDay(day)) + "の出欠</h2>";
-    html += '<button type="button" class="icon-btn" data-act="next-day" aria-label="次の日">' + RIGHT_SVG + "</button>";
-    html += "</div>";
-    if (!isToday) html += '<div class="back-today-wrap"><button type="button" class="back-today" data-act="go-today">今日に戻る</button></div>';
-
     var list = classesOn(day).filter(function (it) { return it.status !== "cancelled"; });
-    html += '<div class="section-h"><h2>授業の出欠を記録</h2><span class="sub">' + escapeHtml(formatShortDate(day)) + "</span></div>";
+    var html = '<div class="section-h"><h2>授業の出欠を記録</h2><span class="sub">' + escapeHtml(formatShortDate(day)) + "</span></div>";
+    if (!isToday) html += '<div class="att-rec-sub"><button type="button" class="back-today" data-act="go-today">今日に戻る</button></div>';
     html += '<div class="card">';
     if (!list.length) {
       html += '<div class="empty">' + (isToday ? "今日は授業がありません" : escapeHtml(formatShortDate(day)) + "は授業がありません") + "</div>";
@@ -2775,26 +2895,38 @@
       });
     }
     html += "</div>";
+    html += '<p class="grid-note">カレンダーで日付を選ぶと、その日の出欠を付けられます。</p>';
+    return html;
+  }
 
+  function remainingHtml(c, today) {
+    var r = remainingClassCount(c, today);
+    return '<div class="att-remain">' + (r.kind === "exact" ? "残り" + r.n + "回" : "残り 不明") + "</div>";
+  }
+
+  // 出欠・成績タブの「出欠」: 科目ごとの出欠と残り授業回数（授業ごとの出席・欠席ボタンは時間割タブ）
+  function attendanceHtml(today) {
+    var html = "";
     var tracked = courseList().filter(function (c) { return c.attendance && c.attendance.tracked; });
     var counts = tracked.filter(function (c) { return c.att_counts; });
     var others = tracked.filter(function (c) { return !c.att_counts; });
     var untracked = courseList().filter(function (c) { return !c.attendance || !c.attendance.tracked; });
     html += '<div class="section-h"><h2>科目ごとの出欠</h2></div><div class="stack">';
-    counts.concat(others).forEach(function (c) { html += courseAttCardHtml(c); });
+    counts.concat(others).forEach(function (c) { html += courseAttCardHtml(c, today); });
     html += "</div>";
     if (untracked.length) {
       html += '<div class="section-h"><h2>出席不要の扱い</h2></div><div class="card">';
-      untracked.forEach(function (c) { html += '<div class="plain-row">' + escapeHtml(c.name) + "</div>"; });
+      untracked.forEach(function (c) { html += '<div class="plain-row"><div>' + escapeHtml(c.name) + "</div>" + remainingHtml(c, today) + "</div>"; });
       html += "</div>";
     }
     var hasRecord = Object.keys(state.attendance).length > 0;
     html += '<div class="btn-row"><button type="button" class="secondary" data-act="copy-attendance"' + (hasRecord ? "" : " disabled") + ">佐藤に渡す用にコピー</button></div>";
     if (!hasRecord) html += '<div class="row-meta center-note">まだ記録がありません</div>';
+    html += '<p class="grid-note">残りは今日より後の授業の回数（学年暦と休講・補講から数えています）。出席・欠席は時間割タブで付けます。</p>';
     return html;
   }
 
-  function courseAttCardHtml(c) {
+  function courseAttCardHtml(c, today) {
     var att = c.attendance;
     var present = att.present || 0;
     var absent = att.absent || 0;
@@ -2821,6 +2953,7 @@
       html += '<div class="app-record-note">アプリ記録 ' + (appPresent ? "+出席" + appPresent + " " : "") + (appAbsent ? "+欠席" + appAbsent : "") + "</div>";
       html += '<div class="row-meta">アプリ分を足すと 出' + (present + appPresent) + "/欠" + (absent + appAbsent) + "</div>";
     }
+    html += remainingHtml(c, today || todayYmd());
     return html + "</div>";
   }
 
@@ -2865,7 +2998,7 @@
     copyText(lines.join("\n"), "コピーしました");
   }
 
-  // ---- 成績バー（カテゴリ別）: { total, est, lost, undet }（点） ----
+  // ---- 成績: 授業回数の等分セグメント（提出・出席＝青 / 出し忘れ・欠席＝赤 / 残り・未記録＝空欄） ----
   function gradeCatEst(items) {
     var r = { total: 0, est: 0, lost: 0, undet: 0 };
     items.forEach(function (g) {
@@ -2881,86 +3014,188 @@
     return r;
   }
 
-  function gradeCatAttendance(c, items) {
-    var r = { total: 0, est: 0, lost: 0, undet: 0 };
-    items.forEach(function (g) {
-      r.total += g.points;
-      var sc = attendanceScore(c, g);
-      if (sc) {
-        r.est += sc.earned;
-        r.lost += sc.upper - sc.earned;
-        r.undet += Math.max(0, g.points - sc.upper);
-      } else {
-        r.undet += g.points;
-      }
-    });
-    return r;
+  function sumPoints(items) {
+    var t = 0;
+    items.forEach(function (g) { t += g.points || 0; });
+    return t;
   }
 
-  // 課題: 提出状況だけで按分（提出した分は満点扱い）。課題データが無い科目は est から
-  function gradeCatAssign(c, items) {
-    var list = (DATA.assignments || []).filter(function (a) { return a.course_id === c.id; });
-    if (!list.length) return gradeCatEst(items);
-    var total = 0;
-    items.forEach(function (g) { total += g.points; });
-    var now = todayDate().getTime();
-    var S = 0;
-    var L = 0;
-    var U = 0;
+  function fmt2(n) {
+    var x = Math.round(n * 100) / 100;
+    return Math.round(x) === x ? String(x) : x.toFixed(2).replace(/0$/, "");
+  }
+
+  // セグメントの数え: { total, got, lost }（empty = total − got − lost）
+  function segCounts(total, got, lost) {
+    total = Math.max(0, total || 0);
+    got = Math.max(0, Math.min(total, got || 0));
+    lost = Math.max(0, Math.min(total - got, lost || 0));
+    return { total: total, got: got, lost: lost, empty: total - got - lost };
+  }
+
+  // 配点を回数で割って点にする
+  function segPoints(points, sc) {
+    if (!(sc.total > 0) || points == null) return null;
+    var per = points / sc.total;
+    return { per: per, est: per * sc.got, lost: per * sc.lost, undet: per * sc.empty };
+  }
+
+  // 等分セグメントのバー。kinds を渡せばその順、無ければ 青→赤→空欄 の順
+  function sessionBarHtml(label, sc, kinds) {
+    var list = kinds || [];
+    if (!kinds) {
+      for (var i = 0; i < sc.got; i++) list.push("got");
+      for (var j = 0; j < sc.lost; j++) list.push("lost");
+      for (var k = 0; k < sc.empty; k++) list.push("empty");
+    }
+    var aria = label + " 全" + list.length + "回: 青" + sc.got + "・赤" + sc.lost + "・空欄" + sc.empty;
+    var html = '<div class="session-bar" data-seg-bar style="--seg-n:' + list.length + '" role="img" aria-label="' + escapeHtml(aria) + '">';
+    list.forEach(function (kd) { html += '<span class="s-' + kd + '"></span>'; });
+    return html + "</div>";
+  }
+
+  // 出席の等分セグメント
+  function attendanceSegCounts(c) {
+    var ses = attendanceSessions(c, todayYmd());
+    if (!ses) return null;
+    var t = attendanceTally(c);
+    return segCounts(ses.total, t.present, t.absent);
+  }
+
+  function isMidtermLike(a) { return /中間|期末/.test(a.title || ""); }
+
+  function isOverdueOpen(a) {
+    var t = dueTimeOf(a);
+    return assignmentStatus(a) === "open" && t != null && t < todayDate().getTime();
+  }
+
+  // 課題の等分セグメント（課題は毎回あるものとして、総授業回数ぶん）
+  function assignSegCounts(c, items) {
+    var total = classSessionTotal(c);
+    if (!total) return null;
+    var list = (DATA.assignments || []).filter(function (a) { return a.course_id === c.id && !isMidtermLike(a); });
+    if (!list.length) {
+      // 課題の記録が無く、配点の根拠が出席（耐震構造の授業内演習など）なら出席で数える
+      var basis = items.map(function (g) { return g.basis || ""; }).join(" ");
+      if (/出席/.test(basis) && c.attendance && c.attendance.tracked) {
+        var t = attendanceTally(c);
+        var r = segCounts(total, t.present, t.absent);
+        r.note = "課題の記録が無いため、出席で数えています";
+        r.fromAttendance = true;
+        return r;
+      }
+      var e = segCounts(total, 0, 0);
+      e.note = "課題の記録がまだありません（空欄＝残り・未記録）";
+      return e;
+    }
+    var got = 0;
+    var lost = 0;
     list.forEach(function (a) {
       var st = assignmentStatus(a);
-      var due = a.due ? parseISO(a.due) : null;
-      var overdue = !!due && due.getTime() < now;
-      if (st === "submitted") S++;
-      else if (st === "missed" || (st === "open" && overdue)) L++;
-      else U++;
+      if (st === "submitted") got++;
+      else if (st === "missed" || isOverdueOpen(a)) lost++;
     });
-    var N = list.length;
-    return { total: total, est: total * S / N, lost: total * L / N, undet: total * U / N };
+    var res = segCounts(total, got, lost);
+    res.note = "課題の記録 " + list.length + "件（提出" + got + "・出し忘れ" + lost + "）";
+    return res;
   }
 
-  // 幅（小数第1位）を最大剰余法で合計 100.0% に揃える
-  function gradeSegWidths(vals, total) {
-    var units = 1000;
-    var floors = [];
-    var rems = [];
-    var sum = 0;
-    vals.forEach(function (v, i) {
-      var x = total > 0 ? Math.max(0, v) / total * units : 0;
-      floors[i] = Math.floor(x);
-      rems.push({ i: i, r: x - floors[i] });
-      sum += floors[i];
+  // 建築生産Ⅱの毎週フォーム（14回）。佐藤の集計の提出数 ＋ アプリで提出にした分
+  function weeklyFormSegCounts(c) {
+    var total = classSessionTotal(c);
+    var w = (Array.isArray(DATA.weekly) ? DATA.weekly : []).filter(function (x) { return x.course_id === c.id; })[0];
+    if (!total || !w) return null;
+    var forms = (DATA.assignments || []).filter(function (a) { return a.course_id === c.id && a.kind === "form"; });
+    var got = Number(w.submitted_count) || 0;
+    var lost = 0;
+    forms.forEach(function (a) {
+      var st = assignmentStatus(a);
+      if (a.sourceStatus !== "submitted" && st === "submitted") got++;
+      else if (st === "missed" || isOverdueOpen(a)) lost++;
     });
-    var left = total > 0 ? units - sum : 0;
-    rems.sort(function (a, b) { return b.r - a.r; });
-    for (var k = 0; k < rems.length && left > 0; k++) {
-      if (vals[rems[k].i] > 0) { floors[rems[k].i]++; left--; }
+    return segCounts(total, got, lost);
+  }
+
+  // 統計入門: 授業1回ごとに、その回のリアぺ＋クイズ。出し忘れが1つでもあれば赤、すべて提出済みなら青、記録が無い回・まだの回は空欄
+  function statIntroSessionKinds(c) {
+    var dates = classSessionDates(c);
+    var total = classSessionTotal(c);
+    if (!dates || !total) return null;
+    var today = todayYmd();
+    var per = dates.map(function () { return []; });
+    (DATA.assignments || []).forEach(function (a) {
+      if (a.course_id !== c.id || isMidtermLike(a)) return;
+      if (!/リアクション|クイズ|感想/.test(a.title || "")) return;
+      var m = (a.title || "").match(/第\s*(\d+)\s*回/) || (a.title || "").match(/クイズ\s*0*(\d+)/);
+      var idx = m ? Number(m[1]) - 1 : -1;
+      if (idx < 0 && a.due) {
+        var dd = dueYmd(a);
+        for (var i = dates.length - 1; i >= 0; i--) { if (dates[i] < dd) { idx = i; break; } }
+      }
+      if (idx >= 0 && idx < per.length) per[idx].push(a);
+    });
+    var kinds = [];
+    for (var n = 0; n < total; n++) {
+      var d = dates[n];
+      var items = per[n] || [];
+      if (!d || d > today || !items.length) { kinds.push("empty"); continue; }
+      var anyLost = items.some(function (a) { return assignmentStatus(a) === "missed" || isOverdueOpen(a); });
+      var allGot = items.every(function (a) { return assignmentStatus(a) === "submitted"; });
+      kinds.push(anyLost ? "lost" : allGot ? "got" : "empty");
     }
-    return floors.map(function (u) { return u / 10; });
+    var sc = segCounts(total,
+      kinds.filter(function (k) { return k === "got"; }).length,
+      kinds.filter(function (k) { return k === "lost"; }).length);
+    return { kinds: kinds, sc: sc, elapsed: dates.filter(function (x) { return x <= today; }).length };
   }
 
-  function gradeCatBarHtml(cat, r, fillUndet) {
-    var label = cat.id === "assign" ? "課題" : cat.label;
-    var cls = ["seg-est", "seg-lost", fillUndet ? "seg-undet-fill" : "seg-undet-empty"];
-    var names = ["得点", "失点", "未確定"];
-    var widths = gradeSegWidths([r.est, r.lost, r.undet], r.total);
-    var segs = "";
-    var aria = [];
-    widths.forEach(function (w, i) {
-      if (w <= 0) return;
-      var pct = Math.round(w);
-      aria.push(names[i] + pct + "%");
-      segs += '<div class="' + cls[i] + '" style="width:' + w + '%">' + (w >= 10 ? pct + "%" : "") + "</div>";
+  function segMetaText(sc, words) {
+    return sc.total + "回（" + words[0] + sc.got + "・" + words[1] + sc.lost + "・" + words[2] + sc.empty + "）";
+  }
+
+  // スポーツ実習ⅠB（テニス）: 成績は出欠だけ。1回あたり 100÷総回数
+  var ATTENDANCE_ONLY_COURSES = { tennis: 100 };
+
+  function attendanceOnlyGradeHtml(c, full) {
+    var sc = attendanceSegCounts(c);
+    if (!sc || !sc.total) return '<p class="row-meta">授業回数が数えられないため推定なし</p>';
+    var total = sc.total;
+    var per = 100 / total; // 100 を総回数で割る
+    var ses = attendanceSessions(c, todayYmd());
+    var unrecorded = Math.max(0, sc.empty - ses.remaining);
+    var pts = { est: per * sc.got, lost: per * sc.lost, undet: per * sc.empty };
+    var html = '<div class="grade-cat"><div class="grade-cat-label">出欠のみで評価（1回あたり ' + full + "÷" + total + " ≒ " + per.toFixed(2) + "点）</div>";
+    html += sessionBarHtml("出席", sc);
+    html += '<div class="session-meta">' + total + "回（出席" + sc.got + "・欠席" + sc.lost + "・残り" + ses.remaining + (unrecorded ? "・未記録" + unrecorded : "") + "）</div>";
+    html += '<div class="tennis-pts">獲得 ' + fmt2(pts.est) + "　失点 " + fmt2(pts.lost) + "　未確定 " + fmt2(pts.undet) + "</div></div>";
+    return html;
+  }
+
+  function statIntroGradeHtml(c) {
+    var r = statIntroSessionKinds(c);
+    if (!r) return "";
+    var html = '<div class="grade-cat"><div class="grade-cat-label">課題（リアぺ・クイズ） 配点不明のため推定</div>';
+    html += sessionBarHtml("課題（リアぺ・クイズ）", r.sc, r.kinds);
+    html += '<div class="session-meta">' + segMetaText(r.sc, ["提出", "出し忘れ", "残り・未記録"]) + "。授業1回につきその回のリアぺ＋クイズを1つと数えた推定です。課題の記録が無い過去の回は空欄。</div>";
+    var mid = (DATA.assignments || []).filter(function (a) { return a.course_id === c.id && /中間/.test(a.title || ""); });
+    mid.forEach(function (a) {
+      html += '<div class="session-meta">' + escapeHtml(a.title) + "（" + escapeHtml(a.dueLabel || "") + "）は毎回のバーに入れず別に数えます: " + statusLabel(assignmentStatus(a)) + "</div>";
     });
-    return '<div class="grade-cat"><div class="grade-cat-label">' + escapeHtml(label) + " " + fmtPts(Math.round(r.total * 10) / 10) + "点</div>" +
-      '<div class="grade-bar" role="img" aria-label="' + escapeHtml(label + " " + aria.join("・")) + '">' + segs + "</div></div>";
+    return html + "</div>";
   }
 
   function gradeBarAndListHtml(c) {
     var att = c.attendance || {};
+    if (ATTENDANCE_ONLY_COURSES[c.id]) {
+      var gt = (c.grading || [])[0];
+      var ht = attendanceOnlyGradeHtml(c, ATTENDANCE_ONLY_COURSES[c.id]);
+      if (gt && gt.basis) ht += '<p class="row-meta">' + escapeHtml(gt.basis) + "</p>";
+      if (att.tracked) ht += '<p class="row-meta">出席 ' + escapeHtml(att.present_note || att.present) + " / 欠席 " + att.absent + " / 不明 " + att.unknown + "</p>";
+      return ht;
+    }
     if (!c.grading_total_known) {
       var g0 = (c.grading || [])[0];
-      var h = '<p class="row-meta">配点が分からないため推定なし</p>';
+      var h = c.id === "stat_intro" ? statIntroGradeHtml(c) : '<p class="row-meta">配点が分からないため推定なし</p>';
       if (g0 && g0.basis) h += '<p class="row-meta">' + escapeHtml(g0.basis) + "</p>";
       if (att.tracked) h += '<p class="row-meta">出席 ' + escapeHtml(att.present_note || att.present) + " / 欠席 " + att.absent + " / 不明 " + att.unknown + "</p>";
       return h;
@@ -2972,16 +3207,51 @@
     var lostSum = 0;
     var undetSum = 0;
     var html = "";
+    function add(r) { knownTotal += r.total; estSum += r.est; lostSum += r.lost; undetSum += r.undet; }
     GRADE_CATS.forEach(function (cat) {
       var items = cats[cat.id];
       if (!items.length) return;
-      var r = cat.id === "attendance" ? gradeCatAttendance(c, items) : cat.id === "assign" ? gradeCatAssign(c, items) : gradeCatEst(items);
-      knownTotal += r.total;
-      estSum += r.est;
-      lostSum += r.lost;
-      undetSum += r.undet;
+      var pts = sumPoints(items);
+      var label = cat.id === "assign" ? "課題" : cat.label;
+      if (cat.id === "attendance" || cat.id === "assign") {
+        var form = cat.id === "attendance" && ATT_EXTRA_EVENT_COURSES[c.id] ? weeklyFormSegCounts(c) : null;
+        var sc = cat.id === "attendance" ? attendanceSegCounts(c) : assignSegCounts(c, items);
+        if (form) {
+          // 建築生産Ⅱの平常点: 配点はフォーム提出率（14回）で数え、出席（見学会を含む）は参考に出す
+          var pf = segPoints(pts, form);
+          add({ total: pts, est: pf.est, lost: pf.lost, undet: pf.undet });
+          var flabel = items.length === 1 ? String(items[0].label || label) : label;
+          html += '<div class="grade-cat"><div class="grade-cat-label">' + escapeHtml(flabel) + " " + fmtPts(pts) + "点 ・ 毎週フォーム（1回あたり " + fmt2(pf.per) + "点）</div>";
+          html += sessionBarHtml("毎週フォーム", form);
+          html += '<div class="session-meta">' + segMetaText(form, ["提出", "出し忘れ", "残り・未記録"]) + "</div>";
+          if (sc) {
+            html += '<div class="grade-cat-label sub-bar">出席（見学会を含む・参考）</div>';
+            html += sessionBarHtml("出席", sc);
+            html += '<div class="session-meta">' + segMetaText(sc, ["出席", "欠席", "残り・未記録"]) + "</div>";
+          }
+          html += "</div>";
+          return;
+        }
+        if (!sc || !sc.total) {
+          var r0 = gradeCatEst(items);
+          add(r0);
+          html += '<div class="grade-cat"><div class="grade-cat-label">' + escapeHtml(label) + " " + fmtPts(pts) + '点</div><div class="grade-cat-text">回数が数えられないため推定なし</div></div>';
+          return;
+        }
+        var p = segPoints(pts, sc);
+        add({ total: pts, est: p.est, lost: p.lost, undet: p.undet });
+        var words = cat.id === "attendance" || sc.fromAttendance ? ["出席", "欠席", "残り・未記録"] : ["提出", "出し忘れ", "残り・未記録"];
+        html += '<div class="grade-cat"><div class="grade-cat-label">' + escapeHtml(label) + " " + fmtPts(pts) + "点（1回あたり " + fmt2(p.per) + "点）</div>";
+        html += sessionBarHtml(label, sc);
+        html += '<div class="session-meta">' + segMetaText(sc, words) + (sc.note ? "。" + escapeHtml(sc.note) : "") + "</div></div>";
+        return;
+      }
+      // 期末・テストなど（1回きり）は回数セグメントにしない
+      var r = gradeCatEst(items);
+      add(r);
       if (cat.id === "other") return;
-      html += gradeCatBarHtml(cat, r, cat.id === "final");
+      var txt = r.est > 0 ? "推定 " + r.est.toFixed(1) + (r.undet > 0 ? " ・ 未確定 " + fmtPts(Math.round(r.undet * 10) / 10) : "") : "未確定";
+      html += '<div class="grade-cat"><div class="grade-cat-label">' + escapeHtml(label) + " " + fmtPts(pts) + '点</div><div class="grade-cat-text">' + escapeHtml(txt) + "</div></div>";
     });
     if (estSum > 0 || lostSum > 0) {
       html += '<div class="grade-sum">確保（推定）' + estSum.toFixed(1) + " ・ 失点（推定）" + lostSum.toFixed(1) + " ・ 未確定 " + fmtPts(Math.round(undetSum * 10) / 10) + "</div>";
@@ -3002,14 +3272,13 @@
   function gradeHtml() {
     var html = '<div class="grade-warn">推定です。シラバスの配点と、出席・提出の記録から計算した目安で、実際の成績とは違います</div>';
     html += '<div class="grade-legend">' +
-      '<span class="legend-row"><span class="legend-sw est"></span>得点</span>' +
-      '<span class="legend-row"><span class="legend-sw lost"></span>失点</span>' +
-      '<span class="legend-row"><span class="legend-sw undet-empty"></span>未確定</span>' +
-      '<span class="legend-row"><span class="legend-sw undet-fill"></span>テストの未確定</span>' +
+      '<span class="legend-row"><span class="legend-sw got"></span>提出・出席</span>' +
+      '<span class="legend-row"><span class="legend-sw lost"></span>出し忘れ・欠席</span>' +
+      '<span class="legend-row"><span class="legend-sw empty"></span>残り・未記録（枠だけ）</span>' +
       "</div>";
     html += '<div class="stack">';
     courseList().filter(function (c) { return !c.intensive; }).forEach(function (c) {
-      html += '<div class="card padded">';
+      html += '<div class="card padded" data-course="' + escapeHtml(c.id) + '">';
       html += '<div class="row-title">' + escapeHtml(c.name) + "</div>";
       if (c.att_counts) html += '<div class="chips"><span class="chip">出席が成績に入る</span></div>';
       if (c.grading_summary) html += '<div class="row-meta">' + escapeHtml(c.grading_summary) + "</div>";
@@ -3023,6 +3292,8 @@
       '<p class="row-meta">証券投資: 出席率から推定（発言も評価されるので上限寄り）</p>' +
       '<p class="row-meta">耐震構造: 出席率から推定</p>' +
       '<p class="row-meta">運動科学Ⅰ: 小テストの自己採点から推定</p>' +
+      '<p class="row-meta">スポーツ実習ⅠB: 出欠だけ。1回あたり 100÷総回数</p>' +
+      '<p class="row-meta">課題・出席のバー: 総授業回数（学年暦から数えた回数）で等分</p>' +
       "</div>";
     return html;
   }
@@ -3477,6 +3748,7 @@
     if (act === "assign-set") { if (!t.disabled) setAssignStatus(t.getAttribute("data-id"), t.getAttribute("data-v")); return; }
     if (act === "copy-submitted") { copySubmittedForSato(); return; }
     if (act === "toggle-submitted-list") { submittedListOpen = !submittedListOpen; render(); return; }
+    if (act === "toggle-missed") { missedListOpen = !missedListOpen; render(); return; }
     if (act === "clear-confirm") { openClearConfirm(); return; }
     if (act === "cancel-clear") { openSettings(); return; }
     if (act === "clear-run") { clearAllRecords(); return; }
@@ -3560,8 +3832,8 @@
 
   function canStartSwipe(x, target) {
     if (habitDrag.active || habitDrag.pending) return false;
-    // ホーム（編集モード以外）・予定・課題・時間割・出欠 で動く（成績は動かない）
-    if (!((tab === "home" && homeMode !== "edit") || tab === "plan" || tab === "schedule" || (tab === "school" && schoolSeg === "att"))) return false;
+    // ホーム（編集モード以外）と予定・課題は日、時間割はカレンダーの上だけ月を動かす（週は動かさない）
+    if (!((tab === "home" && homeMode !== "edit") || tab === "plan" || (tab === "schedule" && target && target.closest && target.closest("#page-schedule .sched-cal")))) return false;
     if (sheetMode !== null) return false;
     var overlay = document.getElementById("overlay");
     if (overlay && overlay.classList.contains("show")) return false;
@@ -3989,7 +4261,17 @@
 
   document.addEventListener("visibilitychange", function () {
     if (document.hidden && (habitDrag.active || habitDrag.pending)) cancelHabitDrag();
+    if (!document.hidden) refreshByClock(); // 戻ってきたら残り時間・24時間以内を描き直す
   });
+
+  // 期限までの残り（あと○時間○分）と「期限が24時間以内」を時間の経過で更新する。
+  // 操作中（シート・ドラッグ・スワイプ）は描き直さない
+  function refreshByClock() {
+    if (document.hidden || sheetMode !== null || habitDrag.active || habitDrag.pending || swipe.active) return;
+    if (tab !== "plan" && tab !== "schedule") return;
+    render();
+  }
+  setInterval(refreshByClock, 60000);
   window.addEventListener("pagehide", function () {
     if (habitDrag.active || habitDrag.pending) cancelHabitDrag();
   });
@@ -4024,6 +4306,10 @@
   // 検査と日付のジャンプ用（setViewDate のあとに render を呼ぶと画面が変わる）
   window.setViewDate = setViewDate;
   window.render = render;
+  window.remainingClassCount = remainingClassCount;
+  // 検査用（読むだけ）: 読み込んだデータと課題の実効状態
+  Object.defineProperty(window, "DATA", { configurable: true, get: function () { return DATA; } });
+  window.assignmentStatus = assignmentStatus;
 
   applyTheme();
   setupViewport();
