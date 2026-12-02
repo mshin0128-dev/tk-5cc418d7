@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T17:18:24+09:00",
-  "generated_label": "12/2 17:18",
+  "generatedAt": "2026-12-02T23:32:55+09:00",
+  "generated_label": "12/2 23:32",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
     "assignmentsNote": "11/28 20:06 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-02T12:17:39+09:00",
+    "md_mtime": "2026-12-02T23:32:36+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -1232,8 +1232,8 @@
       "dueLabel": "12/2(水) 23:59",
       "dueNote": null,
       "inClass": false,
-      "sourceStatus": "open",
-      "sourceStatusLabel": "未提出",
+      "sourceStatus": "submitted",
+      "sourceStatusLabel": "提出済み（紳さん申告 12/2 23:32、高橋経由）",
       "kind": "form",
       "source": "table"
     },
