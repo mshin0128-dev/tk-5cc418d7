@@ -1,18 +1,895 @@
 {
-  "generatedAt": "2026-12-02T06:49:26+09:00",
+  "generatedAt": "2026-12-02T17:18:24+09:00",
+  "generated_label": "12/2 17:18",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
     "assignmentsNote": "11/28 20:06 KULMS確認",
+    "path_label": "佐藤の授業管理トラッカー",
+    "md_mtime": "2026-12-02T12:17:39+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
       "end": "2027-01-16T00:00:00+09:00"
+    },
+    "attendance_source": {
+      "table_found": true,
+      "rows": 9,
+      "matched": [
+        "math_stat",
+        "steel",
+        "rc",
+        "kenchiku_seisan",
+        "taishin",
+        "undo_kagaku",
+        "tennis",
+        "shoken",
+        "stat_intro"
+      ],
+      "unmatched": [],
+      "note": "11/28 1:01時点。紳さんの申告を受けるたびに佐藤が更新する。森のアプリはこの表を読む。"
+    },
+    "eventDedup": {
+      "rule": "授業の test/makeup/event は、同じ日のカレンダー予定に科目名と種別（テスト・振替・見学など）が重なるものがあれば出さない（カレンダー側を残す）",
+      "skipped": [
+        {
+          "date": "2026-12-11",
+          "course_id": "kenchiku_seisan",
+          "label": "現場見学会（平常点に入る）",
+          "kept": "pps39nbnjltseh8jmkkr1joag0",
+          "kept_title": "[授業] 建築生産Ⅱ 現場見学会（済生会滋賀県病院）"
+        }
+      ]
     }
   },
+  "term": {
+    "start": "2026-10-01",
+    "end": "2027-02-06"
+  },
+  "periods": [
+    {
+      "p": 1,
+      "start": "08:45",
+      "end": "10:15"
+    },
+    {
+      "p": 2,
+      "start": "10:30",
+      "end": "12:00"
+    },
+    {
+      "p": 3,
+      "start": "13:15",
+      "end": "14:45"
+    },
+    {
+      "p": 4,
+      "start": "15:00",
+      "end": "16:30"
+    },
+    {
+      "p": 5,
+      "start": "16:45",
+      "end": "18:15"
+    }
+  ],
+  "courses": [
+    {
+      "id": "math_stat",
+      "name": "数理統計",
+      "short": "数理統計",
+      "day": 0,
+      "period": 1,
+      "slot_label": "月1",
+      "intensive": false,
+      "teacher": "杉山",
+      "room": "不明",
+      "priority": null,
+      "att_class": "C",
+      "att_counts": false,
+      "att_note": "主に定期試験（KULMSの課題あり）",
+      "absence_limit": "シラバスに記載なし",
+      "syllabus_url": "https://www.k.kyoto-u.ac.jp/external/open_syllabus/la_syllabus?lectureNo=61801",
+      "form_url": null,
+      "grading_summary": "定期試験（配点の詳細は授業で指示）",
+      "grading": [
+        {
+          "label": "定期試験",
+          "points": null,
+          "status": "undetermined",
+          "est": null,
+          "basis": "主に定期試験。配点の詳細は授業で指示"
+        }
+      ],
+      "grading_total_known": false,
+      "attendance": {
+        "tracked": true,
+        "present": 0,
+        "absent": 4,
+        "unknown": 2,
+        "present_note": null,
+        "absent_dates": [
+          "2026-10-05",
+          "2026-10-19",
+          "2026-10-26",
+          "2026-11-02"
+        ],
+        "unknown_dates": [
+          "2026-11-09",
+          "2026-11-16"
+        ],
+        "cancelled_dates": [
+          "2026-10-15"
+        ],
+        "note": "10/15休講",
+        "source": "md_table"
+      },
+      "scores": [
+        {
+          "label": "課題1",
+          "score": 2,
+          "max": null,
+          "note": "満点不明"
+        }
+      ],
+      "warn": null
+    },
+    {
+      "id": "steel",
+      "name": "鉄骨構造Ⅱ",
+      "short": "鉄骨Ⅱ",
+      "day": 0,
+      "period": 2,
+      "slot_label": "月2",
+      "intensive": false,
+      "teacher": "不明",
+      "room": "不明",
+      "priority": null,
+      "att_class": "B",
+      "att_counts": false,
+      "att_note": "授業内課題あり（出席は成績に直接入らない）",
+      "absence_limit": "シラバスに記載なし",
+      "syllabus_url": "https://www.k.kyoto-u.ac.jp/external/open_syllabus/department_syllabus?departmentNo=16&lectureNo=13036",
+      "form_url": null,
+      "grading_summary": "期末80＋演習課題20",
+      "grading": [
+        {
+          "label": "期末試験",
+          "points": 80,
+          "status": "undetermined",
+          "est": null,
+          "basis": "期末前のため未確定"
+        },
+        {
+          "label": "演習課題",
+          "points": 20,
+          "status": "undetermined",
+          "est": null,
+          "basis": "HW2は遅れ提出で減点ありそう、10/15出題分は先生へメール提出で受理未確認、授業内クイズ3回は提出済み"
+        }
+      ],
+      "grading_total_known": true,
+      "attendance": {
+        "tracked": true,
+        "present": 5,
+        "absent": 2,
+        "unknown": 0,
+        "present_note": null,
+        "absent_dates": [
+          "2026-10-19",
+          "2026-10-26"
+        ],
+        "unknown_dates": [],
+        "cancelled_dates": [],
+        "note": null,
+        "source": "md_table"
+      },
+      "scores": [],
+      "warn": null
+    },
+    {
+      "id": "rc",
+      "name": "鉄筋コンクリート構造Ⅱ（RC）",
+      "short": "RC構造Ⅱ",
+      "day": 0,
+      "period": 3,
+      "slot_label": "月3",
+      "intensive": false,
+      "teacher": "不明",
+      "room": "不明",
+      "priority": null,
+      "att_class": "A",
+      "att_counts": true,
+      "att_note": "参加状況10点",
+      "absence_limit": "シラバスに記載なし",
+      "syllabus_url": "https://www.k.kyoto-u.ac.jp/external/open_syllabus/department_syllabus?departmentNo=16&lectureNo=13035",
+      "form_url": null,
+      "grading_summary": "期末70＋レポート20＋参加状況10",
+      "grading": [
+        {
+          "label": "期末試験",
+          "points": 70,
+          "status": "undetermined",
+          "est": null,
+          "basis": "期末前のため未確定"
+        },
+        {
+          "label": "レポート（演習課題）",
+          "points": 20,
+          "status": "undetermined",
+          "est": null,
+          "basis": "演習1〜6提出済み（5は遅延減点）。点数は不明"
+        },
+        {
+          "label": "参加状況",
+          "points": 10,
+          "status": "estimated",
+          "est": 4.3,
+          "basis": "出席率 3/7 から推定（10×3/7）"
+        }
+      ],
+      "grading_total_known": true,
+      "attendance": {
+        "tracked": true,
+        "present": 3,
+        "absent": 4,
+        "unknown": 0,
+        "present_note": null,
+        "absent_dates": [
+          "2026-10-05",
+          "2026-10-19",
+          "2026-11-02",
+          "2026-11-09"
+        ],
+        "unknown_dates": [],
+        "cancelled_dates": [],
+        "note": "参加状況10点",
+        "source": "md_table"
+      },
+      "scores": [],
+      "warn": "参加状況10点あり。欠席4回（7回中）"
+    },
+    {
+      "id": "kenchiku_seisan",
+      "name": "建築生産Ⅱ",
+      "short": "建築生産Ⅱ",
+      "day": 1,
+      "period": 1,
+      "slot_label": "火1",
+      "intensive": false,
+      "teacher": "不明",
+      "room": "不明",
+      "priority": "最優先: 一級建築士の受験資格に必要",
+      "att_class": "A",
+      "att_counts": true,
+      "att_note": "平常点20＝毎週のフォームが出席票",
+      "absence_limit": "シラバスに記載なし",
+      "syllabus_url": "https://www.k.kyoto-u.ac.jp/external/open_syllabus/department_syllabus?departmentNo=16&lectureNo=13028",
+      "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSdfLMogN94QSnJTcyMiBMGfCfYe22htuBlANRfHbwBp1czxZw/viewform",
+      "grading_summary": "期末80＋平常点20",
+      "grading": [
+        {
+          "label": "期末試験",
+          "points": 80,
+          "status": "undetermined",
+          "est": null,
+          "basis": "期末前のため未確定"
+        },
+        {
+          "label": "平常点",
+          "points": 20,
+          "status": "estimated",
+          "est": 20.0,
+          "basis": "フォーム提出率 6/6 から推定。現場見学会(12/11)の参加も入る"
+        }
+      ],
+      "grading_total_known": true,
+      "attendance": {
+        "tracked": true,
+        "present": 6,
+        "absent": 0,
+        "unknown": 0,
+        "present_note": null,
+        "absent_dates": [],
+        "unknown_dates": [],
+        "cancelled_dates": [
+          "2026-11-03"
+        ],
+        "note": "フォーム提出を出席とする。11/3祝日休講、11/24授業なし",
+        "source": "md_table"
+      },
+      "scores": [],
+      "warn": "平常点20＝毎週のフォームが出席票。授業翌日 水曜23:59まで"
+    },
+    {
+      "id": "onnetsu",
+      "name": "建築温熱環境設計",
+      "short": "温熱環境",
+      "day": 1,
+      "period": 2,
+      "slot_label": "火2",
+      "intensive": false,
+      "teacher": "不明",
+      "room": "不明",
+      "priority": null,
+      "att_class": "C",
+      "att_counts": false,
+      "att_note": "出席不要の扱い",
+      "absence_limit": "シラバスに記載なし",
+      "syllabus_url": "https://www.k.kyoto-u.ac.jp/external/open_syllabus/department_syllabus?departmentNo=16&lectureNo=13053",
+      "form_url": null,
+      "grading_summary": "期末75＋レポート25",
+      "grading": [
+        {
+          "label": "期末試験",
+          "points": 75,
+          "status": "undetermined",
+          "est": null,
+          "basis": "期末前のため未確定"
+        },
+        {
+          "label": "レポート",
+          "points": 25,
+          "status": "undetermined",
+          "est": null,
+          "basis": "点数は不明"
+        }
+      ],
+      "grading_total_known": true,
+      "attendance": {
+        "tracked": false,
+        "present": 0,
+        "absent": 0,
+        "unknown": 0,
+        "present_note": null,
+        "absent_dates": [],
+        "unknown_dates": [],
+        "cancelled_dates": [],
+        "note": "出席不要の扱い",
+        "source": "fixed"
+      },
+      "scores": [],
+      "warn": null
+    },
+    {
+      "id": "bibun",
+      "name": "微分積分学続論Ⅱ－微分方程式",
+      "short": "微分方程式",
+      "day": 1,
+      "period": 4,
+      "slot_label": "火4",
+      "intensive": false,
+      "teacher": "髙尾",
+      "room": "不明",
+      "priority": null,
+      "att_class": "C",
+      "att_counts": false,
+      "att_note": "出席不要の扱い",
+      "absence_limit": "シラバスに記載なし",
+      "syllabus_url": "https://www.k.kyoto-u.ac.jp/external/open_syllabus/la_syllabus?lectureNo=61730",
+      "form_url": null,
+      "grading_summary": "主に定期試験",
+      "grading": [
+        {
+          "label": "定期試験",
+          "points": null,
+          "status": "undetermined",
+          "est": null,
+          "basis": "主に定期試験。配点の詳細は授業で指示"
+        }
+      ],
+      "grading_total_known": false,
+      "attendance": {
+        "tracked": false,
+        "present": 0,
+        "absent": 0,
+        "unknown": 0,
+        "present_note": null,
+        "absent_dates": [],
+        "unknown_dates": [],
+        "cancelled_dates": [],
+        "note": "出席不要の扱い",
+        "source": "fixed"
+      },
+      "scores": [],
+      "warn": null
+    },
+    {
+      "id": "kozo_kaiseki",
+      "name": "建築構造解析",
+      "short": "構造解析",
+      "day": 2,
+      "period": 2,
+      "slot_label": "水2",
+      "intensive": false,
+      "teacher": "不明",
+      "room": "不明",
+      "priority": null,
+      "att_class": "C",
+      "att_counts": false,
+      "att_note": "出席不要の扱い",
+      "absence_limit": "シラバスに記載なし",
+      "syllabus_url": "https://www.k.kyoto-u.ac.jp/external/open_syllabus/department_syllabus?departmentNo=16&lectureNo=13032",
+      "form_url": null,
+      "grading_summary": "期末のみ(100)",
+      "grading": [
+        {
+          "label": "期末試験",
+          "points": 100,
+          "status": "undetermined",
+          "est": null,
+          "basis": "期末前のため未確定"
+        }
+      ],
+      "grading_total_known": true,
+      "attendance": {
+        "tracked": false,
+        "present": 0,
+        "absent": 0,
+        "unknown": 0,
+        "present_note": null,
+        "absent_dates": [],
+        "unknown_dates": [],
+        "cancelled_dates": [],
+        "note": "出席不要の扱い",
+        "source": "fixed"
+      },
+      "scores": [],
+      "warn": null
+    },
+    {
+      "id": "taishin",
+      "name": "耐震構造",
+      "short": "耐震構造",
+      "day": 2,
+      "period": 3,
+      "slot_label": "水3",
+      "intensive": false,
+      "teacher": "不明",
+      "room": "不明",
+      "priority": null,
+      "att_class": "B",
+      "att_counts": false,
+      "att_note": "演習は休むと出せない（出席は成績に直接入らない）",
+      "absence_limit": "シラバスに記載なし",
+      "syllabus_url": "https://www.k.kyoto-u.ac.jp/external/open_syllabus/department_syllabus?departmentNo=16&lectureNo=13034",
+      "form_url": null,
+      "grading_summary": "期末80＋授業内演習20",
+      "grading": [
+        {
+          "label": "期末試験",
+          "points": 80,
+          "status": "undetermined",
+          "est": null,
+          "basis": "期末前のため未確定"
+        },
+        {
+          "label": "授業内演習",
+          "points": 20,
+          "status": "estimated",
+          "est": 7.5,
+          "basis": "演習は休むと出せないため出席率で推定。不明1回は除外"
+        }
+      ],
+      "grading_total_known": true,
+      "attendance": {
+        "tracked": true,
+        "present": 3,
+        "absent": 5,
+        "unknown": 0,
+        "present_note": null,
+        "absent_dates": [
+          "2026-10-07",
+          "2026-10-14",
+          "2026-11-11",
+          "2026-11-18",
+          "2026-11-25"
+        ],
+        "unknown_dates": [],
+        "cancelled_dates": [],
+        "note": "11/11は授業内課題（演習）も未提出",
+        "source": "md_table"
+      },
+      "scores": [],
+      "warn": null
+    },
+    {
+      "id": "undo_kagaku",
+      "name": "運動科学Ⅰ",
+      "short": "運動科学Ⅰ",
+      "day": 2,
+      "period": 4,
+      "slot_label": "水4",
+      "intensive": false,
+      "teacher": "神崎・森山",
+      "room": "不明",
+      "priority": null,
+      "att_class": "B",
+      "att_counts": false,
+      "att_note": "小テストは授業内（出席は成績に直接入らない）",
+      "absence_limit": "シラバスに記載なし",
+      "syllabus_url": "https://www.k.kyoto-u.ac.jp/external/open_syllabus/la_syllabus?lectureNo=62187",
+      "form_url": null,
+      "grading_summary": "平常点50（小テスト4〜5回）＋最終週テスト50",
+      "grading": [
+        {
+          "label": "小テスト1回目（自己採点）",
+          "points": 10,
+          "status": "estimated",
+          "est": 9.0,
+          "basis": "自己採点 9/10くらい（11/11受験済み）"
+        },
+        {
+          "label": "小テスト残り（2回目以降）",
+          "points": 40,
+          "status": "undetermined",
+          "est": null,
+          "basis": "まだ実施・未確定"
+        },
+        {
+          "label": "最終週テスト",
+          "points": 50,
+          "status": "undetermined",
+          "est": null,
+          "basis": "11/25(水)4限に実施予定。未確定"
+        }
+      ],
+      "grading_total_known": true,
+      "attendance": {
+        "tracked": true,
+        "present": 8,
+        "absent": 0,
+        "unknown": 0,
+        "present_note": null,
+        "absent_dates": [],
+        "unknown_dates": [],
+        "cancelled_dates": [],
+        "note": null,
+        "source": "md_table"
+      },
+      "scores": [],
+      "warn": null
+    },
+    {
+      "id": "tennis",
+      "name": "スポーツ実習ⅠB［テニス］",
+      "short": "テニス",
+      "day": 3,
+      "period": 1,
+      "slot_label": "木1",
+      "intensive": false,
+      "teacher": "野田",
+      "room": "不明",
+      "priority": null,
+      "att_class": "A",
+      "att_counts": true,
+      "att_note": "出席状況＋取り組みの積極性で総合評価",
+      "absence_limit": "シラバスに記載なし",
+      "syllabus_url": "https://www.k.kyoto-u.ac.jp/external/open_syllabus/la_syllabus?lectureNo=64260",
+      "form_url": null,
+      "grading_summary": "配点不明（出席状況＋取り組みの積極性）",
+      "grading": [
+        {
+          "label": "出席状況＋取り組みの積極性（配点不明）",
+          "points": null,
+          "status": "undetermined",
+          "est": null,
+          "basis": "出席 3/7。欠席4回。欠席上限はシラバスに記載なし"
+        }
+      ],
+      "grading_total_known": false,
+      "attendance": {
+        "tracked": true,
+        "present": 3,
+        "absent": 4,
+        "unknown": 0,
+        "present_note": null,
+        "absent_dates": [
+          "2026-10-01",
+          "2026-10-08",
+          "2026-10-22",
+          "2026-11-19"
+        ],
+        "unknown_dates": [],
+        "cancelled_dates": [],
+        "note": "10/1・10/8は履修登録前",
+        "source": "md_table"
+      },
+      "scores": [],
+      "warn": "出席で総合評価。欠席4回（上限はシラバスに記載なし）"
+    },
+    {
+      "id": "shoken",
+      "name": "証券投資と企業活動",
+      "short": "証券投資",
+      "day": 3,
+      "period": 2,
+      "slot_label": "木2",
+      "intensive": false,
+      "teacher": "川北・脇屋",
+      "room": "不明",
+      "priority": null,
+      "att_class": "A",
+      "att_counts": true,
+      "att_note": "授業参加・貢献40点（質問・発言も評価）",
+      "absence_limit": "シラバスに記載なし",
+      "syllabus_url": "https://www.k.kyoto-u.ac.jp/external/open_syllabus/la_syllabus?lectureNo=64338",
+      "form_url": null,
+      "grading_summary": "レポート60＋授業参加・貢献40",
+      "grading": [
+        {
+          "label": "レポート",
+          "points": 60,
+          "status": "undetermined",
+          "est": null,
+          "basis": "点数は不明"
+        },
+        {
+          "label": "授業参加・貢献",
+          "points": 40,
+          "status": "estimated",
+          "est": 28.6,
+          "basis": "質問・発言も評価されるので出席率だけの目安（上限寄り）"
+        }
+      ],
+      "grading_total_known": true,
+      "attendance": {
+        "tracked": true,
+        "present": 5,
+        "absent": 2,
+        "unknown": 0,
+        "present_note": null,
+        "absent_dates": [
+          "2026-10-08",
+          "2026-11-19"
+        ],
+        "unknown_dates": [],
+        "cancelled_dates": [],
+        "note": "参加・貢献40%",
+        "source": "md_table"
+      },
+      "scores": [],
+      "warn": "授業参加・貢献40%。欠席2回"
+    },
+    {
+      "id": "stat_intro",
+      "name": "統計入門",
+      "short": "統計入門",
+      "day": 4,
+      "period": 1,
+      "slot_label": "金1",
+      "intensive": false,
+      "teacher": "植嶋",
+      "room": "不明",
+      "priority": null,
+      "att_class": "B",
+      "att_counts": false,
+      "att_note": "出席自体は評価外。RP・クイズが毎回",
+      "absence_limit": "シラバスに記載なし",
+      "syllabus_url": "https://www.k.kyoto-u.ac.jp/external/open_syllabus/la_syllabus?lectureNo=63762",
+      "form_url": null,
+      "grading_summary": "期末・小テスト・レポートなど（配点不明）",
+      "grading": [
+        {
+          "label": "期末・小テスト・レポートなど（配点不明）",
+          "points": null,
+          "status": "undetermined",
+          "est": null,
+          "basis": "第6回リアクションペーパーは出し忘れ（11/17締切、遅れ提出できるか要確認）。中間レポート(12/4)は未提出。他のRP・クイズは提出済み"
+        }
+      ],
+      "grading_total_known": false,
+      "attendance": {
+        "tracked": true,
+        "present": 1,
+        "absent": 0,
+        "unknown": 5,
+        "present_note": null,
+        "absent_dates": [],
+        "unknown_dates": [
+          "2026-10-16",
+          "2026-10-23",
+          "2026-10-28",
+          "2026-11-06",
+          "2026-11-13"
+        ],
+        "cancelled_dates": [
+          "2026-10-02",
+          "2026-10-30",
+          "2026-11-20"
+        ],
+        "note": "出席は評価外。10/2・10/30・11/20休講、10/28は補講",
+        "source": "md_table"
+      },
+      "scores": [],
+      "warn": null
+    },
+    {
+      "id": "tokubetsu",
+      "name": "特別研究（卒論）",
+      "short": "特別研究",
+      "day": null,
+      "period": null,
+      "slot_label": "集中",
+      "intensive": true,
+      "teacher": "不明",
+      "room": "不明",
+      "priority": null,
+      "att_class": null,
+      "att_counts": false,
+      "att_note": null,
+      "absence_limit": "シラバスに記載なし",
+      "syllabus_url": null,
+      "form_url": null,
+      "grading_summary": "評価方法は記録なし",
+      "grading": [
+        {
+          "label": "評価方法は記録なし",
+          "points": null,
+          "status": "undetermined",
+          "est": null,
+          "basis": "記録なし"
+        }
+      ],
+      "grading_total_known": false,
+      "attendance": {
+        "tracked": false,
+        "present": 0,
+        "absent": 0,
+        "unknown": 0,
+        "present_note": null,
+        "absent_dates": [],
+        "unknown_dates": [],
+        "cancelled_dates": [],
+        "note": "出席の記録なし（集中講義）",
+        "source": "fixed"
+      },
+      "scores": [],
+      "warn": null
+    }
+  ],
+  "exceptions": [
+    {
+      "date": "2026-10-02",
+      "course_id": "stat_intro",
+      "type": "cancel",
+      "label": "休講",
+      "note": "1/20に振替",
+      "time": null
+    },
+    {
+      "date": "2026-10-15",
+      "course_id": null,
+      "type": "swap_day",
+      "label": "月曜授業の振替日",
+      "note": null,
+      "weekday_as": 0
+    },
+    {
+      "date": "2026-10-15",
+      "course_id": "math_stat",
+      "type": "cancel",
+      "label": "休講",
+      "note": null,
+      "time": null
+    },
+    {
+      "date": "2026-10-28",
+      "course_id": "stat_intro",
+      "type": "makeup",
+      "label": "補講（第4回）",
+      "note": null,
+      "time": "18:30-20:00"
+    },
+    {
+      "date": "2026-10-30",
+      "course_id": "stat_intro",
+      "type": "cancel",
+      "label": "休講",
+      "note": null,
+      "time": null
+    },
+    {
+      "date": "2026-11-03",
+      "course_id": null,
+      "type": "holiday_off",
+      "label": "祝日（文化の日）で授業なし",
+      "note": "火曜の授業は休み",
+      "time": null
+    },
+    {
+      "date": "2026-11-20",
+      "course_id": "stat_intro",
+      "type": "cancel",
+      "label": "休講",
+      "note": "NF（11月祭）のため",
+      "time": null
+    },
+    {
+      "date": "2026-11-23",
+      "course_id": null,
+      "type": "holiday_unknown",
+      "label": "祝日（勤労感謝の日）",
+      "note": "祝日。授業があるかは未確認",
+      "time": null
+    },
+    {
+      "date": "2026-11-25",
+      "course_id": "undo_kagaku",
+      "type": "test",
+      "label": "授業内テスト（4限）",
+      "note": null,
+      "time": null
+    },
+    {
+      "date": "2026-12-11",
+      "course_id": "kenchiku_seisan",
+      "type": "event",
+      "label": "現場見学会（平常点に入る）",
+      "note": null,
+      "time": null
+    },
+    {
+      "date": "2027-01-11",
+      "course_id": null,
+      "type": "holiday_unknown",
+      "label": "祝日（成人の日）",
+      "note": "祝日。授業があるかは未確認",
+      "time": null
+    },
+    {
+      "date": "2027-01-16",
+      "course_id": "stat_intro",
+      "type": "cancel",
+      "label": "休講",
+      "note": "共通テスト前日",
+      "time": null
+    },
+    {
+      "date": "2027-01-20",
+      "course_id": "stat_intro",
+      "type": "makeup",
+      "label": "振替（第13回）",
+      "note": "10/2休講分の振替。時限未確認",
+      "time": null
+    },
+    {
+      "date": "2027-01-29",
+      "course_id": "stat_intro",
+      "type": "test",
+      "label": "最終テスト（予定）",
+      "note": null,
+      "time": null
+    },
+    {
+      "date": "2027-02-11",
+      "course_id": null,
+      "type": "holiday_unknown",
+      "label": "祝日",
+      "note": "祝日。授業があるかは未確認",
+      "time": null
+    }
+  ],
+  "weekly": [
+    {
+      "course_id": "kenchiku_seisan",
+      "title": "建築生産Ⅱ 質問・コメント票（フォーム）",
+      "rule": "火曜の授業の翌日 水曜 23:59 締切。休講・祝日の週はなし",
+      "submitted_count": 6,
+      "due_count": 6,
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdfLMogN94QSnJTcyMiBMGfCfYe22htuBlANRfHbwBp1czxZw/viewform",
+      "note": "佐藤の集計（6/6）を優先"
+    }
+  ],
+  "unread_from_md": [
+    "教室（全科目「不明」。mdに記載なし）",
+    "欠席の上限（全科目「シラバスに記載なし」）",
+    "数理統計・微分方程式・テニス・統計入門の配点の詳細（シラバスに配点が明記されていない）"
+  ],
   "assignments": [
     {
       "id": "accd8483e71f",
+      "course_id": "stat_intro",
       "course": "統計入門",
       "title": "第2回リアクションペーパー（KULMS課題）",
       "due": "2026-10-20T23:30:00+09:00",
@@ -20,10 +897,13 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "提出済み（10/20 1:26）"
+      "sourceStatusLabel": "提出済み（10/20 1:26）",
+      "kind": "report",
+      "source": "table"
     },
     {
       "id": "55f8f54318c3",
+      "course_id": "rc",
       "course": "RC",
       "title": "演習課題2－志賀マップと耐震壁の配置計画",
       "due": "2026-10-22T13:15:00+09:00",
@@ -31,10 +911,13 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "提出済み（10/21 3:25、KULMSで確認）"
+      "sourceStatusLabel": "提出済み（10/21 3:25、KULMSで確認）",
+      "kind": "homework",
+      "source": "table"
     },
     {
       "id": "d003582cc00d",
+      "course_id": "stat_intro",
       "course": "統計入門",
       "title": "統計入門クイズ02（KULMSテスト・クイズ）",
       "due": "2026-10-23T08:30:00+09:00",
@@ -42,10 +925,13 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "提出済み（10/20 1:28）"
+      "sourceStatusLabel": "提出済み（10/20 1:28）",
+      "kind": "quiz",
+      "source": "table"
     },
     {
       "id": "c3a69296e4b0",
+      "course_id": "rc",
       "course": "RC",
       "title": "演習課題3－耐震壁の弾性変形特性と等価開口周比",
       "due": "2026-10-26T13:15:00+09:00",
@@ -53,21 +939,27 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "提出済"
+      "sourceStatusLabel": "提出済",
+      "kind": "homework",
+      "source": "table"
     },
     {
       "id": "85d0aaa40a22",
+      "course_id": "steel",
       "course": "鉄骨構造Ⅱ",
       "title": "10/15出題分（名称未確認、KULMSには未掲載）",
       "due": "2026-10-26T23:59:00+09:00",
       "dueLabel": "10/26(月) 時刻未確認",
-      "dueNote": "時刻未確認",
+      "dueNote": null,
       "inClass": false,
-      "sourceStatus": "submitted",
-      "sourceStatusLabel": "メールで提出（受理は未確認）"
+      "sourceStatus": "unknown",
+      "sourceStatusLabel": "メールで提出（受理は未確認）",
+      "kind": "other",
+      "source": "table"
     },
     {
       "id": "749d60e03bbb",
+      "course_id": "stat_intro",
       "course": "統計入門",
       "title": "第3回リアクションペーパー（KULMS課題）",
       "due": "2026-10-27T23:30:00+09:00",
@@ -75,10 +967,13 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "提出済（10/27 10:27）"
+      "sourceStatusLabel": "提出済（10/27 10:27）",
+      "kind": "report",
+      "source": "table"
     },
     {
       "id": "3fc0f3ffd60b",
+      "course_id": "stat_intro",
       "course": "統計入門",
       "title": "統計入門クイズ03（KULMSテスト・クイズ）",
       "due": "2026-10-30T23:30:00+09:00",
@@ -86,10 +981,13 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "提出済（10/27 10:27、再提出10/29 12:16）"
+      "sourceStatusLabel": "提出済（10/27 10:27、再提出10/29 12:16）",
+      "kind": "quiz",
+      "source": "table"
     },
     {
       "id": "c6f719c3eb21",
+      "course_id": "math_stat",
       "course": "数理統計",
       "title": "課題1（KULMSテスト・クイズ）",
       "due": "2026-11-01T23:55:00+09:00",
@@ -97,10 +995,13 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "提出済（11/1 23:46、KULMS確認、スコア2）"
+      "sourceStatusLabel": "提出済（11/1 23:46、KULMS確認、スコア2）",
+      "kind": "quiz",
+      "source": "table"
     },
     {
       "id": "faf409b3dcf2",
+      "course_id": "rc",
       "course": "RC",
       "title": "演習課題４－耐震壁の許容水平せん断耐力",
       "due": "2026-11-02T13:15:00+09:00",
@@ -108,10 +1009,13 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "返却済み（KULMS確認、11/12）"
+      "sourceStatusLabel": "返却済み（KULMS確認、11/12）",
+      "kind": "homework",
+      "source": "table"
     },
     {
       "id": "a1c150e6170b",
+      "course_id": "rc",
       "course": "RC",
       "title": "演習課題５－浮き上がり基礎回転する耐震壁の終局耐力",
       "due": "2026-11-09T13:15:00+09:00",
@@ -119,10 +1023,13 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "提出済・受理（遅延減点、メール。KULMS上はCLOSED・未開始表示）"
+      "sourceStatusLabel": "提出済・受理（遅延減点、メール。KULMS上はCLOSED・未開始表示）",
+      "kind": "homework",
+      "source": "table"
     },
     {
       "id": "d0dd5e720003",
+      "course_id": "stat_intro",
       "course": "統計入門",
       "title": "第5回リアクションペーパー（KULMS課題）",
       "due": "2026-11-10T23:30:00+09:00",
@@ -130,10 +1037,13 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "提出済（KULMS 11/10 18:42）"
+      "sourceStatusLabel": "提出済（KULMS 11/10 18:42）",
+      "kind": "report",
+      "source": "table"
     },
     {
       "id": "7698b7395a5c",
+      "course_id": "undo_kagaku",
       "course": "運動科学Ⅰ",
       "title": "授業内小テスト（テスト・クイズ-1回目）",
       "due": "2026-11-11T16:30:00+09:00",
@@ -141,10 +1051,13 @@
       "dueNote": null,
       "inClass": true,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "提出済（KULMS 11/11 16:24、紳さん申告と一致）"
+      "sourceStatusLabel": "提出済（KULMS 11/11 16:24、紳さん申告と一致）",
+      "kind": "quiz",
+      "source": "table"
     },
     {
       "id": "7f3634cbdb91",
+      "course_id": "stat_intro",
       "course": "統計入門",
       "title": "統計入門クイズ05（KULMSテスト・クイズ）",
       "due": "2026-11-13T08:30:00+09:00",
@@ -152,21 +1065,27 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "提出済（KULMS 11/10 18:44。11/13時点で受験可能リストからは外れた）"
+      "sourceStatusLabel": "提出済（KULMS 11/10 18:44。11/13時点で受験可能リストからは外れた）",
+      "kind": "quiz",
+      "source": "table"
     },
     {
       "id": "231176dc8054",
+      "course_id": "steel",
       "course": "鉄骨構造Ⅱ",
       "title": "HW2（紙提出）",
       "due": "2026-11-16T10:30:00+09:00",
       "dueLabel": "11/16(月) 10:30（暫定）",
-      "dueNote": "暫定",
+      "dueNote": null,
       "inClass": false,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "提出済み（11/16 紳さん申告、遅れ提出で減点ありそう）"
+      "sourceStatusLabel": "提出済み（11/16 紳さん申告、遅れ提出で減点ありそう）",
+      "kind": "homework",
+      "source": "table"
     },
     {
       "id": "d327be166492",
+      "course_id": "rc",
       "course": "RC",
       "title": "演習課題６－プレストレストコンクリート建築物",
       "due": "2026-11-16T13:15:00+09:00",
@@ -174,21 +1093,27 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "提出済み（11/16 12:59 紳さん申告）"
+      "sourceStatusLabel": "提出済み（11/16 12:59 紳さん申告）",
+      "kind": "homework",
+      "source": "table"
     },
     {
       "id": "fcf395275ef6",
+      "course_id": "stat_intro",
       "course": "統計入門",
       "title": "第6回リアクションペーパー（KULMS課題）",
       "due": "2026-11-17T23:30:00+09:00",
       "dueLabel": "11/17(火) 23:30",
       "dueNote": null,
       "inClass": false,
-      "sourceStatus": "unknown",
-      "sourceStatusLabel": "出し忘れ・締切超過（11/23 KULMS確認: CLOSED・遅延提出なし。1点分。出すなら植嶋先生に相談するしかない）"
+      "sourceStatus": "missed",
+      "sourceStatusLabel": "出し忘れ・締切超過（11/23 KULMS確認: CLOSED・遅延提出なし。1点分。出すなら植嶋先生に相談するしかない）",
+      "kind": "report",
+      "source": "table"
     },
     {
       "id": "f6b338c12469",
+      "course_id": "rc",
       "course": "RC",
       "title": "演習課題７－クリープとリラクセーション",
       "due": "2026-11-23T13:15:00+09:00",
@@ -196,10 +1121,13 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "提出済み（KULMS 11/23 12:26）"
+      "sourceStatusLabel": "提出済み（KULMS 11/23 12:26）",
+      "kind": "homework",
+      "source": "table"
     },
     {
       "id": "1748bc2ed664",
+      "course_id": "kenchiku_seisan",
       "course": "建築生産Ⅱ",
       "title": "質問・コメント票フォーム（11/17分）",
       "due": "2026-11-18T23:59:00+09:00",
@@ -207,10 +1135,13 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "提出済み（11/19 紳さん申告）"
+      "sourceStatusLabel": "提出済み（11/19 紳さん申告）",
+      "kind": "form",
+      "source": "table"
     },
     {
       "id": "f24511c58363",
+      "course_id": "stat_intro",
       "course": "統計入門",
       "title": "統計入門クイズ06（KULMSテスト・クイズ）",
       "due": "2026-11-20T08:30:00+09:00",
@@ -218,21 +1149,27 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "提出済み（11/20申告）"
+      "sourceStatusLabel": "提出済み（11/20申告）",
+      "kind": "quiz",
+      "source": "table"
     },
     {
-      "id": "b3d26bfd6fe3",
+      "id": "5d41db3a759f",
+      "course_id": "undo_kagaku",
       "course": "運動科学Ⅰ",
       "title": "授業内テスト（テスト・クイズ2回目）",
-      "due": "2026-11-25T16:30:00+09:00",
+      "due": "2026-11-25T15:00:00+09:00",
       "dueLabel": "11/25(水) 4限 授業内（確定）",
-      "dueNote": "4限 授業内（確定）",
+      "dueNote": null,
       "inClass": true,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "受験済み（紳さん申告 11/25 16:43、自己採点9/10くらい）"
+      "sourceStatusLabel": "受験済み（紳さん申告 11/25 16:43、自己採点9/10くらい）",
+      "kind": "quiz",
+      "source": "table"
     },
     {
       "id": "900a0d96692d",
+      "course_id": "math_stat",
       "course": "数理統計",
       "title": "課題2（KULMSテスト・クイズ）",
       "due": "2026-11-29T23:55:00+09:00",
@@ -240,21 +1177,27 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "提出済み（紳さん申告 11/28 20:05、高橋経由）"
+      "sourceStatusLabel": "提出済み（紳さん申告 11/28 20:05、高橋経由）",
+      "kind": "quiz",
+      "source": "table"
     },
     {
       "id": "2640cdea8d54",
+      "course_id": "steel",
       "course": "鉄骨構造Ⅱ",
       "title": "HW3（紙提出、11/16出題）",
       "due": "2026-11-30T10:30:00+09:00",
       "dueLabel": "11/30(月) 10:30（暫定・正確な締切は未確認）",
-      "dueNote": "暫定・正確な締切は未確認",
+      "dueNote": null,
       "inClass": false,
-      "sourceStatus": "unknown",
-      "sourceStatusLabel": "11/30に出せず（紳さん申告 11/30 12:45、高橋経由）。遅れ提出できるかは未確認。HW2は翌週の授業で遅れ提出していた"
+      "sourceStatus": "missed",
+      "sourceStatusLabel": "11/30に出せず（紳さん申告 11/30 12:45、高橋経由）。遅れ提出できるかは未確認。HW2は翌週の授業で遅れ提出していた",
+      "kind": "homework",
+      "source": "table"
     },
     {
       "id": "3ddc3d6b0f31",
+      "course_id": "stat_intro",
       "course": "統計入門",
       "title": "第7回リアクションペーパー（KULMS課題）",
       "due": "2026-12-01T23:30:00+09:00",
@@ -262,21 +1205,27 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "提出済み（紳さん申告 12/1 12:14、高橋経由）"
+      "sourceStatusLabel": "提出済み（紳さん申告 12/1 12:14、高橋経由）",
+      "kind": "report",
+      "source": "table"
     },
     {
       "id": "3ff03a58bdc7",
+      "course_id": "stat_intro",
       "course": "統計入門",
       "title": "統計入門クイズ（回数未確認、KULMSテスト・クイズ）",
       "due": "2026-12-04T08:30:00+09:00",
       "dueLabel": "12/4(金) 8:30（たぶん・未確認）",
-      "dueNote": "たぶん・未確認",
+      "dueNote": null,
       "inClass": false,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "提出済み（紳さん申告 12/1 12:14、高橋経由。回数・締切は次のKULMS確認で確かめる）"
+      "sourceStatusLabel": "提出済み（紳さん申告 12/1 12:14、高橋経由。回数・締切は次のKULMS確認で確かめる）",
+      "kind": "quiz",
+      "source": "table"
     },
     {
       "id": "2bf4f7d93e33",
+      "course_id": "kenchiku_seisan",
       "course": "建築生産Ⅱ",
       "title": "質問・コメント票フォーム（12/1分）",
       "due": "2026-12-02T23:59:00+09:00",
@@ -284,10 +1233,13 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "open",
-      "sourceStatusLabel": "未提出"
+      "sourceStatusLabel": "未提出",
+      "kind": "form",
+      "source": "table"
     },
     {
       "id": "a2274afb27d2",
+      "course_id": "onnetsu",
       "course": "建築温熱環境設計",
       "title": "レポート課題（担当：小椋、KULMS課題）",
       "due": "2026-12-03T12:00:00+09:00",
@@ -295,10 +1247,13 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "open",
-      "sourceStatusLabel": "未提出（11/26 KULMS確認で新規・OPEN・未開始。受付終了は12/4(金) 17:00）"
+      "sourceStatusLabel": "未提出（11/26 KULMS確認で新規・OPEN・未開始。受付終了は12/4(金) 17:00）",
+      "kind": "report",
+      "source": "table"
     },
     {
       "id": "79cdc6723069",
+      "course_id": "stat_intro",
       "course": "統計入門",
       "title": "中間レポート（KULMS課題）",
       "due": "2026-12-04T23:30:00+09:00",
@@ -306,10 +1261,13 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "open",
-      "sourceStatusLabel": "未提出（11/13 8:45公開、OPEN。11/26 KULMSで締切12/4 23:30確定・受付終了23:35。PDF提出・再提出可）"
+      "sourceStatusLabel": "未提出（11/13 8:45公開、OPEN。11/26 KULMSで締切12/4 23:30確定・受付終了23:35。PDF提出・再提出可）",
+      "kind": "report",
+      "source": "table"
     },
     {
       "id": "798366cd6b41",
+      "course_id": "kenchiku_seisan",
       "course": "建築生産Ⅱ",
       "title": "質問・コメント票フォーム（12/8分）",
       "due": "2026-12-09T23:59:00+09:00",
@@ -317,7 +1275,65 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "open",
-      "sourceStatusLabel": "未提出"
+      "sourceStatusLabel": "未提出",
+      "kind": "form",
+      "source": "table"
+    },
+    {
+      "id": "65ee15db185e",
+      "course_id": "rc",
+      "course": "鉄筋コンクリート構造Ⅱ（RC）",
+      "title": "演習課題1－せん断設計（10/12提出、KULMSで返却済み）",
+      "due": null,
+      "dueLabel": null,
+      "dueNote": null,
+      "inClass": false,
+      "sourceStatus": "submitted",
+      "sourceStatusLabel": "演習課題1－せん断設計（10/12提出、KULMSで返却済み）",
+      "kind": "homework",
+      "source": "done_list"
+    },
+    {
+      "id": "c2f77ae6f499",
+      "course_id": "steel",
+      "course": "鉄骨構造Ⅱ",
+      "title": "10/5 授業内課題（作業完了、提出は未確認）／10/15 授業内クイズ実施",
+      "due": null,
+      "dueLabel": null,
+      "dueNote": null,
+      "inClass": false,
+      "sourceStatus": "unknown",
+      "sourceStatusLabel": "10/5 授業内課題（作業完了、提出は未確認）／10/15 授業内クイズ実施",
+      "kind": "quiz",
+      "source": "done_list"
+    },
+    {
+      "id": "493cb3c2fe19",
+      "course_id": "stat_intro",
+      "course": "統計入門",
+      "title": "第1回感想・クイズ01 提出",
+      "due": null,
+      "dueLabel": null,
+      "dueNote": null,
+      "inClass": false,
+      "sourceStatus": "submitted",
+      "sourceStatusLabel": "第1回感想・クイズ01 提出",
+      "kind": "quiz",
+      "source": "done_list"
+    },
+    {
+      "id": "63b3804136a0",
+      "course_id": "kenchiku_seisan",
+      "course": "建築生産Ⅱ",
+      "title": "フォーム 10/6・10/13・10/20 提出",
+      "due": null,
+      "dueLabel": null,
+      "dueNote": null,
+      "inClass": false,
+      "sourceStatus": "submitted",
+      "sourceStatusLabel": "フォーム 10/6・10/13・10/20 提出",
+      "kind": "form",
+      "source": "done_list"
     }
   ],
   "events": [
@@ -328,7 +1344,8 @@
       "end": "2026-12-01T16:00:00+09:00",
       "allDay": false,
       "location": "京都大学 桂キャンパス",
-      "kind": "seminar"
+      "kind": "seminar",
+      "source": "calendar"
     },
     {
       "id": "0kiu9f9cil38ftjd1e7a3hjrfo_20261201T060000Z",
@@ -337,7 +1354,8 @@
       "end": "2026-12-01T16:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "ta6lo3ggb2k2dvmra4vt7nurak_20261201T141500Z",
@@ -346,7 +1364,8 @@
       "end": "2026-12-01T23:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "deadline"
+      "kind": "deadline",
+      "source": "calendar"
     },
     {
       "id": "au1snn0m6pavukv20ubfajpiuk",
@@ -355,7 +1374,8 @@
       "end": "2026-12-03",
       "allDay": true,
       "location": null,
-      "kind": "deadline"
+      "kind": "deadline",
+      "source": "calendar"
     },
     {
       "id": "9mc9p7o5gjm5topk9qi306qbvc_20261202T013000Z",
@@ -364,7 +1384,8 @@
       "end": "2026-12-02T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "gh7g9mbem547e5f9rvi6m5l82o_20261202T041500Z",
@@ -373,7 +1394,8 @@
       "end": "2026-12-02T14:45:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "tbcqsup7hhrn94cri3skc585r0_20261202T060000Z",
@@ -382,7 +1404,8 @@
       "end": "2026-12-02T16:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "q25n6sn9g44joqmi1okh7ckl8g",
@@ -391,7 +1414,8 @@
       "end": "2026-12-02T23:00:00+09:00",
       "allDay": false,
       "location": "一蘭",
-      "kind": "work"
+      "kind": "work",
+      "source": "calendar"
     },
     {
       "id": "fdv2fv5m1ennff14ku26b7bvd4_20261202T144400Z",
@@ -400,7 +1424,8 @@
       "end": "2026-12-02T23:59:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "deadline"
+      "kind": "deadline",
+      "source": "calendar"
     },
     {
       "id": "blrjovlpp13tjd38s36enu247c_20261202T234500Z",
@@ -409,7 +1434,8 @@
       "end": "2026-12-03T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "ttj2o639g1qci7v5ut8ji5ib9k_20261203T013000Z",
@@ -418,7 +1444,8 @@
       "end": "2026-12-03T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "l5jomau1bb1vin4hmvfhm95t60_20261203T231500Z",
@@ -427,7 +1454,8 @@
       "end": "2026-12-04T08:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "deadline"
+      "kind": "deadline",
+      "source": "calendar"
     },
     {
       "id": "m7m10sv655a31m4ddfk31jqdbo_20261203T234500Z",
@@ -436,7 +1464,8 @@
       "end": "2026-12-04T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "36154d4nsjot1ug8klf9b9sfi4",
@@ -445,7 +1474,8 @@
       "end": "2026-12-05T06:00:00+09:00",
       "allDay": false,
       "location": "一蘭",
-      "kind": "work"
+      "kind": "work",
+      "source": "calendar"
     },
     {
       "id": "i6j3fctnv0u9cvd1jc0ehfpuag",
@@ -454,7 +1484,8 @@
       "end": "2026-12-04T23:35:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "deadline"
+      "kind": "deadline",
+      "source": "calendar"
     },
     {
       "id": "g35aaf8nn9ib4ge3hup5156bs8",
@@ -463,7 +1494,8 @@
       "end": "2026-12-06T06:00:00+09:00",
       "allDay": false,
       "location": "一蘭",
-      "kind": "work"
+      "kind": "work",
+      "source": "calendar"
     },
     {
       "id": "vuu1gsfd4kag3t58vfuqo4q8cs",
@@ -472,7 +1504,8 @@
       "end": "2026-12-07",
       "allDay": true,
       "location": null,
-      "kind": "birthday"
+      "kind": "birthday",
+      "source": "calendar"
     },
     {
       "id": "34enh9v5svt4un3ikv7fv58270",
@@ -481,7 +1514,8 @@
       "end": "2026-12-08",
       "allDay": true,
       "location": null,
-      "kind": "birthday"
+      "kind": "birthday",
+      "source": "calendar"
     },
     {
       "id": "lc7lnk6mmhp9vefemlv46dt720_20261206T234500Z",
@@ -490,7 +1524,8 @@
       "end": "2026-12-07T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "7l1o5os1v2afq13fursordntng_20261207T013000Z",
@@ -499,7 +1534,8 @@
       "end": "2026-12-07T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "1i68rtn3ajhmss7o1ke22de57o_20261207T041500Z",
@@ -508,7 +1544,8 @@
       "end": "2026-12-07T14:45:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "ufml313g2boj72531bhoocepfg_20261207T234500Z",
@@ -517,7 +1554,8 @@
       "end": "2026-12-08T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "b4brfnvqu0f7lnt61slag8caeg_20261208T013000Z",
@@ -526,7 +1564,8 @@
       "end": "2026-12-08T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "4js835i19163ps84dplrt8krc4_20261208T060000Z",
@@ -535,7 +1574,8 @@
       "end": "2026-12-08T16:00:00+09:00",
       "allDay": false,
       "location": "京都大学 桂キャンパス",
-      "kind": "seminar"
+      "kind": "seminar",
+      "source": "calendar"
     },
     {
       "id": "0kiu9f9cil38ftjd1e7a3hjrfo_20261208T060000Z",
@@ -544,7 +1584,8 @@
       "end": "2026-12-08T16:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "ta6lo3ggb2k2dvmra4vt7nurak_20261208T141500Z",
@@ -553,7 +1594,8 @@
       "end": "2026-12-08T23:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "deadline"
+      "kind": "deadline",
+      "source": "calendar"
     },
     {
       "id": "9mc9p7o5gjm5topk9qi306qbvc_20261209T013000Z",
@@ -562,7 +1604,8 @@
       "end": "2026-12-09T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "gh7g9mbem547e5f9rvi6m5l82o_20261209T041500Z",
@@ -571,7 +1614,8 @@
       "end": "2026-12-09T14:45:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "tbcqsup7hhrn94cri3skc585r0_20261209T060000Z",
@@ -580,7 +1624,8 @@
       "end": "2026-12-09T16:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "of4qe3agu3kvjutkr9h8bbfkko",
@@ -589,7 +1634,8 @@
       "end": "2026-12-09T23:00:00+09:00",
       "allDay": false,
       "location": "一蘭",
-      "kind": "work"
+      "kind": "work",
+      "source": "calendar"
     },
     {
       "id": "fdv2fv5m1ennff14ku26b7bvd4_20261209T144400Z",
@@ -598,7 +1644,8 @@
       "end": "2026-12-09T23:59:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "deadline"
+      "kind": "deadline",
+      "source": "calendar"
     },
     {
       "id": "blrjovlpp13tjd38s36enu247c_20261209T234500Z",
@@ -607,7 +1654,8 @@
       "end": "2026-12-10T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "ttj2o639g1qci7v5ut8ji5ib9k_20261210T013000Z",
@@ -616,7 +1664,8 @@
       "end": "2026-12-10T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "l5jomau1bb1vin4hmvfhm95t60_20261210T231500Z",
@@ -625,7 +1674,8 @@
       "end": "2026-12-11T08:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "deadline"
+      "kind": "deadline",
+      "source": "calendar"
     },
     {
       "id": "m7m10sv655a31m4ddfk31jqdbo_20261210T234500Z",
@@ -634,7 +1684,8 @@
       "end": "2026-12-11T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "pps39nbnjltseh8jmkkr1joag0",
@@ -643,7 +1694,8 @@
       "end": "2026-12-11T11:10:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "s1d1ld4gu657jo804od5fq4ndk",
@@ -652,7 +1704,8 @@
       "end": "2026-12-12T06:00:00+09:00",
       "allDay": false,
       "location": "一蘭",
-      "kind": "work"
+      "kind": "work",
+      "source": "calendar"
     },
     {
       "id": "lc7lnk6mmhp9vefemlv46dt720_20261213T234500Z",
@@ -661,7 +1714,8 @@
       "end": "2026-12-14T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "7l1o5os1v2afq13fursordntng_20261214T013000Z",
@@ -670,7 +1724,8 @@
       "end": "2026-12-14T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "1i68rtn3ajhmss7o1ke22de57o_20261214T041500Z",
@@ -679,7 +1734,8 @@
       "end": "2026-12-14T14:45:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "ufml313g2boj72531bhoocepfg_20261214T234500Z",
@@ -688,7 +1744,8 @@
       "end": "2026-12-15T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "b4brfnvqu0f7lnt61slag8caeg_20261215T013000Z",
@@ -697,7 +1754,8 @@
       "end": "2026-12-15T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "4js835i19163ps84dplrt8krc4_20261215T060000Z",
@@ -706,7 +1764,8 @@
       "end": "2026-12-15T16:00:00+09:00",
       "allDay": false,
       "location": "京都大学 桂キャンパス",
-      "kind": "seminar"
+      "kind": "seminar",
+      "source": "calendar"
     },
     {
       "id": "0kiu9f9cil38ftjd1e7a3hjrfo_20261215T060000Z",
@@ -715,7 +1774,8 @@
       "end": "2026-12-15T16:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "ta6lo3ggb2k2dvmra4vt7nurak_20261215T141500Z",
@@ -724,7 +1784,8 @@
       "end": "2026-12-15T23:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "deadline"
+      "kind": "deadline",
+      "source": "calendar"
     },
     {
       "id": "9mc9p7o5gjm5topk9qi306qbvc_20261216T013000Z",
@@ -733,7 +1794,8 @@
       "end": "2026-12-16T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "gh7g9mbem547e5f9rvi6m5l82o_20261216T041500Z",
@@ -742,7 +1804,8 @@
       "end": "2026-12-16T14:45:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "tbcqsup7hhrn94cri3skc585r0_20261216T060000Z",
@@ -751,7 +1814,8 @@
       "end": "2026-12-16T16:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "gb0h9sikbnah23cog6fvaa8f8k",
@@ -760,7 +1824,8 @@
       "end": "2026-12-16T23:00:00+09:00",
       "allDay": false,
       "location": "一蘭",
-      "kind": "work"
+      "kind": "work",
+      "source": "calendar"
     },
     {
       "id": "fdv2fv5m1ennff14ku26b7bvd4_20261216T144400Z",
@@ -769,7 +1834,8 @@
       "end": "2026-12-16T23:59:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "deadline"
+      "kind": "deadline",
+      "source": "calendar"
     },
     {
       "id": "blrjovlpp13tjd38s36enu247c_20261216T234500Z",
@@ -778,7 +1844,8 @@
       "end": "2026-12-17T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "ttj2o639g1qci7v5ut8ji5ib9k_20261217T013000Z",
@@ -787,7 +1854,8 @@
       "end": "2026-12-17T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "l5jomau1bb1vin4hmvfhm95t60_20261217T231500Z",
@@ -796,7 +1864,8 @@
       "end": "2026-12-18T08:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "deadline"
+      "kind": "deadline",
+      "source": "calendar"
     },
     {
       "id": "m7m10sv655a31m4ddfk31jqdbo_20261217T234500Z",
@@ -805,7 +1874,8 @@
       "end": "2026-12-18T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "g62nhmteg8ftarcg19uvccgf3k",
@@ -814,7 +1884,8 @@
       "end": "2026-12-19T06:00:00+09:00",
       "allDay": false,
       "location": "一蘭",
-      "kind": "work"
+      "kind": "work",
+      "source": "calendar"
     },
     {
       "id": "mhhbmpprj1pkdmj30s0i2ql58c",
@@ -823,7 +1894,8 @@
       "end": "2026-12-20T06:00:00+09:00",
       "allDay": false,
       "location": "一蘭",
-      "kind": "work"
+      "kind": "work",
+      "source": "calendar"
     },
     {
       "id": "lc7lnk6mmhp9vefemlv46dt720_20261220T234500Z",
@@ -832,7 +1904,8 @@
       "end": "2026-12-21T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "7l1o5os1v2afq13fursordntng_20261221T013000Z",
@@ -841,7 +1914,8 @@
       "end": "2026-12-21T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "1i68rtn3ajhmss7o1ke22de57o_20261221T041500Z",
@@ -850,7 +1924,8 @@
       "end": "2026-12-21T14:45:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "ufml313g2boj72531bhoocepfg_20261221T234500Z",
@@ -859,7 +1934,8 @@
       "end": "2026-12-22T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "b4brfnvqu0f7lnt61slag8caeg_20261222T013000Z",
@@ -868,7 +1944,8 @@
       "end": "2026-12-22T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "4js835i19163ps84dplrt8krc4_20261222T060000Z",
@@ -877,7 +1954,8 @@
       "end": "2026-12-22T16:00:00+09:00",
       "allDay": false,
       "location": "京都大学 桂キャンパス",
-      "kind": "seminar"
+      "kind": "seminar",
+      "source": "calendar"
     },
     {
       "id": "0kiu9f9cil38ftjd1e7a3hjrfo_20261222T060000Z",
@@ -886,7 +1964,8 @@
       "end": "2026-12-22T16:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "ta6lo3ggb2k2dvmra4vt7nurak_20261222T141500Z",
@@ -895,7 +1974,8 @@
       "end": "2026-12-22T23:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "deadline"
+      "kind": "deadline",
+      "source": "calendar"
     },
     {
       "id": "9mc9p7o5gjm5topk9qi306qbvc_20261223T013000Z",
@@ -904,7 +1984,8 @@
       "end": "2026-12-23T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "gh7g9mbem547e5f9rvi6m5l82o_20261223T041500Z",
@@ -913,7 +1994,8 @@
       "end": "2026-12-23T14:45:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "tbcqsup7hhrn94cri3skc585r0_20261223T060000Z",
@@ -922,7 +2004,8 @@
       "end": "2026-12-23T16:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "fdv2fv5m1ennff14ku26b7bvd4_20261223T144400Z",
@@ -931,7 +2014,8 @@
       "end": "2026-12-23T23:59:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "deadline"
+      "kind": "deadline",
+      "source": "calendar"
     },
     {
       "id": "blrjovlpp13tjd38s36enu247c_20261223T234500Z",
@@ -940,7 +2024,8 @@
       "end": "2026-12-24T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "ttj2o639g1qci7v5ut8ji5ib9k_20261224T013000Z",
@@ -949,7 +2034,8 @@
       "end": "2026-12-24T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "lcjm7jot6s85ahnhog7pd3imn8",
@@ -958,7 +2044,8 @@
       "end": "2026-12-24T23:00:00+09:00",
       "allDay": false,
       "location": "一蘭",
-      "kind": "work"
+      "kind": "work",
+      "source": "calendar"
     },
     {
       "id": "l5jomau1bb1vin4hmvfhm95t60_20261224T231500Z",
@@ -967,7 +2054,8 @@
       "end": "2026-12-25T08:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "deadline"
+      "kind": "deadline",
+      "source": "calendar"
     },
     {
       "id": "m7m10sv655a31m4ddfk31jqdbo_20261224T234500Z",
@@ -976,7 +2064,8 @@
       "end": "2026-12-25T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "v28otlje5su89q30aptf5g2uts",
@@ -985,7 +2074,8 @@
       "end": "2026-12-26T06:00:00+09:00",
       "allDay": false,
       "location": "一蘭",
-      "kind": "work"
+      "kind": "work",
+      "source": "calendar"
     },
     {
       "id": "i16443edpe3tcka0uav6oqnlm4",
@@ -994,7 +2084,8 @@
       "end": "2026-12-27T06:00:00+09:00",
       "allDay": false,
       "location": "一蘭",
-      "kind": "work"
+      "kind": "work",
+      "source": "calendar"
     },
     {
       "id": "lc7lnk6mmhp9vefemlv46dt720_20261227T234500Z",
@@ -1003,7 +2094,8 @@
       "end": "2026-12-28T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "7l1o5os1v2afq13fursordntng_20261228T013000Z",
@@ -1012,7 +2104,8 @@
       "end": "2026-12-28T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "1i68rtn3ajhmss7o1ke22de57o_20261228T041500Z",
@@ -1021,7 +2114,8 @@
       "end": "2026-12-28T14:45:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "ufml313g2boj72531bhoocepfg_20261228T234500Z",
@@ -1030,7 +2124,8 @@
       "end": "2026-12-29T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "b4brfnvqu0f7lnt61slag8caeg_20261229T013000Z",
@@ -1039,7 +2134,8 @@
       "end": "2026-12-29T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "4js835i19163ps84dplrt8krc4_20261229T060000Z",
@@ -1048,7 +2144,8 @@
       "end": "2026-12-29T16:00:00+09:00",
       "allDay": false,
       "location": "京都大学 桂キャンパス",
-      "kind": "seminar"
+      "kind": "seminar",
+      "source": "calendar"
     },
     {
       "id": "0kiu9f9cil38ftjd1e7a3hjrfo_20261229T060000Z",
@@ -1057,7 +2154,8 @@
       "end": "2026-12-29T16:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "ca2nmsr430prgf7bt4cs7rtqgc",
@@ -1066,7 +2164,8 @@
       "end": "2026-12-29T23:00:00+09:00",
       "allDay": false,
       "location": "一蘭",
-      "kind": "work"
+      "kind": "work",
+      "source": "calendar"
     },
     {
       "id": "ta6lo3ggb2k2dvmra4vt7nurak_20261229T141500Z",
@@ -1075,7 +2174,8 @@
       "end": "2026-12-29T23:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "deadline"
+      "kind": "deadline",
+      "source": "calendar"
     },
     {
       "id": "9mc9p7o5gjm5topk9qi306qbvc_20261230T013000Z",
@@ -1084,7 +2184,8 @@
       "end": "2026-12-30T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "gh7g9mbem547e5f9rvi6m5l82o_20261230T041500Z",
@@ -1093,7 +2194,8 @@
       "end": "2026-12-30T14:45:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "tbcqsup7hhrn94cri3skc585r0_20261230T060000Z",
@@ -1102,7 +2204,8 @@
       "end": "2026-12-30T16:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "fdv2fv5m1ennff14ku26b7bvd4_20261230T144400Z",
@@ -1111,7 +2214,8 @@
       "end": "2026-12-30T23:59:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "deadline"
+      "kind": "deadline",
+      "source": "calendar"
     },
     {
       "id": "blrjovlpp13tjd38s36enu247c_20261230T234500Z",
@@ -1120,7 +2224,8 @@
       "end": "2026-12-31T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "ttj2o639g1qci7v5ut8ji5ib9k_20261231T013000Z",
@@ -1129,7 +2234,8 @@
       "end": "2026-12-31T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "l5jomau1bb1vin4hmvfhm95t60_20261231T231500Z",
@@ -1138,7 +2244,8 @@
       "end": "2027-01-01T08:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "deadline"
+      "kind": "deadline",
+      "source": "calendar"
     },
     {
       "id": "m7m10sv655a31m4ddfk31jqdbo_20261231T234500Z",
@@ -1147,7 +2254,8 @@
       "end": "2027-01-01T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "lc7lnk6mmhp9vefemlv46dt720_20270103T234500Z",
@@ -1156,7 +2264,8 @@
       "end": "2027-01-04T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "7l1o5os1v2afq13fursordntng_20270104T013000Z",
@@ -1165,7 +2274,8 @@
       "end": "2027-01-04T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "1i68rtn3ajhmss7o1ke22de57o_20270104T041500Z",
@@ -1174,7 +2284,8 @@
       "end": "2027-01-04T14:45:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "ufml313g2boj72531bhoocepfg_20270104T234500Z",
@@ -1183,7 +2294,8 @@
       "end": "2027-01-05T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "b4brfnvqu0f7lnt61slag8caeg_20270105T013000Z",
@@ -1192,7 +2304,8 @@
       "end": "2027-01-05T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "4js835i19163ps84dplrt8krc4_20270105T060000Z",
@@ -1201,7 +2314,8 @@
       "end": "2027-01-05T16:00:00+09:00",
       "allDay": false,
       "location": "京都大学 桂キャンパス",
-      "kind": "seminar"
+      "kind": "seminar",
+      "source": "calendar"
     },
     {
       "id": "0kiu9f9cil38ftjd1e7a3hjrfo_20270105T060000Z",
@@ -1210,7 +2324,8 @@
       "end": "2027-01-05T16:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "ta6lo3ggb2k2dvmra4vt7nurak_20270105T141500Z",
@@ -1219,7 +2334,8 @@
       "end": "2027-01-05T23:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "deadline"
+      "kind": "deadline",
+      "source": "calendar"
     },
     {
       "id": "9mc9p7o5gjm5topk9qi306qbvc_20270106T013000Z",
@@ -1228,7 +2344,8 @@
       "end": "2027-01-06T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "gh7g9mbem547e5f9rvi6m5l82o_20270106T041500Z",
@@ -1237,7 +2354,8 @@
       "end": "2027-01-06T14:45:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "tbcqsup7hhrn94cri3skc585r0_20270106T060000Z",
@@ -1246,7 +2364,8 @@
       "end": "2027-01-06T16:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "fdv2fv5m1ennff14ku26b7bvd4_20270106T144400Z",
@@ -1255,7 +2374,8 @@
       "end": "2027-01-06T23:59:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "deadline"
+      "kind": "deadline",
+      "source": "calendar"
     },
     {
       "id": "blrjovlpp13tjd38s36enu247c_20270106T234500Z",
@@ -1264,7 +2384,8 @@
       "end": "2027-01-07T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "ttj2o639g1qci7v5ut8ji5ib9k_20270107T013000Z",
@@ -1273,7 +2394,8 @@
       "end": "2027-01-07T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "l5jomau1bb1vin4hmvfhm95t60_20270107T231500Z",
@@ -1282,7 +2404,8 @@
       "end": "2027-01-08T08:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "deadline"
+      "kind": "deadline",
+      "source": "calendar"
     },
     {
       "id": "m7m10sv655a31m4ddfk31jqdbo_20270107T234500Z",
@@ -1291,7 +2414,8 @@
       "end": "2027-01-08T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "lc7lnk6mmhp9vefemlv46dt720_20270110T234500Z",
@@ -1300,7 +2424,8 @@
       "end": "2027-01-11T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "7l1o5os1v2afq13fursordntng_20270111T013000Z",
@@ -1309,7 +2434,8 @@
       "end": "2027-01-11T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "1i68rtn3ajhmss7o1ke22de57o_20270111T041500Z",
@@ -1318,7 +2444,8 @@
       "end": "2027-01-11T14:45:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "ufml313g2boj72531bhoocepfg_20270111T234500Z",
@@ -1327,7 +2454,8 @@
       "end": "2027-01-12T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "b4brfnvqu0f7lnt61slag8caeg_20270112T013000Z",
@@ -1336,7 +2464,8 @@
       "end": "2027-01-12T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "4js835i19163ps84dplrt8krc4_20270112T060000Z",
@@ -1345,7 +2474,8 @@
       "end": "2027-01-12T16:00:00+09:00",
       "allDay": false,
       "location": "京都大学 桂キャンパス",
-      "kind": "seminar"
+      "kind": "seminar",
+      "source": "calendar"
     },
     {
       "id": "0kiu9f9cil38ftjd1e7a3hjrfo_20270112T060000Z",
@@ -1354,7 +2484,8 @@
       "end": "2027-01-12T16:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "ta6lo3ggb2k2dvmra4vt7nurak_20270112T141500Z",
@@ -1363,7 +2494,8 @@
       "end": "2027-01-12T23:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "deadline"
+      "kind": "deadline",
+      "source": "calendar"
     },
     {
       "id": "9mc9p7o5gjm5topk9qi306qbvc_20270113T013000Z",
@@ -1372,7 +2504,8 @@
       "end": "2027-01-13T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "gh7g9mbem547e5f9rvi6m5l82o_20270113T041500Z",
@@ -1381,7 +2514,8 @@
       "end": "2027-01-13T14:45:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "tbcqsup7hhrn94cri3skc585r0_20270113T060000Z",
@@ -1390,7 +2524,8 @@
       "end": "2027-01-13T16:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "fdv2fv5m1ennff14ku26b7bvd4_20270113T144400Z",
@@ -1399,7 +2534,8 @@
       "end": "2027-01-13T23:59:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "deadline"
+      "kind": "deadline",
+      "source": "calendar"
     },
     {
       "id": "blrjovlpp13tjd38s36enu247c_20270113T234500Z",
@@ -1408,7 +2544,8 @@
       "end": "2027-01-14T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "ttj2o639g1qci7v5ut8ji5ib9k_20270114T013000Z",
@@ -1417,7 +2554,8 @@
       "end": "2027-01-14T12:00:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
     },
     {
       "id": "l5jomau1bb1vin4hmvfhm95t60_20270114T231500Z",
@@ -1426,7 +2564,8 @@
       "end": "2027-01-15T08:30:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "deadline"
+      "kind": "deadline",
+      "source": "calendar"
     },
     {
       "id": "m7m10sv655a31m4ddfk31jqdbo_20270114T234500Z",
@@ -1435,7 +2574,56 @@
       "end": "2027-01-15T10:15:00+09:00",
       "allDay": false,
       "location": null,
-      "kind": "class"
+      "kind": "class",
+      "source": "calendar"
+    },
+    {
+      "id": "course-exc:stat_intro:2026-10-28:makeup",
+      "title": "統計入門 補講（第4回）",
+      "start": "2026-10-28T18:30:00+09:00",
+      "end": "2026-10-28T20:00:00+09:00",
+      "allDay": false,
+      "location": null,
+      "kind": "course",
+      "course_id": "stat_intro",
+      "source": "course_exception",
+      "exception_type": "makeup"
+    },
+    {
+      "id": "course-exc:undo_kagaku:2026-11-25:test",
+      "title": "運動科学Ⅰ 授業内テスト（4限）",
+      "start": "2026-11-25",
+      "end": "2026-11-26",
+      "allDay": true,
+      "location": null,
+      "kind": "course",
+      "course_id": "undo_kagaku",
+      "source": "course_exception",
+      "exception_type": "test"
+    },
+    {
+      "id": "course-exc:stat_intro:2027-01-20:makeup",
+      "title": "統計入門 振替（第13回）",
+      "start": "2027-01-20",
+      "end": "2027-01-21",
+      "allDay": true,
+      "location": null,
+      "kind": "course",
+      "course_id": "stat_intro",
+      "source": "course_exception",
+      "exception_type": "makeup"
+    },
+    {
+      "id": "course-exc:stat_intro:2027-01-29:test",
+      "title": "統計入門 最終テスト（予定）",
+      "start": "2027-01-29",
+      "end": "2027-01-30",
+      "allDay": true,
+      "location": null,
+      "kind": "course",
+      "course_id": "stat_intro",
+      "source": "course_exception",
+      "exception_type": "test"
     }
   ]
 }
