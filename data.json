@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T20:09:47+09:00",
-  "generated_label": "12/3 20:09",
+  "generatedAt": "2026-12-04T06:48:17+09:00",
+  "generated_label": "12/4 06:48",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
@@ -1354,76 +1354,6 @@
   ],
   "events": [
     {
-      "id": "au1snn0m6pavukv20ubfajpiuk",
-      "title": "[授業] 〆 済生会滋賀県病院見学 申込締切",
-      "start": "2026-12-02",
-      "end": "2026-12-03",
-      "allDay": true,
-      "location": null,
-      "kind": "deadline",
-      "source": "calendar"
-    },
-    {
-      "id": "gh7g9mbem547e5f9rvi6m5l82o_20261202T041500Z",
-      "title": "[授業] 耐震構造（水3）",
-      "start": "2026-12-02T13:15:00+09:00",
-      "end": "2026-12-02T14:45:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
-    {
-      "id": "tbcqsup7hhrn94cri3skc585r0_20261202T060000Z",
-      "title": "[授業] 運動科学Ⅰ（水4）",
-      "start": "2026-12-02T15:00:00+09:00",
-      "end": "2026-12-02T16:30:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
-    {
-      "id": "q25n6sn9g44joqmi1okh7ckl8g",
-      "title": "一蘭 バイト",
-      "start": "2026-12-02T19:00:00+09:00",
-      "end": "2026-12-02T23:00:00+09:00",
-      "allDay": false,
-      "location": "一蘭",
-      "kind": "work",
-      "source": "calendar"
-    },
-    {
-      "id": "fdv2fv5m1ennff14ku26b7bvd4_20261202T144400Z",
-      "title": "[授業] 〆 建築生産Ⅱ Googleフォーム",
-      "start": "2026-12-02T23:44:00+09:00",
-      "end": "2026-12-02T23:59:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "deadline",
-      "source": "calendar"
-    },
-    {
-      "id": "blrjovlpp13tjd38s36enu247c_20261202T234500Z",
-      "title": "[授業] スポーツ実習ⅠB［テニス］（木1）",
-      "start": "2026-12-03T08:45:00+09:00",
-      "end": "2026-12-03T10:15:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
-    {
-      "id": "ttj2o639g1qci7v5ut8ji5ib9k_20261203T013000Z",
-      "title": "[授業] 証券投資と企業活動（木2）",
-      "start": "2026-12-03T10:30:00+09:00",
-      "end": "2026-12-03T12:00:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
-    {
       "id": "l5jomau1bb1vin4hmvfhm95t60_20261203T231500Z",
       "title": "[授業] 〆 統計入門 クイズ",
       "start": "2026-12-04T08:15:00+09:00",
@@ -1591,6 +1521,16 @@
       "allDay": false,
       "location": null,
       "kind": "class",
+      "source": "calendar"
+    },
+    {
+      "id": "na2g2qccmfdtp7h0ntsvef5ino",
+      "title": "〆 運動科学Ⅰ テスト",
+      "start": "2026-12-09T15:00:00+09:00",
+      "end": "2026-12-09T16:30:00+09:00",
+      "allDay": false,
+      "location": null,
+      "kind": "deadline",
       "source": "calendar"
     },
     {
