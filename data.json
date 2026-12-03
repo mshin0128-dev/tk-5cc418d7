@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T11:58:07+09:00",
-  "generated_label": "12/3 11:58",
+  "generatedAt": "2026-12-03T20:09:47+09:00",
+  "generated_label": "12/3 20:09",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
     "assignmentsNote": "11/28 20:06 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-03T11:57:58+09:00",
+    "md_mtime": "2026-12-03T20:09:32+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -27,7 +27,7 @@
         "stat_intro"
       ],
       "unmatched": [],
-      "note": "11/28 1:01時点。紳さんの申告を受けるたびに佐藤が更新する。森のアプリはこの表を読む。"
+      "note": "12/3 20:09時点。紳さんの申告を受けるたびに佐藤が更新する。森のアプリはこの表を読む。"
     },
     "eventDedup": {
       "rule": "授業の test/makeup/event は、同じ日のカレンダー予定に科目名と種別（テスト・振替・見学など）が重なるものがあれば出さない（カレンダー側を残す）",
@@ -286,7 +286,7 @@
       "grading_total_known": true,
       "attendance": {
         "tracked": true,
-        "present": 6,
+        "present": 7,
         "absent": 0,
         "unknown": 0,
         "present_note": null,
@@ -580,15 +580,16 @@
       "grading_total_known": false,
       "attendance": {
         "tracked": true,
-        "present": 3,
-        "absent": 4,
+        "present": 4,
+        "absent": 5,
         "unknown": 0,
         "present_note": null,
         "absent_dates": [
           "2026-10-01",
           "2026-10-08",
           "2026-10-22",
-          "2026-11-19"
+          "2026-11-19",
+          "2026-11-26"
         ],
         "unknown_dates": [],
         "cancelled_dates": [],
@@ -628,20 +629,21 @@
           "label": "授業参加・貢献",
           "points": 40,
           "status": "estimated",
-          "est": 28.6,
+          "est": 26.7,
           "basis": "質問・発言も評価されるので出席率だけの目安（上限寄り）"
         }
       ],
       "grading_total_known": true,
       "attendance": {
         "tracked": true,
-        "present": 5,
-        "absent": 2,
+        "present": 6,
+        "absent": 3,
         "unknown": 0,
         "present_note": null,
         "absent_dates": [
           "2026-10-08",
-          "2026-11-19"
+          "2026-11-19",
+          "2026-11-26"
         ],
         "unknown_dates": [],
         "cancelled_dates": [],
@@ -1263,6 +1265,20 @@
       "sourceStatus": "open",
       "sourceStatusLabel": "未提出（11/13 8:45公開、OPEN。11/26 KULMSで締切12/4 23:30確定・受付終了23:35。PDF提出・再提出可）",
       "kind": "report",
+      "source": "table"
+    },
+    {
+      "id": "28f6067ad23d",
+      "course_id": "undo_kagaku",
+      "course": "運動科学Ⅰ",
+      "title": "テスト（授業内）",
+      "due": "2026-12-09T23:59:00+09:00",
+      "dueLabel": "12/9(水) 水4 15:00〜16:30",
+      "dueNote": null,
+      "inClass": false,
+      "sourceStatus": "open",
+      "sourceStatusLabel": "未受験（紳さん申告 12/3 20:08、高橋経由。小テストか最終週テスト50点の分かは未確認）",
+      "kind": "test",
       "source": "table"
     },
     {
