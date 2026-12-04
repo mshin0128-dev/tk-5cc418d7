@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T23:14:57+09:00",
-  "generated_label": "12/4 23:14",
+  "generatedAt": "2026-12-05T06:42:14+09:00",
+  "generated_label": "12/5 06:42",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
@@ -1361,26 +1361,6 @@
     }
   ],
   "events": [
-    {
-      "id": "l5jomau1bb1vin4hmvfhm95t60_20261203T231500Z",
-      "title": "[授業] 〆 統計入門 クイズ",
-      "start": "2026-12-04T08:15:00+09:00",
-      "end": "2026-12-04T08:30:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "deadline",
-      "source": "calendar"
-    },
-    {
-      "id": "m7m10sv655a31m4ddfk31jqdbo_20261203T234500Z",
-      "title": "[授業] 統計入門（金1）",
-      "start": "2026-12-04T08:45:00+09:00",
-      "end": "2026-12-04T10:15:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
     {
       "id": "36154d4nsjot1ug8klf9b9sfi4",
       "title": "一蘭 バイト",
