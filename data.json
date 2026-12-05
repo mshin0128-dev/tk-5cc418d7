@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T19:52:25+09:00",
-  "generated_label": "12/5 19:52",
+  "generatedAt": "2026-12-06T06:51:38+09:00",
+  "generated_label": "12/6 06:51",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
@@ -1361,26 +1361,6 @@
     }
   ],
   "events": [
-    {
-      "id": "36154d4nsjot1ug8klf9b9sfi4",
-      "title": "一蘭 バイト",
-      "start": "2026-12-04T22:00:00+09:00",
-      "end": "2026-12-05T06:00:00+09:00",
-      "allDay": false,
-      "location": "一蘭",
-      "kind": "work",
-      "source": "calendar"
-    },
-    {
-      "id": "i6j3fctnv0u9cvd1jc0ehfpuag",
-      "title": "[授業] 〆 統計入門 中間レポート",
-      "start": "2026-12-04T23:30:00+09:00",
-      "end": "2026-12-04T23:35:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "deadline",
-      "source": "calendar"
-    },
     {
       "id": "g35aaf8nn9ib4ge3hup5156bs8",
       "title": "一蘭 バイト",
