@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T06:42:14+09:00",
-  "generated_label": "12/5 06:42",
+  "generatedAt": "2026-12-05T19:52:06+09:00",
+  "generated_label": "12/5 19:52",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
     "assignmentsNote": "11/28 20:06 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-04T23:14:20+09:00",
+    "md_mtime": "2026-12-05T19:51:53+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -27,7 +27,7 @@
         "stat_intro"
       ],
       "unmatched": [],
-      "note": "12/4 23:15時点。紳さんの申告を受けるたびに佐藤が更新する。森のアプリはこの表を読む。"
+      "note": "12/5 19:51時点。紳さんの申告を受けるたびに佐藤が更新する。森のアプリはこの表を読む。"
     },
     "eventDedup": {
       "rule": "授業の test/makeup/event は、同じ日のカレンダー予定に科目名と種別（テスト・振替・見学など）が重なるものがあれば出さない（カレンダー側を残す）",
@@ -291,7 +291,7 @@
       "attendance": {
         "tracked": true,
         "present": 7,
-        "absent": 0,
+        "absent": 1,
         "unknown": 0,
         "present_note": null,
         "absent_dates": [],
@@ -299,7 +299,7 @@
         "cancelled_dates": [
           "2026-11-03"
         ],
-        "note": "フォーム提出を出席とする。11/3祝日休講、11/24授業なし。11/26(木)は火曜授業の振替日なので授業・フォームがあった可能性あり（全学共通の学年暦より、工学部も同じかは未確認）",
+        "note": "フォーム提出を出席とする。11/3祝日休講、11/24授業なし。11/26(木)は火曜授業の振替日で振替授業あり（紳さん確認 12/5）。出席したがフォーム（締切11/27）未提出のため欠席扱いの可能性",
         "source": "md_table"
       },
       "scores": [],
