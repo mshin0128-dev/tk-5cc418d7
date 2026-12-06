@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T19:03:53+09:00",
-  "generated_label": "12/6 19:03",
+  "generatedAt": "2026-12-07T06:45:21+09:00",
+  "generated_label": "12/7 06:45",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
     "assignmentsNote": "11/28 20:06 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-06T19:03:34+09:00",
+    "md_mtime": "2026-12-06T19:04:50+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -1417,16 +1417,6 @@
     }
   ],
   "events": [
-    {
-      "id": "g35aaf8nn9ib4ge3hup5156bs8",
-      "title": "一蘭 バイト",
-      "start": "2026-12-05T22:00:00+09:00",
-      "end": "2026-12-06T06:00:00+09:00",
-      "allDay": false,
-      "location": "一蘭",
-      "kind": "work",
-      "source": "calendar"
-    },
     {
       "id": "vuu1gsfd4kag3t58vfuqo4q8cs",
       "title": "ゆうと（彩京）誕生日",
