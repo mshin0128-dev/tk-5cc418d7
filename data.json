@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T12:30:55+09:00",
-  "generated_label": "12/7 12:30",
+  "generatedAt": "2026-12-07T12:31:35+09:00",
+  "generated_label": "12/7 12:31",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
     "assignmentsNote": "11/28 20:06 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-07T12:30:44+09:00",
+    "md_mtime": "2026-12-07T12:31:23+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -1202,7 +1202,7 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "missed",
-      "sourceStatusLabel": "11/30に出せず（紳さん申告 11/30 12:45、高橋経由）。遅れ提出できるかは未確認。HW2は翌週の授業で遅れ提出していた",
+      "sourceStatusLabel": "未提出・遅延提出不可の見込み（紳さん申告 12/7 12:31、高橋経由。KULMS外の紙提出のためKULMSでは確認できない）",
       "kind": "homework",
       "source": "table"
     },
