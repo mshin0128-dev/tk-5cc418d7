@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T12:31:35+09:00",
-  "generated_label": "12/7 12:31",
+  "generatedAt": "2026-12-07T12:41:00+09:00",
+  "generated_label": "12/7 12:41",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
     "assignmentsNote": "11/28 20:06 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-07T12:31:23+09:00",
+    "md_mtime": "2026-12-07T12:40:50+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -27,7 +27,7 @@
         "stat_intro"
       ],
       "unmatched": [],
-      "note": "12/7 12:30時点。紳さんの申告を受けるたびに佐藤が更新する。森のアプリはこの表を読む。"
+      "note": "12/7 12:40時点。紳さんの申告を受けるたびに佐藤が更新する。森のアプリはこの表を読む。"
     },
     "eventDedup": {
       "rule": "授業の test/makeup/event は、同じ日のカレンダー予定に科目名と種別（テスト・振替・見学など）が重なるものがあれば出さない（カレンダー側を残す）",
@@ -227,7 +227,7 @@
           "label": "参加状況",
           "points": 10,
           "status": "estimated",
-          "est": 4.3,
+          "est": 3.8,
           "basis": "出席率 3/7 から推定（10×3/7）"
         }
       ],
@@ -235,14 +235,15 @@
       "attendance": {
         "tracked": true,
         "present": 3,
-        "absent": 4,
+        "absent": 5,
         "unknown": 1,
         "present_note": null,
         "absent_dates": [
           "2026-10-05",
           "2026-10-19",
           "2026-11-02",
-          "2026-11-09"
+          "2026-11-09",
+          "2026-12-07"
         ],
         "unknown_dates": [
           "2026-11-30"
@@ -1313,8 +1314,8 @@
       "dueLabel": "12/7(月) 13:15",
       "dueNote": null,
       "inClass": false,
-      "sourceStatus": "open",
-      "sourceStatusLabel": "未提出（12/6 KULMSで発見、OPEN。受付終了も13:15）",
+      "sourceStatus": "missed",
+      "sourceStatusLabel": "提出できず（紳さん申告 12/7 12:40: 条件がないため提出不可）",
       "kind": "homework",
       "source": "table"
     },
