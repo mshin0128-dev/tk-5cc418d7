@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T06:46:23+09:00",
-  "generated_label": "12/8 06:46",
+  "generatedAt": "2026-12-08T12:02:13+09:00",
+  "generated_label": "12/8 12:02",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
     "assignmentsNote": "11/28 20:06 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-07T12:40:50+09:00",
+    "md_mtime": "2026-12-08T12:01:58+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -1315,8 +1315,36 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "missed",
-      "sourceStatusLabel": "提出できず（紳さん申告 12/7 12:40: 条件がないため提出不可）",
+      "sourceStatusLabel": "提出できず（紳さん申告 12/7 12:40: 条件がないため提出不可） ※KULMS(12/8)ではCLOSED・提出時刻なしで「提出済み」フラグのみ（課題5と同じ表示）、要確認",
       "kind": "homework",
+      "source": "table"
+    },
+    {
+      "id": "08f018c0e839",
+      "course_id": "rc",
+      "course": "RC",
+      "title": "演習課題９－PC梁断面の曲げひび割れモーメントと曲げ終局モーメント",
+      "due": "2026-12-14T13:15:00+09:00",
+      "dueLabel": "12/14(月) 13:15",
+      "dueNote": null,
+      "inClass": false,
+      "sourceStatus": "open",
+      "sourceStatusLabel": "未提出（12/8 KULMSで発見、OPEN）",
+      "kind": "homework",
+      "source": "table"
+    },
+    {
+      "id": "e4a6589c05e1",
+      "course_id": "onnetsu",
+      "course": "建築温熱環境設計",
+      "title": "伊庭担当 第９回人体の温熱生理課題",
+      "due": "2026-12-11T18:00:00+09:00",
+      "dueLabel": "12/11(金) 18:00",
+      "dueNote": null,
+      "inClass": false,
+      "sourceStatus": "open",
+      "sourceStatusLabel": "未提出（12/8 KULMSで発見、OPEN、受付終了12/12 0:00）",
+      "kind": "other",
       "source": "table"
     },
     {
