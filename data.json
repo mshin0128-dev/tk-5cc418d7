@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T15:49:59+09:00",
-  "generated_label": "12/9 15:49",
+  "generatedAt": "2026-12-09T18:44:12+09:00",
+  "generated_label": "12/9 18:44",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
     "assignmentsNote": "11/28 20:06 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-09T15:26:49+09:00",
+    "md_mtime": "2026-12-09T16:02:50+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -1343,8 +1343,8 @@
       "dueLabel": "12/11(金) 18:00",
       "dueNote": null,
       "inClass": false,
-      "sourceStatus": "open",
-      "sourceStatusLabel": "未提出（12/8 KULMSで発見、OPEN、受付終了12/12 0:00）",
+      "sourceStatus": "submitted",
+      "sourceStatusLabel": "提出済み（KULMS確認 12/9 15:49）",
       "kind": "other",
       "source": "table"
     },
@@ -1358,7 +1358,7 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "提出済み（紳さん申告 12/9 15:26、高橋経由。KULMS未確認）",
+      "sourceStatusLabel": "提出済み（KULMS確認 12/9 15:25）",
       "kind": "report",
       "source": "table"
     },
@@ -1372,7 +1372,7 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "提出済み（紳さん申告 12/9 15:26、高橋経由。KULMS未確認）",
+      "sourceStatusLabel": "提出済み（KULMS確認 12/9 15:26）",
       "kind": "quiz",
       "source": "table"
     },
