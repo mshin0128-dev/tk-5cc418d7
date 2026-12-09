@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T06:48:38+09:00",
-  "generated_label": "12/9 06:48",
+  "generatedAt": "2026-12-09T15:49:59+09:00",
+  "generated_label": "12/9 15:49",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
     "assignmentsNote": "11/28 20:06 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-08T12:01:58+09:00",
+    "md_mtime": "2026-12-09T15:26:49+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -27,7 +27,7 @@
         "stat_intro"
       ],
       "unmatched": [],
-      "note": "12/7 12:40時点。紳さんの申告を受けるたびに佐藤が更新する。森のアプリはこの表を読む。"
+      "note": "12/9 15:23時点。紳さんの申告を受けるたびに佐藤が更新する。森のアプリはこの表を読む。"
     },
     "eventDedup": {
       "rule": "授業の test/makeup/event は、同じ日のカレンダー予定に科目名と種別（テスト・振替・見学など）が重なるものがあれば出さない（カレンダー側を残す）",
@@ -292,7 +292,7 @@
       "grading_total_known": true,
       "attendance": {
         "tracked": true,
-        "present": 7,
+        "present": 8,
         "absent": 1,
         "unknown": 0,
         "present_note": null,
@@ -473,7 +473,7 @@
           "label": "授業内演習",
           "points": 20,
           "status": "estimated",
-          "est": 7.5,
+          "est": 6.7,
           "basis": "演習は休むと出せないため出席率で推定。不明1回は除外"
         }
       ],
@@ -481,7 +481,7 @@
       "attendance": {
         "tracked": true,
         "present": 3,
-        "absent": 5,
+        "absent": 6,
         "unknown": 1,
         "present_note": null,
         "absent_dates": [
@@ -489,13 +489,14 @@
           "2026-10-14",
           "2026-11-11",
           "2026-11-18",
-          "2026-11-25"
+          "2026-11-25",
+          "2026-12-09"
         ],
         "unknown_dates": [
           "2026-12-02"
         ],
         "cancelled_dates": [],
-        "note": "11/11は授業内課題（演習）も未提出",
+        "note": "11/11・12/9は授業内課題（演習）も未提出",
         "source": "md_table"
       },
       "scores": [],
@@ -1300,8 +1301,8 @@
       "dueLabel": "12/9(水) 23:59",
       "dueNote": null,
       "inClass": false,
-      "sourceStatus": "open",
-      "sourceStatusLabel": "未提出",
+      "sourceStatus": "submitted",
+      "sourceStatusLabel": "提出済み（紳さん申告 12/9 15:23、高橋経由）",
       "kind": "form",
       "source": "table"
     },
@@ -1356,8 +1357,8 @@
       "dueLabel": "12/9(水) 23:30",
       "dueNote": null,
       "inClass": false,
-      "sourceStatus": "open",
-      "sourceStatusLabel": "未提出（受付終了23:35）",
+      "sourceStatus": "submitted",
+      "sourceStatusLabel": "提出済み（紳さん申告 12/9 15:26、高橋経由。KULMS未確認）",
       "kind": "report",
       "source": "table"
     },
@@ -1370,8 +1371,8 @@
       "dueLabel": "12/11(金) 8:30",
       "dueNote": null,
       "inClass": false,
-      "sourceStatus": "open",
-      "sourceStatusLabel": "未提出",
+      "sourceStatus": "submitted",
+      "sourceStatusLabel": "提出済み（紳さん申告 12/9 15:26、高橋経由。KULMS未確認）",
       "kind": "quiz",
       "source": "table"
     },
