@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T18:44:12+09:00",
-  "generated_label": "12/9 18:44",
+  "generatedAt": "2026-12-10T06:44:01+09:00",
+  "generated_label": "12/10 06:44",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
     "assignmentsNote": "11/28 20:06 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-09T16:02:50+09:00",
+    "md_mtime": "2026-12-10T06:42:24+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -1448,46 +1448,6 @@
     }
   ],
   "events": [
-    {
-      "id": "4js835i19163ps84dplrt8krc4_20261208T060000Z",
-      "title": "ゼミ",
-      "start": "2026-12-08T15:00:00+09:00",
-      "end": "2026-12-08T16:00:00+09:00",
-      "allDay": false,
-      "location": "京都大学 桂キャンパス",
-      "kind": "seminar",
-      "source": "calendar"
-    },
-    {
-      "id": "0kiu9f9cil38ftjd1e7a3hjrfo_20261208T060000Z",
-      "title": "[授業] 微分積分学続論Ⅱ－微分方程式（火4）",
-      "start": "2026-12-08T15:00:00+09:00",
-      "end": "2026-12-08T16:30:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
-    {
-      "id": "ta6lo3ggb2k2dvmra4vt7nurak_20261208T141500Z",
-      "title": "[授業] 〆 統計入門 リアクションペーパー",
-      "start": "2026-12-08T23:15:00+09:00",
-      "end": "2026-12-08T23:30:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "deadline",
-      "source": "calendar"
-    },
-    {
-      "id": "9mc9p7o5gjm5topk9qi306qbvc_20261209T013000Z",
-      "title": "[授業] 建築構造解析（水2）",
-      "start": "2026-12-09T10:30:00+09:00",
-      "end": "2026-12-09T12:00:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
     {
       "id": "gh7g9mbem547e5f9rvi6m5l82o_20261209T041500Z",
       "title": "[授業] 耐震構造（水3）",
