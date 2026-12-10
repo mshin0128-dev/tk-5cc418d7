@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T06:44:01+09:00",
-  "generated_label": "12/10 06:44",
+  "generatedAt": "2026-12-11T06:49:00+09:00",
+  "generated_label": "12/11 06:49",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
     "assignmentsNote": "11/28 20:06 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-10T06:42:24+09:00",
+    "md_mtime": "2026-12-10T18:50:15+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -1287,8 +1287,8 @@
       "dueLabel": "12/9(水) 水4 15:00〜16:30",
       "dueNote": null,
       "inClass": false,
-      "sourceStatus": "open",
-      "sourceStatusLabel": "未受験（12/3お知らせ: 10問・3〜6択・約15分、平常点に入る）",
+      "sourceStatus": "submitted",
+      "sourceStatusLabel": "提出済（KULMS 12/9 16:21、点数は非公開）",
       "kind": "quiz",
       "source": "table"
     },
@@ -1448,76 +1448,6 @@
     }
   ],
   "events": [
-    {
-      "id": "gh7g9mbem547e5f9rvi6m5l82o_20261209T041500Z",
-      "title": "[授業] 耐震構造（水3）",
-      "start": "2026-12-09T13:15:00+09:00",
-      "end": "2026-12-09T14:45:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
-    {
-      "id": "na2g2qccmfdtp7h0ntsvef5ino",
-      "title": "〆 運動科学Ⅰ テスト",
-      "start": "2026-12-09T15:00:00+09:00",
-      "end": "2026-12-09T16:30:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "deadline",
-      "source": "calendar"
-    },
-    {
-      "id": "tbcqsup7hhrn94cri3skc585r0_20261209T060000Z",
-      "title": "[授業] 運動科学Ⅰ（水4）",
-      "start": "2026-12-09T15:00:00+09:00",
-      "end": "2026-12-09T16:30:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
-    {
-      "id": "of4qe3agu3kvjutkr9h8bbfkko",
-      "title": "一蘭 バイト",
-      "start": "2026-12-09T19:00:00+09:00",
-      "end": "2026-12-09T23:00:00+09:00",
-      "allDay": false,
-      "location": "一蘭",
-      "kind": "work",
-      "source": "calendar"
-    },
-    {
-      "id": "fdv2fv5m1ennff14ku26b7bvd4_20261209T144400Z",
-      "title": "[授業] 〆 建築生産Ⅱ Googleフォーム",
-      "start": "2026-12-09T23:44:00+09:00",
-      "end": "2026-12-09T23:59:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "deadline",
-      "source": "calendar"
-    },
-    {
-      "id": "blrjovlpp13tjd38s36enu247c_20261209T234500Z",
-      "title": "[授業] スポーツ実習ⅠB［テニス］（木1）",
-      "start": "2026-12-10T08:45:00+09:00",
-      "end": "2026-12-10T10:15:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
-    {
-      "id": "ttj2o639g1qci7v5ut8ji5ib9k_20261210T013000Z",
-      "title": "[授業] 証券投資と企業活動（木2）",
-      "start": "2026-12-10T10:30:00+09:00",
-      "end": "2026-12-10T12:00:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
     {
       "id": "l5jomau1bb1vin4hmvfhm95t60_20261210T231500Z",
       "title": "[授業] 〆 統計入門 クイズ",
