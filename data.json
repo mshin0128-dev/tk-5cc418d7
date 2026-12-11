@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T06:49:00+09:00",
-  "generated_label": "12/11 06:49",
+  "generatedAt": "2026-12-12T06:45:48+09:00",
+  "generated_label": "12/12 06:45",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
     "assignmentsNote": "11/28 20:06 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-10T18:50:15+09:00",
+    "md_mtime": "2026-12-11T11:56:33+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -31,15 +31,7 @@
     },
     "eventDedup": {
       "rule": "授業の test/makeup/event は、同じ日のカレンダー予定に科目名と種別（テスト・振替・見学など）が重なるものがあれば出さない（カレンダー側を残す）",
-      "skipped": [
-        {
-          "date": "2026-12-11",
-          "course_id": "kenchiku_seisan",
-          "label": "現場見学会（平常点に入る）",
-          "kept": "pps39nbnjltseh8jmkkr1joag0",
-          "kept_title": "[授業] 建築生産Ⅱ 現場見学会（済生会滋賀県病院）"
-        }
-      ]
+      "skipped": []
     }
   },
   "term": {
@@ -1449,36 +1441,6 @@
   ],
   "events": [
     {
-      "id": "l5jomau1bb1vin4hmvfhm95t60_20261210T231500Z",
-      "title": "[授業] 〆 統計入門 クイズ",
-      "start": "2026-12-11T08:15:00+09:00",
-      "end": "2026-12-11T08:30:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "deadline",
-      "source": "calendar"
-    },
-    {
-      "id": "m7m10sv655a31m4ddfk31jqdbo_20261210T234500Z",
-      "title": "[授業] 統計入門（金1）",
-      "start": "2026-12-11T08:45:00+09:00",
-      "end": "2026-12-11T10:15:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
-    {
-      "id": "pps39nbnjltseh8jmkkr1joag0",
-      "title": "[授業] 建築生産Ⅱ 現場見学会（済生会滋賀県病院）",
-      "start": "2026-12-11T09:10:00+09:00",
-      "end": "2026-12-11T11:10:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
-    {
       "id": "s1d1ld4gu657jo804od5fq4ndk",
       "title": "一蘭 バイト",
       "start": "2026-12-11T22:00:00+09:00",
@@ -2381,6 +2343,18 @@
       "course_id": "undo_kagaku",
       "source": "course_exception",
       "exception_type": "test"
+    },
+    {
+      "id": "course-exc:kenchiku_seisan:2026-12-11:event",
+      "title": "建築生産Ⅱ 現場見学会（平常点に入る）",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "allDay": true,
+      "location": null,
+      "kind": "course",
+      "course_id": "kenchiku_seisan",
+      "source": "course_exception",
+      "exception_type": "event"
     },
     {
       "id": "course-exc:stat_intro:2027-01-20:makeup",
