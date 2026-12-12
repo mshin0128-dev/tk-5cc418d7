@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T06:45:48+09:00",
-  "generated_label": "12/12 06:45",
+  "generatedAt": "2026-12-13T06:45:04+09:00",
+  "generated_label": "12/13 06:45",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
     "assignmentsNote": "11/28 20:06 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-11T11:56:33+09:00",
+    "md_mtime": "2026-12-12T11:57:57+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -1440,16 +1440,6 @@
     }
   ],
   "events": [
-    {
-      "id": "s1d1ld4gu657jo804od5fq4ndk",
-      "title": "一蘭 バイト",
-      "start": "2026-12-11T22:00:00+09:00",
-      "end": "2026-12-12T06:00:00+09:00",
-      "allDay": false,
-      "location": "一蘭",
-      "kind": "work",
-      "source": "calendar"
-    },
     {
       "id": "lc7lnk6mmhp9vefemlv46dt720_20261213T234500Z",
       "title": "[授業] 数理統計（月1）",
