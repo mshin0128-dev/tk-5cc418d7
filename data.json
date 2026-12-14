@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T06:45:04+09:00",
-  "generated_label": "12/13 06:45",
+  "generatedAt": "2026-12-14T17:51:19+09:00",
+  "generated_label": "12/14 17:51",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
     "assignmentsNote": "11/28 20:06 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-12T11:57:57+09:00",
+    "md_mtime": "2026-12-14T17:51:15+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -27,7 +27,7 @@
         "stat_intro"
       ],
       "unmatched": [],
-      "note": "12/9 15:23時点。紳さんの申告を受けるたびに佐藤が更新する。森のアプリはこの表を読む。"
+      "note": "12/14 17:51時点。紳さんの申告を受けるたびに佐藤が更新する。森のアプリはこの表を読む。"
     },
     "eventDedup": {
       "rule": "授業の test/makeup/event は、同じ日のカレンダー予定に科目名と種別（テスト・振替・見学など）が重なるものがあれば出さない（カレンダー側を残す）",
@@ -163,7 +163,7 @@
       "grading_total_known": true,
       "attendance": {
         "tracked": true,
-        "present": 5,
+        "present": 6,
         "absent": 3,
         "unknown": 1,
         "present_note": null,
@@ -219,14 +219,14 @@
           "label": "参加状況",
           "points": 10,
           "status": "estimated",
-          "est": 3.8,
+          "est": 4.4,
           "basis": "出席率 3/7 から推定（10×3/7）"
         }
       ],
       "grading_total_known": true,
       "attendance": {
         "tracked": true,
-        "present": 3,
+        "present": 4,
         "absent": 5,
         "unknown": 1,
         "present_note": null,
@@ -1321,8 +1321,8 @@
       "dueLabel": "12/14(月) 13:15",
       "dueNote": null,
       "inClass": false,
-      "sourceStatus": "open",
-      "sourceStatusLabel": "未提出（12/8 KULMSで発見、OPEN）",
+      "sourceStatus": "submitted",
+      "sourceStatusLabel": "提出済み（紳さん申告 12/14 10:33、高橋経由。KULMS未確認）",
       "kind": "homework",
       "source": "table"
     },
@@ -1377,9 +1377,23 @@
       "dueLabel": "12/13(日) 23:55",
       "dueNote": null,
       "inClass": false,
-      "sourceStatus": "open",
-      "sourceStatusLabel": "未提出",
+      "sourceStatus": "missed",
+      "sourceStatusLabel": "出し忘れ・締切超過（紳さん申告 12/14 10:33、高橋経由）。遅延提出の可否は次回KULMSログイン時に確認",
       "kind": "quiz",
+      "source": "table"
+    },
+    {
+      "id": "fc6aac7800a5",
+      "course_id": "steel",
+      "course": "鉄骨構造Ⅱ",
+      "title": "12/14 授業内課題",
+      "due": "2026-12-14T16:30:00+09:00",
+      "dueLabel": "12/14(月) 授業内",
+      "dueNote": null,
+      "inClass": true,
+      "sourceStatus": "submitted",
+      "sourceStatusLabel": "提出済み（紳さん申告 12/14 17:50、高橋経由）",
+      "kind": "other",
       "source": "table"
     },
     {
