@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T17:51:19+09:00",
-  "generated_label": "12/14 17:51",
+  "generatedAt": "2026-12-15T06:50:20+09:00",
+  "generated_label": "12/15 06:50",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
@@ -1454,26 +1454,6 @@
     }
   ],
   "events": [
-    {
-      "id": "lc7lnk6mmhp9vefemlv46dt720_20261213T234500Z",
-      "title": "[授業] 数理統計（月1）",
-      "start": "2026-12-14T08:45:00+09:00",
-      "end": "2026-12-14T10:15:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
-    {
-      "id": "7l1o5os1v2afq13fursordntng_20261214T013000Z",
-      "title": "[授業] 鉄骨構造Ⅱ（月2）",
-      "start": "2026-12-14T10:30:00+09:00",
-      "end": "2026-12-14T12:00:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
     {
       "id": "1i68rtn3ajhmss7o1ke22de57o_20261214T041500Z",
       "title": "[授業] 鉄筋コンクリート構造Ⅱ（RC）（月3）",
