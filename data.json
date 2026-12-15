@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T06:50:20+09:00",
-  "generated_label": "12/15 06:50",
+  "generatedAt": "2026-12-16T06:51:56+09:00",
+  "generated_label": "12/16 06:51",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
     "assignmentsNote": "11/28 20:06 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-14T17:51:15+09:00",
+    "md_mtime": "2026-12-15T11:55:04+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -1454,36 +1454,6 @@
     }
   ],
   "events": [
-    {
-      "id": "1i68rtn3ajhmss7o1ke22de57o_20261214T041500Z",
-      "title": "[授業] 鉄筋コンクリート構造Ⅱ（RC）（月3）",
-      "start": "2026-12-14T13:15:00+09:00",
-      "end": "2026-12-14T14:45:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
-    {
-      "id": "ufml313g2boj72531bhoocepfg_20261214T234500Z",
-      "title": "[授業] 建築生産Ⅱ（火1）",
-      "start": "2026-12-15T08:45:00+09:00",
-      "end": "2026-12-15T10:15:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
-    {
-      "id": "b4brfnvqu0f7lnt61slag8caeg_20261215T013000Z",
-      "title": "[授業] 建築温熱環境設計（火2）",
-      "start": "2026-12-15T10:30:00+09:00",
-      "end": "2026-12-15T12:00:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
     {
       "id": "4js835i19163ps84dplrt8krc4_20261215T060000Z",
       "title": "ゼミ",
