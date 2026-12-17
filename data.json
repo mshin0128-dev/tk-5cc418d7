@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T06:48:05+09:00",
-  "generated_label": "12/17 06:48",
+  "generatedAt": "2026-12-17T18:44:16+09:00",
+  "generated_label": "12/17 18:44",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
-    "assignmentsNote": "11/28 20:06 KULMS確認",
+    "assignmentsNote": "12/17 14:17 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-16T12:43:00+09:00",
+    "md_mtime": "2026-12-17T14:18:12+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -27,7 +27,7 @@
         "stat_intro"
       ],
       "unmatched": [],
-      "note": "12/16 12:42時点。紳さんの申告を受けるたびに佐藤が更新する。森のアプリはこの表を読む。"
+      "note": "12/17 14:15時点。紳さんの申告を受けるたびに佐藤が更新する。森のアプリはこの表を読む。"
     },
     "eventDedup": {
       "rule": "授業の test/makeup/event は、同じ日のカレンダー予定に科目名と種別（テスト・振替・見学など）が重なるものがあれば出さない（カレンダー側を残す）",
@@ -584,16 +584,19 @@
       "attendance": {
         "tracked": true,
         "present": 4,
-        "absent": 4,
-        "unknown": 0,
+        "absent": 5,
+        "unknown": 1,
         "present_note": null,
         "absent_dates": [
           "2026-10-01",
           "2026-10-08",
           "2026-10-22",
-          "2026-11-19"
+          "2026-11-19",
+          "2026-12-17"
         ],
-        "unknown_dates": [],
+        "unknown_dates": [
+          "2026-12-10"
+        ],
         "cancelled_dates": [],
         "note": "10/1・10/8は履修登録前。11/26は火曜授業の振替日で授業なし",
         "source": "md_table"
@@ -631,7 +634,7 @@
           "label": "授業参加・貢献",
           "points": 40,
           "status": "estimated",
-          "est": 30.0,
+          "est": 26.7,
           "basis": "質問・発言も評価されるので出席率だけの目安（上限寄り）"
         }
       ],
@@ -639,14 +642,17 @@
       "attendance": {
         "tracked": true,
         "present": 6,
-        "absent": 2,
-        "unknown": 0,
+        "absent": 3,
+        "unknown": 1,
         "present_note": null,
         "absent_dates": [
           "2026-10-08",
-          "2026-11-19"
+          "2026-11-19",
+          "2026-12-17"
         ],
-        "unknown_dates": [],
+        "unknown_dates": [
+          "2026-12-10"
+        ],
         "cancelled_dates": [],
         "note": "参加・貢献40%。11/26は火曜授業の振替日で授業なし",
         "source": "md_table"
@@ -1321,8 +1327,8 @@
       "dueLabel": "12/14(月) 13:15",
       "dueNote": null,
       "inClass": false,
-      "sourceStatus": "submitted",
-      "sourceStatusLabel": "提出済み（紳さん申告 12/14 10:33、高橋経由。KULMS未確認）",
+      "sourceStatus": "missed",
+      "sourceStatusLabel": "未提出・取組中（KULMS 12/17確認：12/14 3:55ドラフト保存のみ、松本_課題9.pdf添付・提出日時空欄・締切超過）",
       "kind": "homework",
       "source": "table"
     },
@@ -1378,7 +1384,7 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "missed",
-      "sourceStatusLabel": "出し忘れ・締切超過（紳さん申告 12/14 10:33、高橋経由）。遅延提出の可否は次回KULMSログイン時に確認",
+      "sourceStatusLabel": "未提出・遅延提出不可（KULMS 12/17確認：受験可能なテストになし・提出記録なし）",
       "kind": "quiz",
       "source": "table"
     },
@@ -1408,6 +1414,76 @@
       "sourceStatus": "submitted",
       "sourceStatusLabel": "提出済み（紳さん申告 12/16 12:42）",
       "kind": "form",
+      "source": "table"
+    },
+    {
+      "id": "41700a35fd9c",
+      "course_id": "stat_intro",
+      "course": "統計入門",
+      "title": "第9回リアクションペーパー（KULMS課題）",
+      "due": "2026-12-15T23:30:00+09:00",
+      "dueLabel": "12/15(火) 23:30",
+      "dueNote": null,
+      "inClass": false,
+      "sourceStatus": "missed",
+      "sourceStatusLabel": "未開始・締切超過（KULMS 12/17確認）",
+      "kind": "report",
+      "source": "table"
+    },
+    {
+      "id": "7de8711dfb2e",
+      "course_id": "stat_intro",
+      "course": "統計入門",
+      "title": "統計入門クイズ09（KULMSテスト・クイズ）",
+      "due": "2026-12-18T08:30:00+09:00",
+      "dueLabel": "12/18(金) 8:30",
+      "dueNote": null,
+      "inClass": false,
+      "sourceStatus": "missed",
+      "sourceStatusLabel": "未提出（KULMS 12/17時点「利用不可」表示）",
+      "kind": "quiz",
+      "source": "table"
+    },
+    {
+      "id": "ec6f1f9e16a3",
+      "course_id": "onnetsu",
+      "course": "建築温熱環境設計",
+      "title": "伊庭担当 第10回断熱課題（KULMS課題）",
+      "due": "2026-12-18T18:00:00+09:00",
+      "dueLabel": "12/18(金) 18:00",
+      "dueNote": null,
+      "inClass": false,
+      "sourceStatus": "missed",
+      "sourceStatusLabel": "未開始（12/15公開、KULMS 12/17確認）",
+      "kind": "other",
+      "source": "table"
+    },
+    {
+      "id": "c47375c82cb9",
+      "course_id": "undo_kagaku",
+      "course": "運動科学Ⅰ",
+      "title": "第4回テスト・クイズ（授業内）",
+      "due": "2026-12-23T23:59:00+09:00",
+      "dueLabel": "12/23(水) 水4 15:00〜16:30",
+      "dueNote": null,
+      "inClass": false,
+      "sourceStatus": "unknown",
+      "sourceStatusLabel": "予定（10問・約15分、範囲12/16・12/23講義、端末持参・Web/AI禁止）",
+      "kind": "quiz",
+      "source": "table"
+    },
+    {
+      "id": "8db494c2e792",
+      "course_id": "math_stat",
+      "course": "数理統計",
+      "title": "課題4（KULMSテスト・クイズ）",
+      "due": "2026-12-27T23:55:00+09:00",
+      "dueLabel": "12/27(日) 23:55",
+      "dueNote": null,
+      "inClass": false,
+      "sourceStatus": "missed",
+      "sourceStatusLabel": "未提出（KULMS 12/17時点「利用不可」表示）",
+      "kind": "quiz",
       "source": "table"
     },
     {
