@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T18:44:16+09:00",
-  "generated_label": "12/17 18:44",
+  "generatedAt": "2026-12-18T06:48:12+09:00",
+  "generated_label": "12/18 06:48",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
@@ -1544,66 +1544,6 @@
     }
   ],
   "events": [
-    {
-      "id": "gh7g9mbem547e5f9rvi6m5l82o_20261216T041500Z",
-      "title": "[授業] 耐震構造（水3）",
-      "start": "2026-12-16T13:15:00+09:00",
-      "end": "2026-12-16T14:45:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
-    {
-      "id": "tbcqsup7hhrn94cri3skc585r0_20261216T060000Z",
-      "title": "[授業] 運動科学Ⅰ（水4）",
-      "start": "2026-12-16T15:00:00+09:00",
-      "end": "2026-12-16T16:30:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
-    {
-      "id": "gb0h9sikbnah23cog6fvaa8f8k",
-      "title": "一蘭 バイト",
-      "start": "2026-12-16T19:00:00+09:00",
-      "end": "2026-12-16T23:00:00+09:00",
-      "allDay": false,
-      "location": "一蘭",
-      "kind": "work",
-      "source": "calendar"
-    },
-    {
-      "id": "fdv2fv5m1ennff14ku26b7bvd4_20261216T144400Z",
-      "title": "[授業] 〆 建築生産Ⅱ Googleフォーム",
-      "start": "2026-12-16T23:44:00+09:00",
-      "end": "2026-12-16T23:59:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "deadline",
-      "source": "calendar"
-    },
-    {
-      "id": "blrjovlpp13tjd38s36enu247c_20261216T234500Z",
-      "title": "[授業] スポーツ実習ⅠB［テニス］（木1）",
-      "start": "2026-12-17T08:45:00+09:00",
-      "end": "2026-12-17T10:15:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
-    {
-      "id": "ttj2o639g1qci7v5ut8ji5ib9k_20261217T013000Z",
-      "title": "[授業] 証券投資と企業活動（木2）",
-      "start": "2026-12-17T10:30:00+09:00",
-      "end": "2026-12-17T12:00:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
     {
       "id": "l5jomau1bb1vin4hmvfhm95t60_20261217T231500Z",
       "title": "[授業] 〆 統計入門 クイズ",
