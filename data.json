@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T06:48:12+09:00",
-  "generated_label": "12/18 06:48",
+  "generatedAt": "2026-12-19T06:45:11+09:00",
+  "generated_label": "12/19 06:45",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
     "assignmentsNote": "12/17 14:17 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-17T14:18:12+09:00",
+    "md_mtime": "2026-12-18T11:56:39+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -1544,26 +1544,6 @@
     }
   ],
   "events": [
-    {
-      "id": "l5jomau1bb1vin4hmvfhm95t60_20261217T231500Z",
-      "title": "[授業] 〆 統計入門 クイズ",
-      "start": "2026-12-18T08:15:00+09:00",
-      "end": "2026-12-18T08:30:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "deadline",
-      "source": "calendar"
-    },
-    {
-      "id": "m7m10sv655a31m4ddfk31jqdbo_20261217T234500Z",
-      "title": "[授業] 統計入門（金1）",
-      "start": "2026-12-18T08:45:00+09:00",
-      "end": "2026-12-18T10:15:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
     {
       "id": "g62nhmteg8ftarcg19uvccgf3k",
       "title": "一蘭 バイト",
