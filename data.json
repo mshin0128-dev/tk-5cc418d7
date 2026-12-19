@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T06:45:11+09:00",
-  "generated_label": "12/19 06:45",
+  "generatedAt": "2026-12-19T18:49:46+09:00",
+  "generated_label": "12/19 18:49",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
-    "assignmentsNote": "12/17 14:17 KULMS確認",
+    "assignmentsNote": "12/19 17:09 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-18T11:56:39+09:00",
+    "md_mtime": "2026-12-19T17:10:08+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -27,7 +27,7 @@
         "stat_intro"
       ],
       "unmatched": [],
-      "note": "12/17 14:15時点。紳さんの申告を受けるたびに佐藤が更新する。森のアプリはこの表を読む。"
+      "note": "12/19 17:06時点。紳さんの申告を受けるたびに佐藤が更新する。森のアプリはこの表を読む。"
     },
     "eventDedup": {
       "rule": "授業の test/makeup/event は、同じ日のカレンダー予定に科目名と種別（テスト・振替・見学など）が重なるものがあれば出さない（カレンダー側を残す）",
@@ -163,18 +163,16 @@
       "grading_total_known": true,
       "attendance": {
         "tracked": true,
-        "present": 6,
+        "present": 7,
         "absent": 3,
-        "unknown": 1,
+        "unknown": 0,
         "present_note": null,
         "absent_dates": [
           "2026-10-19",
           "2026-10-26",
           "2026-12-07"
         ],
-        "unknown_dates": [
-          "2026-11-30"
-        ],
+        "unknown_dates": [],
         "cancelled_dates": [],
         "note": null,
         "source": "md_table"
@@ -219,16 +217,16 @@
           "label": "参加状況",
           "points": 10,
           "status": "estimated",
-          "est": 4.4,
+          "est": 5.0,
           "basis": "出席率 3/7 から推定（10×3/7）"
         }
       ],
       "grading_total_known": true,
       "attendance": {
         "tracked": true,
-        "present": 4,
+        "present": 5,
         "absent": 5,
-        "unknown": 1,
+        "unknown": 0,
         "present_note": null,
         "absent_dates": [
           "2026-10-05",
@@ -237,9 +235,7 @@
           "2026-11-09",
           "2026-12-07"
         ],
-        "unknown_dates": [
-          "2026-11-30"
-        ],
+        "unknown_dates": [],
         "cancelled_dates": [],
         "note": "参加状況10点",
         "source": "md_table"
@@ -465,16 +461,16 @@
           "label": "授業内演習",
           "points": 20,
           "status": "estimated",
-          "est": 6.7,
+          "est": 9.1,
           "basis": "演習は休むと出せないため出席率で推定。不明1回は除外"
         }
       ],
       "grading_total_known": true,
       "attendance": {
         "tracked": true,
-        "present": 3,
+        "present": 5,
         "absent": 6,
-        "unknown": 1,
+        "unknown": 0,
         "present_note": null,
         "absent_dates": [
           "2026-10-07",
@@ -484,11 +480,9 @@
           "2026-11-25",
           "2026-12-09"
         ],
-        "unknown_dates": [
-          "2026-12-02"
-        ],
+        "unknown_dates": [],
         "cancelled_dates": [],
-        "note": "11/11・12/9は授業内課題（演習）も未提出",
+        "note": "11/11・12/9は授業内課題（演習）も未提出。12/2・12/16は授業内課題提出済み（該当日確認中）",
         "source": "md_table"
       },
       "scores": [],
@@ -538,16 +532,14 @@
       "grading_total_known": true,
       "attendance": {
         "tracked": true,
-        "present": 8,
+        "present": 11,
         "absent": 0,
-        "unknown": 1,
+        "unknown": 0,
         "present_note": null,
         "absent_dates": [],
-        "unknown_dates": [
-          "2026-12-02"
-        ],
+        "unknown_dates": [],
         "cancelled_dates": [],
-        "note": null,
+        "note": "12/2・12/9・12/16出席（該当日確認中）",
         "source": "md_table"
       },
       "scores": [],
@@ -583,9 +575,9 @@
       "grading_total_known": false,
       "attendance": {
         "tracked": true,
-        "present": 4,
+        "present": 5,
         "absent": 5,
-        "unknown": 1,
+        "unknown": 0,
         "present_note": null,
         "absent_dates": [
           "2026-10-01",
@@ -594,9 +586,7 @@
           "2026-11-19",
           "2026-12-17"
         ],
-        "unknown_dates": [
-          "2026-12-10"
-        ],
+        "unknown_dates": [],
         "cancelled_dates": [],
         "note": "10/1・10/8は履修登録前。11/26は火曜授業の振替日で授業なし",
         "source": "md_table"
@@ -634,25 +624,23 @@
           "label": "授業参加・貢献",
           "points": 40,
           "status": "estimated",
-          "est": 26.7,
+          "est": 28.0,
           "basis": "質問・発言も評価されるので出席率だけの目安（上限寄り）"
         }
       ],
       "grading_total_known": true,
       "attendance": {
         "tracked": true,
-        "present": 6,
+        "present": 7,
         "absent": 3,
-        "unknown": 1,
+        "unknown": 0,
         "present_note": null,
         "absent_dates": [
           "2026-10-08",
           "2026-11-19",
           "2026-12-17"
         ],
-        "unknown_dates": [
-          "2026-12-10"
-        ],
+        "unknown_dates": [],
         "cancelled_dates": [],
         "note": "参加・貢献40%。11/26は火曜授業の振替日で授業なし",
         "source": "md_table"
@@ -1327,8 +1315,8 @@
       "dueLabel": "12/14(月) 13:15",
       "dueNote": null,
       "inClass": false,
-      "sourceStatus": "missed",
-      "sourceStatusLabel": "未提出・取組中（KULMS 12/17確認：12/14 3:55ドラフト保存のみ、松本_課題9.pdf添付・提出日時空欄・締切超過）",
+      "sourceStatus": "submitted",
+      "sourceStatusLabel": "返却済み・4.0/5.0点（KULMS 12/19確認：ドラフト保存のまま提出日時空欄だが採点・返却済み、12/18 14:48返却ファイルあり）",
       "kind": "homework",
       "source": "table"
     },
@@ -1389,6 +1377,34 @@
       "source": "table"
     },
     {
+      "id": "5b0d87797e3f",
+      "course_id": "steel",
+      "course": "鉄骨構造Ⅱ",
+      "title": "11/30 授業内課題",
+      "due": "2026-11-30T16:30:00+09:00",
+      "dueLabel": "11/30(月) 授業内",
+      "dueNote": null,
+      "inClass": true,
+      "sourceStatus": "submitted",
+      "sourceStatusLabel": "提出済み（紳さん申告 12/19 17:05、高橋経由）",
+      "kind": "other",
+      "source": "table"
+    },
+    {
+      "id": "c44cb346c34c",
+      "course_id": "taishin",
+      "course": "耐震構造",
+      "title": "12/2 授業内課題",
+      "due": "2026-12-02T16:30:00+09:00",
+      "dueLabel": "12/2(水) 授業内",
+      "dueNote": null,
+      "inClass": true,
+      "sourceStatus": "submitted",
+      "sourceStatusLabel": "提出済み（紳さん申告 12/19 17:05、高橋経由、該当日確認中）",
+      "kind": "other",
+      "source": "table"
+    },
+    {
       "id": "fc6aac7800a5",
       "course_id": "steel",
       "course": "鉄骨構造Ⅱ",
@@ -1399,6 +1415,20 @@
       "inClass": true,
       "sourceStatus": "submitted",
       "sourceStatusLabel": "提出済み（紳さん申告 12/14 17:50、高橋経由）",
+      "kind": "other",
+      "source": "table"
+    },
+    {
+      "id": "41a8b3f86d70",
+      "course_id": "taishin",
+      "course": "耐震構造",
+      "title": "12/16 授業内課題",
+      "due": "2026-12-16T16:30:00+09:00",
+      "dueLabel": "12/16(水) 授業内",
+      "dueNote": null,
+      "inClass": true,
+      "sourceStatus": "submitted",
+      "sourceStatusLabel": "提出済み（紳さん申告 12/19 17:05、高橋経由、該当日確認中）",
       "kind": "other",
       "source": "table"
     },
@@ -1439,8 +1469,8 @@
       "dueLabel": "12/18(金) 8:30",
       "dueNote": null,
       "inClass": false,
-      "sourceStatus": "missed",
-      "sourceStatusLabel": "未提出（KULMS 12/17時点「利用不可」表示）",
+      "sourceStatus": "submitted",
+      "sourceStatusLabel": "提出済み（KULMS 12/19確認：12/17 23:54提出、点数利用不可）",
       "kind": "quiz",
       "source": "table"
     },
@@ -1453,9 +1483,23 @@
       "dueLabel": "12/18(金) 18:00",
       "dueNote": null,
       "inClass": false,
-      "sourceStatus": "missed",
-      "sourceStatusLabel": "未開始（12/15公開、KULMS 12/17確認）",
+      "sourceStatus": "submitted",
+      "sourceStatusLabel": "提出済み（KULMS 12/19確認：12/18 15:07提出）",
       "kind": "other",
+      "source": "table"
+    },
+    {
+      "id": "e6ed2bde45ab",
+      "course_id": "stat_intro",
+      "course": "統計入門",
+      "title": "第10回リアクションペーパー（KULMS課題）",
+      "due": "2026-12-22T23:30:00+09:00",
+      "dueLabel": "12/22(火) 23:30",
+      "dueNote": null,
+      "inClass": false,
+      "sourceStatus": "missed",
+      "sourceStatusLabel": "未開始（12/18 10:15公開、KULMS 12/19確認）",
+      "kind": "report",
       "source": "table"
     },
     {
@@ -1473,6 +1517,20 @@
       "source": "table"
     },
     {
+      "id": "bd1264c0a532",
+      "course_id": "stat_intro",
+      "course": "統計入門",
+      "title": "統計入門クイズ10（KULMSテスト・クイズ）",
+      "due": "2026-12-25T08:30:00+09:00",
+      "dueLabel": "12/25(金) 8:30",
+      "dueNote": null,
+      "inClass": false,
+      "sourceStatus": "missed",
+      "sourceStatusLabel": "未提出（KULMS 12/19時点「利用不可」表示）",
+      "kind": "quiz",
+      "source": "table"
+    },
+    {
       "id": "8db494c2e792",
       "course_id": "math_stat",
       "course": "数理統計",
@@ -1482,7 +1540,7 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "missed",
-      "sourceStatusLabel": "未提出（KULMS 12/17時点「利用不可」表示）",
+      "sourceStatusLabel": "未提出（KULMS 12/19時点「利用不可」表示）",
       "kind": "quiz",
       "source": "table"
     },
