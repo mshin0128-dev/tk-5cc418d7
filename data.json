@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T06:42:39+09:00",
-  "generated_label": "12/21 06:42",
+  "generatedAt": "2026-12-21T18:49:40+09:00",
+  "generated_label": "12/21 18:49",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
     "assignmentsNote": "12/19 17:09 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-20T11:49:27+09:00",
+    "md_mtime": "2026-12-21T14:50:20+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -27,7 +27,7 @@
         "stat_intro"
       ],
       "unmatched": [],
-      "note": "12/19 17:06時点。紳さんの申告を受けるたびに佐藤が更新する。森のアプリはこの表を読む。"
+      "note": "12/21 14:50時点。紳さんの申告を受けるたびに佐藤が更新する。森のアプリはこの表を読む。"
     },
     "eventDedup": {
       "rule": "授業の test/makeup/event は、同じ日のカレンダー予定に科目名と種別（テスト・振替・見学など）が重なるものがあれば出さない（カレンダー側を残す）",
@@ -164,17 +164,18 @@
       "attendance": {
         "tracked": true,
         "present": 7,
-        "absent": 3,
+        "absent": 4,
         "unknown": 0,
         "present_note": null,
         "absent_dates": [
           "2026-10-19",
           "2026-10-26",
-          "2026-12-07"
+          "2026-12-07",
+          "2026-12-21"
         ],
         "unknown_dates": [],
         "cancelled_dates": [],
-        "note": null,
+        "note": "12/21は授業内課題も未提出",
         "source": "md_table"
       },
       "scores": [],
@@ -217,7 +218,7 @@
           "label": "参加状況",
           "points": 10,
           "status": "estimated",
-          "est": 5.0,
+          "est": 4.5,
           "basis": "出席率 3/7 から推定（10×3/7）"
         }
       ],
@@ -225,7 +226,7 @@
       "attendance": {
         "tracked": true,
         "present": 5,
-        "absent": 5,
+        "absent": 6,
         "unknown": 0,
         "present_note": null,
         "absent_dates": [
@@ -233,7 +234,8 @@
           "2026-10-19",
           "2026-11-02",
           "2026-11-09",
-          "2026-12-07"
+          "2026-12-07",
+          "2026-12-21"
         ],
         "unknown_dates": [],
         "cancelled_dates": [],
@@ -1485,6 +1487,20 @@
       "inClass": false,
       "sourceStatus": "submitted",
       "sourceStatusLabel": "提出済み（KULMS 12/19確認：12/18 15:07提出）",
+      "kind": "other",
+      "source": "table"
+    },
+    {
+      "id": "86616649d2e3",
+      "course_id": "steel",
+      "course": "鉄骨構造Ⅱ",
+      "title": "12/21 授業内課題",
+      "due": "2026-12-21T16:30:00+09:00",
+      "dueLabel": "12/21(月) 授業内",
+      "dueNote": null,
+      "inClass": true,
+      "sourceStatus": "missed",
+      "sourceStatusLabel": "未提出（欠席、紳さん申告 12/21 14:49、高橋経由）",
       "kind": "other",
       "source": "table"
     },
