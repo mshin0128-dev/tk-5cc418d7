@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T06:51:36+09:00",
-  "generated_label": "12/22 06:51",
+  "generatedAt": "2026-12-22T18:48:42+09:00",
+  "generated_label": "12/22 18:48",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
-    "assignmentsNote": "12/19 17:09 KULMS確認",
+    "assignmentsNote": "12/22 12:02 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-21T14:50:20+09:00",
+    "md_mtime": "2026-12-22T12:02:47+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -1542,7 +1542,7 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "missed",
-      "sourceStatusLabel": "未提出（KULMS 12/19時点「利用不可」表示）",
+      "sourceStatusLabel": "未提出（KULMS 12/22時点「利用不可」表示）",
       "kind": "quiz",
       "source": "table"
     },
@@ -1556,8 +1556,22 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "missed",
-      "sourceStatusLabel": "未提出（KULMS 12/19時点「利用不可」表示）",
+      "sourceStatusLabel": "未提出（KULMS 12/22時点「利用不可」表示）",
       "kind": "quiz",
+      "source": "table"
+    },
+    {
+      "id": "d46f69a3da18",
+      "course_id": "rc",
+      "course": "RC",
+      "title": "演習課題１０－PC梁曲げ載荷実験考察",
+      "due": "2026-12-28T13:15:00+09:00",
+      "dueLabel": "12/28(月) 13:15",
+      "dueNote": null,
+      "inClass": false,
+      "sourceStatus": "missed",
+      "sourceStatusLabel": "未開始（12/21 13:15公開、KULMS 12/22確認）",
+      "kind": "homework",
       "source": "table"
     },
     {
