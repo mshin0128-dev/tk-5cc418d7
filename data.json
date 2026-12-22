@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T18:48:42+09:00",
-  "generated_label": "12/22 18:48",
+  "generatedAt": "2026-12-22T19:30:53+09:00",
+  "generated_label": "12/22 19:30",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
     "assignmentsNote": "12/22 12:02 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-22T12:02:47+09:00",
+    "md_mtime": "2026-12-22T19:30:40+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -27,7 +27,7 @@
         "stat_intro"
       ],
       "unmatched": [],
-      "note": "12/21 14:50時点。紳さんの申告を受けるたびに佐藤が更新する。森のアプリはこの表を読む。"
+      "note": "12/22 19:30時点。紳さんの申告を受けるたびに佐藤が更新する。森のアプリはこの表を読む。"
     },
     "eventDedup": {
       "rule": "授業の test/makeup/event は、同じ日のカレンダー予定に科目名と種別（テスト・振替・見学など）が重なるものがあれば出さない（カレンダー側を残す）",
@@ -282,7 +282,7 @@
       "grading_total_known": true,
       "attendance": {
         "tracked": true,
-        "present": 9,
+        "present": 10,
         "absent": 1,
         "unknown": 0,
         "present_note": null,
@@ -879,7 +879,7 @@
       "submitted_count": 6,
       "due_count": 6,
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdfLMogN94QSnJTcyMiBMGfCfYe22htuBlANRfHbwBp1czxZw/viewform",
-      "note": "佐藤の集計（6/6）を優先"
+      "note": null
     }
   ],
   "unread_from_md": [
@@ -1445,6 +1445,20 @@
       "inClass": false,
       "sourceStatus": "submitted",
       "sourceStatusLabel": "提出済み（紳さん申告 12/16 12:42）",
+      "kind": "form",
+      "source": "table"
+    },
+    {
+      "id": "034ae647eb90",
+      "course_id": "kenchiku_seisan",
+      "course": "建築生産Ⅱ",
+      "title": "質問・コメント票フォーム（12/22分）",
+      "due": "2026-12-23T23:59:00+09:00",
+      "dueLabel": "12/23(水) 23:59",
+      "dueNote": null,
+      "inClass": false,
+      "sourceStatus": "submitted",
+      "sourceStatusLabel": "提出済み（紳さん申告 12/22 19:30「生産だした」、高橋経由）",
       "kind": "form",
       "source": "table"
     },
