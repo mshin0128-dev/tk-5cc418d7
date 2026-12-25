@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T06:50:40+09:00",
-  "generated_label": "12/25 06:50",
+  "generatedAt": "2026-12-25T12:29:46+09:00",
+  "generated_label": "12/25 12:29",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
     "assignmentsNote": "12/22 12:02 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-24T14:27:26+09:00",
+    "md_mtime": "2026-12-25T12:29:28+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -27,7 +27,7 @@
         "stat_intro"
       ],
       "unmatched": [],
-      "note": "12/24 14:27時点。紳さんの申告を受けるたびに佐藤が更新する。森のアプリはこの表を読む。"
+      "note": "12/25 12:29時点。紳さんの申告を受けるたびに佐藤が更新する。森のアプリはこの表を読む。"
     },
     "eventDedup": {
       "rule": "授業の test/makeup/event は、同じ日のカレンダー予定に科目名と種別（テスト・振替・見学など）が重なるものがあれば出さない（カレンダー側を残す）",
@@ -534,14 +534,14 @@
       "grading_total_known": true,
       "attendance": {
         "tracked": true,
-        "present": 11,
+        "present": 12,
         "absent": 0,
         "unknown": 0,
         "present_note": null,
         "absent_dates": [],
         "unknown_dates": [],
         "cancelled_dates": [],
-        "note": "12/2・12/9・12/16出席（該当日確認中）",
+        "note": "12/2・12/9・12/16出席（該当日確認中）、12/23出席・第4回テスト受験済み",
         "source": "md_table"
       },
       "scores": [],
@@ -1541,8 +1541,8 @@
       "dueLabel": "12/23(水) 水4 15:00〜16:30",
       "dueNote": null,
       "inClass": false,
-      "sourceStatus": "unknown",
-      "sourceStatusLabel": "予定（10問・約15分、範囲12/16・12/23講義、端末持参・Web/AI禁止）",
+      "sourceStatus": "submitted",
+      "sourceStatusLabel": "受験済み（紳さん申告 12/25 12:28「運動科学はテストいった」、高橋経由。KULMS未確認）",
       "kind": "quiz",
       "source": "table"
     },
@@ -1556,7 +1556,7 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "missed",
-      "sourceStatusLabel": "未提出（KULMS 12/22時点「利用不可」表示）",
+      "sourceStatusLabel": "出し忘れ・締切超過（紳さん申告 12/25 12:28「統計入門だしわすれ」、高橋経由）",
       "kind": "quiz",
       "source": "table"
     },
