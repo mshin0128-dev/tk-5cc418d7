@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T12:29:46+09:00",
-  "generated_label": "12/25 12:29",
+  "generatedAt": "2026-12-25T18:42:19+09:00",
+  "generated_label": "12/25 18:42",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
-    "assignmentsNote": "12/22 12:02 KULMS確認",
+    "assignmentsNote": "12/25 17:19 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-25T12:29:28+09:00",
+    "md_mtime": "2026-12-25T17:20:30+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -1528,7 +1528,7 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "missed",
-      "sourceStatusLabel": "未開始（12/18 10:15公開、KULMS 12/19確認）",
+      "sourceStatusLabel": "未開始・締切超過（KULMS 12/25確認）",
       "kind": "report",
       "source": "table"
     },
@@ -1542,7 +1542,7 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "submitted",
-      "sourceStatusLabel": "受験済み（紳さん申告 12/25 12:28「運動科学はテストいった」、高橋経由。KULMS未確認）",
+      "sourceStatusLabel": "提出済み（KULMS 12/25確認：12/23 16:21提出、点数利用不可）",
       "kind": "quiz",
       "source": "table"
     },
@@ -1556,7 +1556,7 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "missed",
-      "sourceStatusLabel": "出し忘れ・締切超過（紳さん申告 12/25 12:28「統計入門だしわすれ」、高橋経由）",
+      "sourceStatusLabel": "出し忘れ・締切超過（紳さん申告 12/25 12:28、KULMS 12/25確認：提出済み一覧になし）",
       "kind": "quiz",
       "source": "table"
     },
@@ -1570,7 +1570,7 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "missed",
-      "sourceStatusLabel": "未提出（KULMS 12/22時点「利用不可」表示）",
+      "sourceStatusLabel": "未提出（KULMS 12/25時点「利用不可」表示）",
       "kind": "quiz",
       "source": "table"
     },
@@ -1584,8 +1584,50 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "missed",
-      "sourceStatusLabel": "未開始（12/21 13:15公開、KULMS 12/22確認）",
+      "sourceStatusLabel": "未開始（12/21 13:15公開、KULMS 12/25確認）",
       "kind": "homework",
+      "source": "table"
+    },
+    {
+      "id": "eafb81fb3fed",
+      "course_id": "stat_intro",
+      "course": "統計入門",
+      "title": "第11回リアクションペーパー（KULMS課題）",
+      "due": null,
+      "dueLabel": "2027/1/5(火) 23:30",
+      "dueNote": null,
+      "inClass": false,
+      "sourceStatus": "missed",
+      "sourceStatusLabel": "未開始（12/25 10:15公開、KULMS 12/25確認）",
+      "kind": "report",
+      "source": "table"
+    },
+    {
+      "id": "830c9f15896d",
+      "course_id": "stat_intro",
+      "course": "統計入門",
+      "title": "統計入門クイズ11（KULMSテスト・クイズ）",
+      "due": null,
+      "dueLabel": "2027/1/8(金) 8:30",
+      "dueNote": null,
+      "inClass": false,
+      "sourceStatus": "missed",
+      "sourceStatusLabel": "未提出（KULMS 12/25時点「利用不可」表示）",
+      "kind": "quiz",
+      "source": "table"
+    },
+    {
+      "id": "076bb580150c",
+      "course_id": "undo_kagaku",
+      "course": "運動科学Ⅰ",
+      "title": "学期末テスト（授業内・KULMS）",
+      "due": null,
+      "dueLabel": "2027/1/13(水) 水4 15:00〜16:30",
+      "dueNote": null,
+      "inClass": false,
+      "sourceStatus": "unknown",
+      "sourceStatusLabel": "予定（場所：教育院棟講義室32、KULMS実施・PC等持参。1/6(水)は休講、KULMS 12/25確認）",
+      "kind": "test",
       "source": "table"
     },
     {
@@ -2027,6 +2069,26 @@
       "source": "calendar"
     },
     {
+      "id": "fjkqudq5obq7v722cpkagprobc",
+      "title": "一蘭 バイト",
+      "start": "2027-01-08T22:00:00+09:00",
+      "end": "2027-01-09T06:00:00+09:00",
+      "allDay": false,
+      "location": "一蘭",
+      "kind": "work",
+      "source": "calendar"
+    },
+    {
+      "id": "4dpbpfc36a7gavi0i97s3n986g",
+      "title": "一蘭 バイト",
+      "start": "2027-01-09T22:00:00+09:00",
+      "end": "2027-01-10T06:00:00+09:00",
+      "allDay": false,
+      "location": "一蘭",
+      "kind": "work",
+      "source": "calendar"
+    },
+    {
       "id": "lc7lnk6mmhp9vefemlv46dt720_20270110T234500Z",
       "title": "[授業] 数理統計（月1）",
       "start": "2027-01-11T08:45:00+09:00",
@@ -2184,6 +2246,16 @@
       "allDay": false,
       "location": null,
       "kind": "class",
+      "source": "calendar"
+    },
+    {
+      "id": "ns0bc681j8lvh1s9ejj8oroiu0",
+      "title": "一蘭 バイト",
+      "start": "2027-01-15T22:00:00+09:00",
+      "end": "2027-01-16T06:00:00+09:00",
+      "allDay": false,
+      "location": "一蘭",
+      "kind": "work",
       "source": "calendar"
     },
     {
