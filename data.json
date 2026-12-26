@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T06:42:53+09:00",
-  "generated_label": "12/26 06:42",
+  "generatedAt": "2026-12-27T06:51:35+09:00",
+  "generated_label": "12/27 06:51",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
     "assignmentsNote": "12/25 17:19 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-25T17:20:30+09:00",
+    "md_mtime": "2026-12-26T11:58:07+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -1688,16 +1688,6 @@
     }
   ],
   "events": [
-    {
-      "id": "v28otlje5su89q30aptf5g2uts",
-      "title": "一蘭 バイト",
-      "start": "2026-12-25T19:00:00+09:00",
-      "end": "2026-12-26T06:00:00+09:00",
-      "allDay": false,
-      "location": "一蘭",
-      "kind": "work",
-      "source": "calendar"
-    },
     {
       "id": "i16443edpe3tcka0uav6oqnlm4",
       "title": "一蘭 バイト",
