@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28T06:42:48+09:00",
-  "generated_label": "12/28 06:42",
+  "generatedAt": "2026-12-29T06:42:43+09:00",
+  "generated_label": "12/29 06:42",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
     "assignmentsNote": "12/25 17:19 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-27T11:57:33+09:00",
+    "md_mtime": "2026-12-28T19:50:31+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -1569,8 +1569,8 @@
       "dueLabel": "12/27(日) 23:55",
       "dueNote": null,
       "inClass": false,
-      "sourceStatus": "missed",
-      "sourceStatusLabel": "未提出（KULMS 12/25時点「利用不可」表示）",
+      "sourceStatus": "submitted",
+      "sourceStatusLabel": "提出済み（KULMS 12/28確認：12/27 20:58提出・点数8/最高）",
       "kind": "quiz",
       "source": "table"
     },
@@ -1584,7 +1584,21 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "missed",
-      "sourceStatusLabel": "未開始（12/21 13:15公開、KULMS 12/25確認）",
+      "sourceStatusLabel": "未開始・締切超過（KULMS 12/28確認）",
+      "kind": "homework",
+      "source": "table"
+    },
+    {
+      "id": "b5e548a223ad",
+      "course_id": "rc",
+      "course": "RC",
+      "title": "演習課題１１－柱梁接合部の短期設計用せん断力",
+      "due": null,
+      "dueLabel": "2027/1/4(月) 13:15",
+      "dueNote": null,
+      "inClass": false,
+      "sourceStatus": "missed",
+      "sourceStatusLabel": "未開始（12/28 13:15公開、KULMS 12/28確認）",
       "kind": "homework",
       "source": "table"
     },
@@ -1598,7 +1612,7 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "missed",
-      "sourceStatusLabel": "未開始（12/25 10:15公開、KULMS 12/25確認）",
+      "sourceStatusLabel": "未開始（12/25 10:15公開、KULMS 12/28確認）",
       "kind": "report",
       "source": "table"
     },
@@ -1612,7 +1626,7 @@
       "dueNote": null,
       "inClass": false,
       "sourceStatus": "missed",
-      "sourceStatusLabel": "未提出（KULMS 12/25時点「利用不可」表示）",
+      "sourceStatusLabel": "未受験（受験可能、KULMS 12/28確認）",
       "kind": "quiz",
       "source": "table"
     },
@@ -1688,26 +1702,6 @@
     }
   ],
   "events": [
-    {
-      "id": "lc7lnk6mmhp9vefemlv46dt720_20261227T234500Z",
-      "title": "[授業] 数理統計（月1）",
-      "start": "2026-12-28T08:45:00+09:00",
-      "end": "2026-12-28T10:15:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
-    {
-      "id": "7l1o5os1v2afq13fursordntng_20261228T013000Z",
-      "title": "[授業] 鉄骨構造Ⅱ（月2）",
-      "start": "2026-12-28T10:30:00+09:00",
-      "end": "2026-12-28T12:00:00+09:00",
-      "allDay": false,
-      "location": null,
-      "kind": "class",
-      "source": "calendar"
-    },
     {
       "id": "1i68rtn3ajhmss7o1ke22de57o_20261228T041500Z",
       "title": "[授業] 鉄筋コンクリート構造Ⅱ（RC）（月3）",
