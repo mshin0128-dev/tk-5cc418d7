@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T06:52:09+09:00",
-  "generated_label": "12/30 06:52",
+  "generatedAt": "2026-12-31T00:42:00+09:00",
+  "generated_label": "12/31 00:42",
   "timezone": "Asia/Tokyo",
   "sources": {
     "assignments": "/home/box/courses/2026-kouki.md",
     "assignmentsNote": "12/25 17:19 KULMS確認",
     "path_label": "佐藤の授業管理トラッカー",
-    "md_mtime": "2026-12-29T18:56:13+09:00",
+    "md_mtime": "2026-12-31T00:41:39+09:00",
     "calendar": "Google Calendar primary の読み取り専用スナップショット（【タスク】calendar_snapshot.json）",
     "calendarWindow": {
       "start": "2026-11-13T12:00:00+09:00",
@@ -27,7 +27,7 @@
         "stat_intro"
       ],
       "unmatched": [],
-      "note": "12/25 12:29時点。紳さんの申告を受けるたびに佐藤が更新する。森のアプリはこの表を読む。"
+      "note": "12/31 0:41時点。紳さんの申告を受けるたびに佐藤が更新する。森のアプリはこの表を読む。"
     },
     "eventDedup": {
       "rule": "授業の test/makeup/event は、同じ日のカレンダー予定に科目名と種別（テスト・振替・見学など）が重なるものがあれば出さない（カレンダー側を残す）",
@@ -113,7 +113,7 @@
         "cancelled_dates": [
           "2026-10-15"
         ],
-        "note": "10/15休講",
+        "note": "10/15休講、12/28・1/4オンデマンド（休講扱い）",
         "source": "md_table"
       },
       "scores": [
@@ -164,14 +164,15 @@
       "attendance": {
         "tracked": true,
         "present": 7,
-        "absent": 4,
+        "absent": 5,
         "unknown": 0,
         "present_note": null,
         "absent_dates": [
           "2026-10-19",
           "2026-10-26",
           "2026-12-07",
-          "2026-12-21"
+          "2026-12-21",
+          "2026-12-28"
         ],
         "unknown_dates": [],
         "cancelled_dates": [],
@@ -218,7 +219,7 @@
           "label": "参加状況",
           "points": 10,
           "status": "estimated",
-          "est": 4.5,
+          "est": 4.2,
           "basis": "出席率 3/7 から推定（10×3/7）"
         }
       ],
@@ -226,7 +227,7 @@
       "attendance": {
         "tracked": true,
         "present": 5,
-        "absent": 6,
+        "absent": 7,
         "unknown": 0,
         "present_note": null,
         "absent_dates": [
@@ -235,7 +236,8 @@
           "2026-11-02",
           "2026-11-09",
           "2026-12-07",
-          "2026-12-21"
+          "2026-12-21",
+          "2026-12-28"
         ],
         "unknown_dates": [],
         "cancelled_dates": [],
@@ -577,7 +579,7 @@
       "grading_total_known": false,
       "attendance": {
         "tracked": true,
-        "present": 5,
+        "present": 6,
         "absent": 5,
         "unknown": 0,
         "present_note": null,
@@ -626,14 +628,14 @@
           "label": "授業参加・貢献",
           "points": 40,
           "status": "estimated",
-          "est": 28.0,
+          "est": 29.1,
           "basis": "質問・発言も評価されるので出席率だけの目安（上限寄り）"
         }
       ],
       "grading_total_known": true,
       "attendance": {
         "tracked": true,
-        "present": 7,
+        "present": 8,
         "absent": 3,
         "unknown": 0,
         "present_note": null,
